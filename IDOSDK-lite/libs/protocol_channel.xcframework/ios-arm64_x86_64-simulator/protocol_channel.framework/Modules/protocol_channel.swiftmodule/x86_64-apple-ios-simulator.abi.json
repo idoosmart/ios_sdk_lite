@@ -5914,6 +5914,1154 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "EncryptedAuthData",
+        "printedName": "EncryptedAuthData",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "authData",
+            "printedName": "authData",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.Int64?]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.Int64?]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Swift.Int64?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int64",
+                            "printedName": "Swift.Int64",
+                            "usr": "s:s5Int64V"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel17EncryptedAuthDataV04authE0Says5Int64VSgGSgvp",
+            "mangledName": "$s16protocol_channel17EncryptedAuthDataV04authE0Says5Int64VSgGSgvp",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 0,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.Int64?]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.Int64?]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "Swift.Int64?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Int64",
+                                "printedName": "Swift.Int64",
+                                "usr": "s:s5Int64V"
+                              }
+                            ],
+                            "usr": "s:Sq"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV04authE0Says5Int64VSgGSgvg",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV04authE0Says5Int64VSgGSgvg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.Int64?]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.Int64?]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "Swift.Int64?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Int64",
+                                "printedName": "Swift.Int64",
+                                "usr": "s:s5Int64V"
+                              }
+                            ],
+                            "usr": "s:Sq"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV04authE0Says5Int64VSgGSgvs",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV04authE0Says5Int64VSgGSgvs",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV04authE0Says5Int64VSgGSgvM",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV04authE0Says5Int64VSgGSgvM",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "encryptedVersion",
+            "printedName": "encryptedVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int64?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int64",
+                    "printedName": "Swift.Int64",
+                    "usr": "s:s5Int64V"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel17EncryptedAuthDataV16encryptedVersions5Int64VSgvp",
+            "mangledName": "$s16protocol_channel17EncryptedAuthDataV16encryptedVersions5Int64VSgvp",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int64?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int64",
+                        "printedName": "Swift.Int64",
+                        "usr": "s:s5Int64V"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV16encryptedVersions5Int64VSgvg",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV16encryptedVersions5Int64VSgvg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int64?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int64",
+                        "printedName": "Swift.Int64",
+                        "usr": "s:s5Int64V"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV16encryptedVersions5Int64VSgvs",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV16encryptedVersions5Int64VSgvs",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV16encryptedVersions5Int64VSgvM",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV16encryptedVersions5Int64VSgvM",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "authLength",
+            "printedName": "authLength",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int64?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int64",
+                    "printedName": "Swift.Int64",
+                    "usr": "s:s5Int64V"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel17EncryptedAuthDataV10authLengths5Int64VSgvp",
+            "mangledName": "$s16protocol_channel17EncryptedAuthDataV10authLengths5Int64VSgvp",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 2,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int64?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int64",
+                        "printedName": "Swift.Int64",
+                        "usr": "s:s5Int64V"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV10authLengths5Int64VSgvg",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV10authLengths5Int64VSgvg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int64?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int64",
+                        "printedName": "Swift.Int64",
+                        "usr": "s:s5Int64V"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV10authLengths5Int64VSgvs",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV10authLengths5Int64VSgvs",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV10authLengths5Int64VSgvM",
+                "mangledName": "$s16protocol_channel17EncryptedAuthDataV10authLengths5Int64VSgvM",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "fromList",
+            "printedName": "fromList(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "protocol_channel.EncryptedAuthData?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "EncryptedAuthData",
+                    "printedName": "protocol_channel.EncryptedAuthData",
+                    "usr": "s:16protocol_channel17EncryptedAuthDataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Any?]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel17EncryptedAuthDataV8fromListyACSgSayypSgGFZ",
+            "mangledName": "$s16protocol_channel17EncryptedAuthDataV8fromListyACSgSayypSgGFZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "toList",
+            "printedName": "toList()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Any?]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel17EncryptedAuthDataV6toListSayypSgGyF",
+            "mangledName": "$s16protocol_channel17EncryptedAuthDataV6toListSayypSgGyF",
+            "moduleName": "protocol_channel",
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(authData:encryptedVersion:authLength:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EncryptedAuthData",
+                "printedName": "protocol_channel.EncryptedAuthData",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.Int64?]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.Int64?]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Swift.Int64?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int64",
+                            "printedName": "Swift.Int64",
+                            "usr": "s:s5Int64V"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int64?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int64",
+                    "printedName": "Swift.Int64",
+                    "usr": "s:s5Int64V"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int64?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int64",
+                    "printedName": "Swift.Int64",
+                    "usr": "s:s5Int64V"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16protocol_channel17EncryptedAuthDataV04authE016encryptedVersion0F6LengthACSays5Int64VSgGSg_A2Itcfc",
+            "mangledName": "$s16protocol_channel17EncryptedAuthDataV04authE016encryptedVersion0F6LengthACSays5Int64VSgGSg_A2Itcfc",
+            "moduleName": "protocol_channel",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EncryptedAuthData",
+                "printedName": "protocol_channel.EncryptedAuthData",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16protocol_channel17EncryptedAuthDataVACycfc",
+            "mangledName": "$s16protocol_channel17EncryptedAuthDataVACycfc",
+            "moduleName": "protocol_channel",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16protocol_channel17EncryptedAuthDataV",
+        "mangledName": "$s16protocol_channel17EncryptedAuthDataV",
+        "moduleName": "protocol_channel",
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BindDelegateCodec",
+        "printedName": "BindDelegateCodec",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BindDelegateCodec",
+                "printedName": "protocol_channel.BindDelegateCodec",
+                "usr": "c:@M@protocol_channel@objc(cs)BindDelegateCodec"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel17BindDelegateCodecC6sharedACvpZ",
+            "mangledName": "$s16protocol_channel17BindDelegateCodecC6sharedACvpZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BindDelegateCodec",
+                    "printedName": "protocol_channel.BindDelegateCodec",
+                    "usr": "c:@M@protocol_channel@objc(cs)BindDelegateCodec"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17BindDelegateCodecC6sharedACvgZ",
+                "mangledName": "$s16protocol_channel17BindDelegateCodecC6sharedACvgZ",
+                "moduleName": "protocol_channel",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BindDelegateCodec",
+                "printedName": "protocol_channel.BindDelegateCodec",
+                "usr": "c:@M@protocol_channel@objc(cs)BindDelegateCodec"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@protocol_channel@objc(cs)BindDelegateCodec(im)init",
+            "mangledName": "$s16protocol_channel17BindDelegateCodecCACycfc",
+            "moduleName": "protocol_channel",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@protocol_channel@objc(cs)BindDelegateCodec",
+        "mangledName": "$s16protocol_channel17BindDelegateCodecC",
+        "moduleName": "protocol_channel",
+        "isOpen": true,
+        "declAttributes": [
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)FlutterStandardMessageCodec",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "Flutter.FlutterStandardMessageCodec",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BindDelegate",
+        "printedName": "BindDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "listenEncryptedAuthDataOnBind",
+            "printedName": "listenEncryptedAuthDataOnBind(data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EncryptedAuthData",
+                "printedName": "protocol_channel.EncryptedAuthData",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel12BindDelegateP025listenEncryptedAuthDataOnC04datayAA0fgH0V_tKF",
+            "mangledName": "$s16protocol_channel12BindDelegateP025listenEncryptedAuthDataOnC04datayAA0fgH0V_tKF",
+            "moduleName": "protocol_channel",
+            "genericSig": "<τ_0_0 where τ_0_0 : protocol_channel.BindDelegate>",
+            "sugared_genericSig": "<Self where Self : protocol_channel.BindDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:16protocol_channel12BindDelegateP",
+        "mangledName": "$s16protocol_channel12BindDelegateP",
+        "moduleName": "protocol_channel",
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BindDelegateSetup",
+        "printedName": "BindDelegateSetup",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "codec",
+            "printedName": "codec",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterStandardMessageCodec",
+                "printedName": "Flutter.FlutterStandardMessageCodec",
+                "usr": "c:objc(cs)FlutterStandardMessageCodec"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel17BindDelegateSetupC5codecSo27FlutterStandardMessageCodecCvpZ",
+            "mangledName": "$s16protocol_channel17BindDelegateSetupC5codecSo27FlutterStandardMessageCodecCvpZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlutterStandardMessageCodec",
+                    "printedName": "Flutter.FlutterStandardMessageCodec",
+                    "usr": "c:objc(cs)FlutterStandardMessageCodec"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel17BindDelegateSetupC5codecSo27FlutterStandardMessageCodecCvgZ",
+                "mangledName": "$s16protocol_channel17BindDelegateSetupC5codecSo27FlutterStandardMessageCodecCvgZ",
+                "moduleName": "protocol_channel",
+                "static": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "setUp",
+            "printedName": "setUp(binaryMessenger:api:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterBinaryMessenger",
+                "printedName": "any Flutter.FlutterBinaryMessenger",
+                "usr": "c:objc(pl)FlutterBinaryMessenger"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any protocol_channel.BindDelegate)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BindDelegate",
+                    "printedName": "any protocol_channel.BindDelegate",
+                    "usr": "s:16protocol_channel12BindDelegateP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel17BindDelegateSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryI0_p_AA0cD0_pSgtFZ",
+            "mangledName": "$s16protocol_channel17BindDelegateSetupC5setUp15binaryMessenger3apiySo013FlutterBinaryI0_p_AA0cD0_pSgtFZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BindDelegateSetup",
+                "printedName": "protocol_channel.BindDelegateSetup",
+                "usr": "s:16protocol_channel17BindDelegateSetupC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16protocol_channel17BindDelegateSetupCACycfc",
+            "mangledName": "$s16protocol_channel17BindDelegateSetupCACycfc",
+            "moduleName": "protocol_channel",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:16protocol_channel17BindDelegateSetupC",
+        "mangledName": "$s16protocol_channel17BindDelegateSetupC",
+        "moduleName": "protocol_channel",
+        "isOpen": true,
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BindCodec",
+        "printedName": "BindCodec",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BindCodec",
+                "printedName": "protocol_channel.BindCodec",
+                "usr": "c:@M@protocol_channel@objc(cs)BindCodec"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel9BindCodecC6sharedACvpZ",
+            "mangledName": "$s16protocol_channel9BindCodecC6sharedACvpZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BindCodec",
+                    "printedName": "protocol_channel.BindCodec",
+                    "usr": "c:@M@protocol_channel@objc(cs)BindCodec"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel9BindCodecC6sharedACvgZ",
+                "mangledName": "$s16protocol_channel9BindCodecC6sharedACvgZ",
+                "moduleName": "protocol_channel",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BindCodec",
+                "printedName": "protocol_channel.BindCodec",
+                "usr": "c:@M@protocol_channel@objc(cs)BindCodec"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@protocol_channel@objc(cs)BindCodec(im)init",
+            "mangledName": "$s16protocol_channel9BindCodecCACycfc",
+            "moduleName": "protocol_channel",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@protocol_channel@objc(cs)BindCodec",
+        "mangledName": "$s16protocol_channel9BindCodecC",
+        "moduleName": "protocol_channel",
+        "isOpen": true,
+        "declAttributes": [
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)FlutterStandardMessageCodec",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "Flutter.FlutterStandardMessageCodec",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "Bind",
         "printedName": "Bind",
         "children": [
@@ -5966,6 +7114,45 @@
             "mangledName": "$s16protocol_channel4BindC15binaryMessengerACSo013FlutterBinaryE0_p_tcfc",
             "moduleName": "protocol_channel",
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "codec",
+            "printedName": "codec",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterStandardMessageCodec",
+                "printedName": "Flutter.FlutterStandardMessageCodec",
+                "usr": "c:objc(cs)FlutterStandardMessageCodec"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel4BindC5codecSo27FlutterStandardMessageCodecCvp",
+            "mangledName": "$s16protocol_channel4BindC5codecSo27FlutterStandardMessageCodecCvp",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlutterStandardMessageCodec",
+                    "printedName": "Flutter.FlutterStandardMessageCodec",
+                    "usr": "c:objc(cs)FlutterStandardMessageCodec"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel4BindC5codecSo27FlutterStandardMessageCodecCvg",
+                "mangledName": "$s16protocol_channel4BindC5codecSo27FlutterStandardMessageCodecCvg",
+                "moduleName": "protocol_channel",
+                "isOpen": true,
+                "accessorKind": "get"
+              }
+            ]
           },
           {
             "kind": "Function",
@@ -6264,6 +7451,110 @@
             "moduleName": "protocol_channel",
             "isOpen": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setEncryptedAuthData",
+            "printedName": "setEncryptedAuthData(macAddress:data:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EncryptedAuthData",
+                "printedName": "protocol_channel.EncryptedAuthData",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel4BindC20setEncryptedAuthData10macAddress4data10completionySS_AA0efG0VySbctF",
+            "mangledName": "$s16protocol_channel4BindC20setEncryptedAuthData10macAddress4data10completionySS_AA0efG0VySbctF",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getEncryptedAuthData",
+            "printedName": "getEncryptedAuthData(macAddress:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.EncryptedAuthData?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "protocol_channel.EncryptedAuthData?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EncryptedAuthData",
+                        "printedName": "protocol_channel.EncryptedAuthData",
+                        "usr": "s:16protocol_channel17EncryptedAuthDataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel4BindC20getEncryptedAuthData10macAddress10completionySS_yAA0efG0VSgctF",
+            "mangledName": "$s16protocol_channel4BindC20getEncryptedAuthData10macAddress10completionySS_yAA0efG0VSgctF",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -6288,6 +7579,289 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "protocol_channel",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BindDelegateImpl",
+        "printedName": "BindDelegateImpl",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BindDelegateImpl",
+                "printedName": "protocol_channel.BindDelegateImpl",
+                "usr": "s:16protocol_channel16BindDelegateImplC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel16BindDelegateImplC6sharedACvpZ",
+            "mangledName": "$s16protocol_channel16BindDelegateImplC6sharedACvpZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BindDelegateImpl",
+                    "printedName": "protocol_channel.BindDelegateImpl",
+                    "usr": "s:16protocol_channel16BindDelegateImplC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel16BindDelegateImplC6sharedACvgZ",
+                "mangledName": "$s16protocol_channel16BindDelegateImplC6sharedACvgZ",
+                "moduleName": "protocol_channel",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent",
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "callbackEncryptedAuthData",
+            "printedName": "callbackEncryptedAuthData",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((protocol_channel.IDOEncryptedAuthData) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(protocol_channel.IDOEncryptedAuthData) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOEncryptedAuthData",
+                        "printedName": "protocol_channel.IDOEncryptedAuthData",
+                        "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel16BindDelegateImplC25callbackEncryptedAuthDatayAA012IDOEncryptedhI0CcSgvp",
+            "mangledName": "$s16protocol_channel16BindDelegateImplC25callbackEncryptedAuthDatayAA012IDOEncryptedhI0CcSgvp",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 0,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((protocol_channel.IDOEncryptedAuthData) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(protocol_channel.IDOEncryptedAuthData) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "IDOEncryptedAuthData",
+                            "printedName": "protocol_channel.IDOEncryptedAuthData",
+                            "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel16BindDelegateImplC25callbackEncryptedAuthDatayAA012IDOEncryptedhI0CcSgvg",
+                "mangledName": "$s16protocol_channel16BindDelegateImplC25callbackEncryptedAuthDatayAA012IDOEncryptedhI0CcSgvg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((protocol_channel.IDOEncryptedAuthData) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(protocol_channel.IDOEncryptedAuthData) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "IDOEncryptedAuthData",
+                            "printedName": "protocol_channel.IDOEncryptedAuthData",
+                            "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel16BindDelegateImplC25callbackEncryptedAuthDatayAA012IDOEncryptedhI0CcSgvs",
+                "mangledName": "$s16protocol_channel16BindDelegateImplC25callbackEncryptedAuthDatayAA012IDOEncryptedhI0CcSgvs",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel16BindDelegateImplC25callbackEncryptedAuthDatayAA012IDOEncryptedhI0CcSgvM",
+                "mangledName": "$s16protocol_channel16BindDelegateImplC25callbackEncryptedAuthDatayAA012IDOEncryptedhI0CcSgvM",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "listenEncryptedAuthDataOnBind",
+            "printedName": "listenEncryptedAuthDataOnBind(data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EncryptedAuthData",
+                "printedName": "protocol_channel.EncryptedAuthData",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel16BindDelegateImplC025listenEncryptedAuthDataOnC04datayAA0ghI0V_tKF",
+            "mangledName": "$s16protocol_channel16BindDelegateImplC025listenEncryptedAuthDataOnC04datayAA0ghI0V_tKF",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:16protocol_channel16BindDelegateImplC",
+        "mangledName": "$s16protocol_channel16BindDelegateImplC",
+        "moduleName": "protocol_channel",
+        "isOpen": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BindDelegate",
+            "printedName": "BindDelegate",
+            "usr": "s:16protocol_channel12BindDelegateP",
+            "mangledName": "$s16protocol_channel12BindDelegateP"
           }
         ]
       },
@@ -33279,6 +34853,130 @@
           },
           {
             "kind": "Function",
+            "name": "bind",
+            "printedName": "bind(osVersion:onDeviceInfo:onFuncTable:onEncryptedAuthData:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((any protocol_channel.IDODeviceInterface) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any protocol_channel.IDODeviceInterface) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDODeviceInterface",
+                        "printedName": "any protocol_channel.IDODeviceInterface",
+                        "usr": "c:@M@protocol_channel@objc(pl)IDODeviceInterface"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((any protocol_channel.IDOFuncTableInterface) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any protocol_channel.IDOFuncTableInterface) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOFuncTableInterface",
+                        "printedName": "any protocol_channel.IDOFuncTableInterface",
+                        "usr": "c:@M@protocol_channel@objc(pl)IDOFuncTableInterface"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((protocol_channel.IDOEncryptedAuthData) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(protocol_channel.IDOEncryptedAuthData) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOEncryptedAuthData",
+                        "printedName": "protocol_channel.IDOEncryptedAuthData",
+                        "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.IDOBindStatus) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IDOBindStatus",
+                    "printedName": "protocol_channel.IDOBindStatus",
+                    "usr": "c:@M@protocol_channel@E@IDOBindStatus"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel7CmdImplC4bind9osVersion12onDeviceInfo0H9FuncTable0H17EncryptedAuthData10completionySi_yAA18IDODeviceInterface_pcSgyAA07IDOFunclR0_pcSgyAA012IDOEncryptednO0CcSgyAA13IDOBindStatusOctF",
+            "mangledName": "$s16protocol_channel7CmdImplC4bind9osVersion12onDeviceInfo0H9FuncTable0H17EncryptedAuthData10completionySi_yAA18IDODeviceInterface_pcSgyAA07IDOFunclR0_pcSgyAA012IDOEncryptednO0CcSgyAA13IDOBindStatusOctF",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "objc_name": "bindWithOsVersion:onDeviceInfo:onFuncTable:onEncryptedAuthData:completion:",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "appMarkBindResult",
             "printedName": "appMarkBindResult(success:)",
             "children": [
@@ -33426,6 +35124,112 @@
             "moduleName": "protocol_channel",
             "isOpen": true,
             "objc_name": "setAuthCodeWithCode:osVersion:completion:",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setEncryptedAuthData",
+            "printedName": "setEncryptedAuthData(macAddress:data:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "IDOEncryptedAuthData",
+                "printedName": "protocol_channel.IDOEncryptedAuthData",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel7CmdImplC20setEncryptedAuthData10macAddress4data10completionySS_AA012IDOEncryptedgH0CySbctF",
+            "mangledName": "$s16protocol_channel7CmdImplC20setEncryptedAuthData10macAddress4data10completionySS_AA012IDOEncryptedgH0CySbctF",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "objc_name": "setEncryptedAuthDataWithMacAddress:data:completion:",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getEncryptedAuthData",
+            "printedName": "getEncryptedAuthData(macAddress:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.IDOEncryptedAuthData?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "protocol_channel.IDOEncryptedAuthData?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOEncryptedAuthData",
+                        "printedName": "protocol_channel.IDOEncryptedAuthData",
+                        "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel7CmdImplC20getEncryptedAuthData10macAddress10completionySS_yAA012IDOEncryptedgH0CSgctF",
+            "mangledName": "$s16protocol_channel7CmdImplC20getEncryptedAuthData10macAddress10completionySS_yAA012IDOEncryptedgH0CSgctF",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "objc_name": "getEncryptedAuthDataWithMacAddress:completion:",
             "declAttributes": [
               "ObjC"
             ],
@@ -369163,6 +370967,35 @@
             "init_kind": "Designated"
           },
           {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "IDOAlarmModel",
+                "printedName": "protocol_channel.IDOAlarmModel",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOAlarmModel"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16protocol_channel13IDOAlarmModelC4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s16protocol_channel13IDOAlarmModelC4fromACs7Decoder_p_tKcfc",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "Required",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
             "kind": "Function",
             "name": "toJsonString",
             "printedName": "toJsonString()",
@@ -369216,35 +371049,6 @@
               "ObjC",
               "Override"
             ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(from:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "IDOAlarmModel",
-                "printedName": "protocol_channel.IDOAlarmModel",
-                "usr": "c:@M@protocol_channel@objc(cs)IDOAlarmModel"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Decoder",
-                "printedName": "any Swift.Decoder",
-                "usr": "s:s7DecoderP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:16protocol_channel13IDOAlarmModelC4fromACs7Decoder_p_tKcfc",
-            "mangledName": "$s16protocol_channel13IDOAlarmModelC4fromACs7Decoder_p_tKcfc",
-            "moduleName": "protocol_channel",
-            "implicit": true,
-            "declAttributes": [
-              "Required"
-            ],
-            "throwing": true,
             "init_kind": "Designated"
           },
           {
@@ -373275,6 +375079,35 @@
             "init_kind": "Designated"
           },
           {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "IDOAlarmModelObjc",
+                "printedName": "protocol_channel.IDOAlarmModelObjc",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOAlarmModelObjc"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16protocol_channel17IDOAlarmModelObjcC4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s16protocol_channel17IDOAlarmModelObjcC4fromACs7Decoder_p_tKcfc",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "Required",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
             "kind": "Function",
             "name": "toJsonString",
             "printedName": "toJsonString()",
@@ -373329,35 +375162,6 @@
               "ObjC",
               "Override"
             ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(from:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "IDOAlarmModelObjc",
-                "printedName": "protocol_channel.IDOAlarmModelObjc",
-                "usr": "c:@M@protocol_channel@objc(cs)IDOAlarmModelObjc"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Decoder",
-                "printedName": "any Swift.Decoder",
-                "usr": "s:s7DecoderP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:16protocol_channel17IDOAlarmModelObjcC4fromACs7Decoder_p_tKcfc",
-            "mangledName": "$s16protocol_channel17IDOAlarmModelObjcC4fromACs7Decoder_p_tKcfc",
-            "moduleName": "protocol_channel",
-            "implicit": true,
-            "declAttributes": [
-              "Required"
-            ],
-            "throwing": true,
             "init_kind": "Designated"
           },
           {
@@ -375942,6 +377746,123 @@
             "printedName": "CustomDebugStringConvertible",
             "usr": "s:s28CustomDebugStringConvertibleP",
             "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "IDOAlarmNameCompat",
+        "printedName": "IDOAlarmNameCompat",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "sanitizeReplyJson",
+            "printedName": "sanitizeReplyJson(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel18IDOAlarmNameCompatO17sanitizeReplyJsonyS2SFZ",
+            "mangledName": "$s16protocol_channel18IDOAlarmNameCompatO17sanitizeReplyJsonyS2SFZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "repairIllegalNameEscapes",
+            "printedName": "repairIllegalNameEscapes(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel18IDOAlarmNameCompatO013repairIllegalD7EscapesyS2SFZ",
+            "mangledName": "$s16protocol_channel18IDOAlarmNameCompatO013repairIllegalD7EscapesyS2SFZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeIllegalSurrogateEscapes",
+            "printedName": "removeIllegalSurrogateEscapes(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel18IDOAlarmNameCompatO29removeIllegalSurrogateEscapesyS2SFZ",
+            "mangledName": "$s16protocol_channel18IDOAlarmNameCompatO29removeIllegalSurrogateEscapesyS2SFZ",
+            "moduleName": "protocol_channel",
+            "static": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:16protocol_channel18IDOAlarmNameCompatO",
+        "mangledName": "$s16protocol_channel18IDOAlarmNameCompatO",
+        "moduleName": "protocol_channel",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -452344,6 +454265,133 @@
           },
           {
             "kind": "Function",
+            "name": "bind",
+            "printedName": "bind(osVersion:onDeviceInfo:onFuncTable:onEncryptedAuthData:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((any protocol_channel.IDODeviceInterface) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any protocol_channel.IDODeviceInterface) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDODeviceInterface",
+                        "printedName": "any protocol_channel.IDODeviceInterface",
+                        "usr": "c:@M@protocol_channel@objc(pl)IDODeviceInterface"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((any protocol_channel.IDOFuncTableInterface) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any protocol_channel.IDOFuncTableInterface) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOFuncTableInterface",
+                        "printedName": "any protocol_channel.IDOFuncTableInterface",
+                        "usr": "c:@M@protocol_channel@objc(pl)IDOFuncTableInterface"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((protocol_channel.IDOEncryptedAuthData) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(protocol_channel.IDOEncryptedAuthData) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOEncryptedAuthData",
+                        "printedName": "protocol_channel.IDOEncryptedAuthData",
+                        "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.IDOBindStatus) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IDOBindStatus",
+                    "printedName": "protocol_channel.IDOBindStatus",
+                    "usr": "c:@M@protocol_channel@E@IDOBindStatus"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@protocol_channel@objc(pl)IDOCmdInterface(im)bindWithOsVersion:onDeviceInfo:onFuncTable:onEncryptedAuthData:completion:",
+            "mangledName": "$s16protocol_channel15IDOCmdInterfaceP4bind9osVersion12onDeviceInfo0H9FuncTable0H17EncryptedAuthData10completionySi_yAA09IDODeviceD0_pcSgyAA07IDOFunclD0_pcSgyAA012IDOEncryptednO0CcSgyAA13IDOBindStatusOctF",
+            "moduleName": "protocol_channel",
+            "genericSig": "<τ_0_0 where τ_0_0 : protocol_channel.IDOCmdInterface>",
+            "sugared_genericSig": "<Self where Self : protocol_channel.IDOCmdInterface>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "cancelBind",
             "printedName": "cancelBind()",
             "children": [
@@ -452497,6 +454545,118 @@
             "declKind": "Func",
             "usr": "c:@M@protocol_channel@objc(pl)IDOCmdInterface(im)setAuthCodeWithCode:osVersion:completion:",
             "mangledName": "$s16protocol_channel15IDOCmdInterfaceP11setAuthCode4code9osVersion10completionySS_SiySbctF",
+            "moduleName": "protocol_channel",
+            "genericSig": "<τ_0_0 where τ_0_0 : protocol_channel.IDOCmdInterface>",
+            "sugared_genericSig": "<Self where Self : protocol_channel.IDOCmdInterface>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setEncryptedAuthData",
+            "printedName": "setEncryptedAuthData(macAddress:data:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "IDOEncryptedAuthData",
+                "printedName": "protocol_channel.IDOEncryptedAuthData",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@protocol_channel@objc(pl)IDOCmdInterface(im)setEncryptedAuthDataWithMacAddress:data:completion:",
+            "mangledName": "$s16protocol_channel15IDOCmdInterfaceP20setEncryptedAuthData10macAddress4data10completionySS_AA012IDOEncryptedgH0CySbctF",
+            "moduleName": "protocol_channel",
+            "genericSig": "<τ_0_0 where τ_0_0 : protocol_channel.IDOCmdInterface>",
+            "sugared_genericSig": "<Self where Self : protocol_channel.IDOCmdInterface>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getEncryptedAuthData",
+            "printedName": "getEncryptedAuthData(macAddress:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.IDOEncryptedAuthData?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "protocol_channel.IDOEncryptedAuthData?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOEncryptedAuthData",
+                        "printedName": "protocol_channel.IDOEncryptedAuthData",
+                        "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@protocol_channel@objc(pl)IDOCmdInterface(im)getEncryptedAuthDataWithMacAddress:completion:",
+            "mangledName": "$s16protocol_channel15IDOCmdInterfaceP20getEncryptedAuthData10macAddress10completionySS_yAA012IDOEncryptedgH0CSgctF",
             "moduleName": "protocol_channel",
             "genericSig": "<τ_0_0 where τ_0_0 : protocol_channel.IDOCmdInterface>",
             "sugared_genericSig": "<Self where Self : protocol_channel.IDOCmdInterface>",
@@ -483742,6 +485902,535 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "protocol_channel"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "IDOEncryptedAuthData",
+        "printedName": "IDOEncryptedAuthData",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "authData",
+            "printedName": "authData",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.UInt8]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt8",
+                    "printedName": "Swift.UInt8",
+                    "usr": "s:s5UInt8V"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(py)authData",
+            "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC04authE0Says5UInt8VGvp",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.UInt8]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UInt8",
+                        "printedName": "Swift.UInt8",
+                        "usr": "s:s5UInt8V"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(im)authData",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC04authE0Says5UInt8VGvg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.UInt8]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UInt8",
+                        "printedName": "Swift.UInt8",
+                        "usr": "s:s5UInt8V"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(im)setAuthData:",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC04authE0Says5UInt8VGvs",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel20IDOEncryptedAuthDataC04authE0Says5UInt8VGvM",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC04authE0Says5UInt8VGvM",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "encryptedVersion",
+            "printedName": "encryptedVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(py)encryptedVersion",
+            "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC16encryptedVersionSivp",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(im)encryptedVersion",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC16encryptedVersionSivg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(im)setEncryptedVersion:",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC16encryptedVersionSivs",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel20IDOEncryptedAuthDataC16encryptedVersionSivM",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC16encryptedVersionSivM",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "authLength",
+            "printedName": "authLength",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(py)authLength",
+            "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC10authLengthSivp",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(im)authLength",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC10authLengthSivg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(im)setAuthLength:",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC10authLengthSivs",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel20IDOEncryptedAuthDataC10authLengthSivM",
+                "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC10authLengthSivM",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(authData:encryptedVersion:authLength:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "IDOEncryptedAuthData",
+                "printedName": "protocol_channel.IDOEncryptedAuthData",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.UInt8]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt8",
+                    "printedName": "Swift.UInt8",
+                    "usr": "s:s5UInt8V"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(im)initWithAuthData:encryptedVersion:authLength:",
+            "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC04authE016encryptedVersion0F6LengthACSays5UInt8VG_S2itcfc",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "IDOEncryptedAuthData",
+                "printedName": "protocol_channel.IDOEncryptedAuthData",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EncryptedAuthData",
+                "printedName": "protocol_channel.EncryptedAuthData",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16protocol_channel20IDOEncryptedAuthDataC4fromAcA09EncrypteddE0V_tcfc",
+            "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC4fromAcA09EncrypteddE0V_tcfc",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "Convenience"
+            ],
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Function",
+            "name": "toPigeon",
+            "printedName": "toPigeon()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EncryptedAuthData",
+                "printedName": "protocol_channel.EncryptedAuthData",
+                "usr": "s:16protocol_channel17EncryptedAuthDataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16protocol_channel20IDOEncryptedAuthDataC8toPigeonAA09EncrypteddE0VyF",
+            "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC8toPigeonAA09EncrypteddE0VyF",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "IDOEncryptedAuthData",
+                "printedName": "protocol_channel.IDOEncryptedAuthData",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData(im)init",
+            "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataCACycfc",
+            "moduleName": "protocol_channel",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@protocol_channel@objc(cs)IDOEncryptedAuthData",
+        "mangledName": "$s16protocol_channel20IDOEncryptedAuthDataC",
+        "moduleName": "protocol_channel",
+        "isOpen": true,
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -572607,6 +575296,103 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "isMenstrualEnd",
+            "printedName": "isMenstrualEnd",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@protocol_channel@objc(cs)IDOHistoricalMenstruationParamItem(py)isMenstrualEnd",
+            "mangledName": "$s16protocol_channel34IDOHistoricalMenstruationParamItemC14isMenstrualEndSivp",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOHistoricalMenstruationParamItem(im)isMenstrualEnd",
+                "mangledName": "$s16protocol_channel34IDOHistoricalMenstruationParamItemC14isMenstrualEndSivg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(cs)IDOHistoricalMenstruationParamItem(im)setIsMenstrualEnd:",
+                "mangledName": "$s16protocol_channel34IDOHistoricalMenstruationParamItemC14isMenstrualEndSivs",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel34IDOHistoricalMenstruationParamItemC14isMenstrualEndSivM",
+                "mangledName": "$s16protocol_channel34IDOHistoricalMenstruationParamItemC14isMenstrualEndSivM",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "TypeDecl",
             "name": "CodingKeys",
             "printedName": "CodingKeys",
@@ -572914,6 +575700,44 @@
                 "mangledName": "$s16protocol_channel34IDOHistoricalMenstruationParamItemC10CodingKeysO17ovulationAfterDayyA2EmF",
                 "moduleName": "protocol_channel",
                 "fixedbinaryorder": 7
+              },
+              {
+                "kind": "Var",
+                "name": "isMenstrualEnd",
+                "printedName": "isMenstrualEnd",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(protocol_channel.IDOHistoricalMenstruationParamItem.CodingKeys.Type) -> protocol_channel.IDOHistoricalMenstruationParamItem.CodingKeys",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodingKeys",
+                        "printedName": "protocol_channel.IDOHistoricalMenstruationParamItem.CodingKeys",
+                        "usr": "s:16protocol_channel34IDOHistoricalMenstruationParamItemC10CodingKeysO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "protocol_channel.IDOHistoricalMenstruationParamItem.CodingKeys.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CodingKeys",
+                            "printedName": "protocol_channel.IDOHistoricalMenstruationParamItem.CodingKeys",
+                            "usr": "s:16protocol_channel34IDOHistoricalMenstruationParamItemC10CodingKeysO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:16protocol_channel34IDOHistoricalMenstruationParamItemC10CodingKeysO14isMenstrualEndyA2EmF",
+                "mangledName": "$s16protocol_channel34IDOHistoricalMenstruationParamItemC10CodingKeysO14isMenstrualEndyA2EmF",
+                "moduleName": "protocol_channel",
+                "fixedbinaryorder": 8
               },
               {
                 "kind": "Constructor",
@@ -573245,7 +576069,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(year:mon:day:menstrualDay:cycleDay:ovulationIntervalDay:ovulationBeforeDay:ovulationAfterDay:)",
+            "printedName": "init(year:mon:day:menstrualDay:cycleDay:ovulationIntervalDay:ovulationBeforeDay:ovulationAfterDay:isMenstrualEnd:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -573300,11 +576124,18 @@
                 "name": "Int",
                 "printedName": "Swift.Int",
                 "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
               }
             ],
             "declKind": "Constructor",
-            "usr": "c:@M@protocol_channel@objc(cs)IDOHistoricalMenstruationParamItem(im)initWithYear:mon:day:menstrualDay:cycleDay:ovulationIntervalDay:ovulationBeforeDay:ovulationAfterDay:",
-            "mangledName": "$s16protocol_channel34IDOHistoricalMenstruationParamItemC4year3mon3day12menstrualDay05cycleK0017ovulationIntervalK00m6BeforeK00m5AfterK0ACSi_S7itcfc",
+            "usr": "c:@M@protocol_channel@objc(cs)IDOHistoricalMenstruationParamItem(im)initWithYear:mon:day:menstrualDay:cycleDay:ovulationIntervalDay:ovulationBeforeDay:ovulationAfterDay:isMenstrualEnd:",
+            "mangledName": "$s16protocol_channel34IDOHistoricalMenstruationParamItemC4year3mon3day12menstrualDay05cycleK0017ovulationIntervalK00m6BeforeK00m5AfterK014isMenstrualEndACSi_S8itcfc",
             "moduleName": "protocol_channel",
             "declAttributes": [
               "AccessControl",
@@ -829191,875 +832022,875 @@
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 5224,
+      "offset": 6711,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 5259,
+      "offset": 6746,
       "length": 2,
       "value": "-2"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 7494,
+      "offset": 8981,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 7902,
+      "offset": 9389,
       "length": 4,
       "value": "0x01"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 7924,
+      "offset": 9411,
       "length": 4,
       "value": "0x02"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 7943,
+      "offset": 9430,
       "length": 4,
       "value": "0x03"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 7962,
+      "offset": 9449,
       "length": 4,
       "value": "0x04"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 7984,
+      "offset": 9471,
       "length": 4,
       "value": "0x05"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8009,
+      "offset": 9496,
       "length": 4,
       "value": "0x06"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8033,
+      "offset": 9520,
       "length": 4,
       "value": "0x07"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8058,
+      "offset": 9545,
       "length": 4,
       "value": "0x08"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8084,
+      "offset": 9571,
       "length": 4,
       "value": "0x09"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8110,
+      "offset": 9597,
       "length": 4,
       "value": "0x0a"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8135,
+      "offset": 9622,
       "length": 4,
       "value": "0x0b"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8160,
+      "offset": 9647,
       "length": 4,
       "value": "0x0c"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8182,
+      "offset": 9669,
       "length": 4,
       "value": "0x0d"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8204,
+      "offset": 9691,
       "length": 4,
       "value": "0x0e"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8230,
+      "offset": 9717,
       "length": 4,
       "value": "0x10"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8251,
+      "offset": 9738,
       "length": 4,
       "value": "0x11"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8273,
+      "offset": 9760,
       "length": 4,
       "value": "0x12"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8300,
+      "offset": 9787,
       "length": 4,
       "value": "0x13"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8322,
+      "offset": 9809,
       "length": 4,
       "value": "0x14"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8346,
+      "offset": 9833,
       "length": 4,
       "value": "0x15"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8371,
+      "offset": 9858,
       "length": 4,
       "value": "0x16"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8396,
+      "offset": 9883,
       "length": 4,
       "value": "0x17"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8421,
+      "offset": 9908,
       "length": 4,
       "value": "0x20"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8443,
+      "offset": 9930,
       "length": 4,
       "value": "0x21"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8466,
+      "offset": 9953,
       "length": 4,
       "value": "0x23"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8490,
+      "offset": 9977,
       "length": 4,
       "value": "0x24"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8522,
+      "offset": 10009,
       "length": 4,
       "value": "0x25"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8545,
+      "offset": 10032,
       "length": 4,
       "value": "0x26"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8568,
+      "offset": 10055,
       "length": 4,
       "value": "0x27"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8594,
+      "offset": 10081,
       "length": 4,
       "value": "0x28"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8618,
+      "offset": 10105,
       "length": 4,
       "value": "0x29"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8643,
+      "offset": 10130,
       "length": 4,
       "value": "0x2a"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8665,
+      "offset": 10152,
       "length": 4,
       "value": "0x2b"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8688,
+      "offset": 10175,
       "length": 4,
       "value": "0x2c"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8713,
+      "offset": 10200,
       "length": 4,
       "value": "0x2d"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8735,
+      "offset": 10222,
       "length": 4,
       "value": "0x2e"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8759,
+      "offset": 10246,
       "length": 4,
       "value": "0x2f"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8780,
+      "offset": 10267,
       "length": 4,
       "value": "0x30"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8803,
+      "offset": 10290,
       "length": 4,
       "value": "0x31"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8826,
+      "offset": 10313,
       "length": 4,
       "value": "0x32"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8849,
+      "offset": 10336,
       "length": 4,
       "value": "0x33"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8876,
+      "offset": 10363,
       "length": 4,
       "value": "0x34"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8898,
+      "offset": 10385,
       "length": 4,
       "value": "0x35"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8919,
+      "offset": 10406,
       "length": 4,
       "value": "0x36"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 9555,
+      "offset": 11042,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 10336,
+      "offset": 11823,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 12478,
+      "offset": 13965,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 13273,
+      "offset": 14760,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 13728,
+      "offset": 15215,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 14172,
+      "offset": 15659,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 14675,
+      "offset": 16162,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 15127,
+      "offset": 16614,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 15641,
+      "offset": 17128,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 16131,
+      "offset": 17618,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 16633,
+      "offset": 18120,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 17074,
+      "offset": 18561,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 17506,
+      "offset": 18993,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 17956,
+      "offset": 19443,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 18432,
+      "offset": 19919,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 18964,
+      "offset": 20451,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 19424,
+      "offset": 20911,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 19884,
+      "offset": 21371,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 20342,
+      "offset": 21829,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 21420,
+      "offset": 22907,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 21888,
+      "offset": 23375,
       "length": 17,
       "value": "\"{\"operate\":2}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 24370,
+      "offset": 25857,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 26956,
+      "offset": 28443,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 27436,
+      "offset": 28923,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 27905,
+      "offset": 29392,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 28530,
+      "offset": 30017,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 28992,
+      "offset": 30479,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 29438,
+      "offset": 30925,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 29920,
+      "offset": 31407,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 31126,
+      "offset": 32613,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 31594,
+      "offset": 33081,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 32066,
+      "offset": 33553,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 32603,
+      "offset": 34090,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 33064,
+      "offset": 34551,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 33518,
+      "offset": 35005,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 33964,
+      "offset": 35451,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 34845,
+      "offset": 36332,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 35319,
+      "offset": 36806,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 35765,
+      "offset": 37252,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 36239,
+      "offset": 37726,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 36700,
+      "offset": 38187,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 37171,
+      "offset": 38658,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 46485,
+      "offset": 47972,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 47464,
+      "offset": 48951,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 54087,
+      "offset": 55574,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 59838,
+      "offset": 61330,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 64368,
+      "offset": 65860,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 69444,
+      "offset": 70936,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 72014,
+      "offset": 73506,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 72839,
+      "offset": 74331,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 75604,
+      "offset": 77096,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 76097,
+      "offset": 77589,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 80632,
+      "offset": 82124,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 81138,
+      "offset": 82630,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 81573,
+      "offset": 83065,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 81983,
+      "offset": 83475,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 82444,
+      "offset": 83936,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 82903,
+      "offset": 84395,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 83360,
+      "offset": 84852,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 83812,
+      "offset": 85304,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 85371,
+      "offset": 86863,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 88034,
+      "offset": 89526,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 92942,
+      "offset": 94434,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 93430,
+      "offset": 94922,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 98535,
+      "offset": 100027,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 98969,
+      "offset": 100461,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 99982,
+      "offset": 101474,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 100985,
+      "offset": 102477,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 101436,
+      "offset": 102928,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 101883,
+      "offset": 103375,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 102362,
+      "offset": 103854,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 103921,
+      "offset": 105413,
       "length": 42,
       "value": "\"{\"operate\":1,\"type\":0,\"version\":0}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 111338,
+      "offset": 112830,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 111795,
+      "offset": 113287,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 114008,
+      "offset": 115500,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "StringLiteral",
-      "offset": 114430,
+      "offset": 115922,
       "length": 4,
       "value": "\"{}\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 147508,
+      "offset": 151669,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/CmdImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 312787,
+      "offset": 316953,
       "length": 5,
       "value": "false"
     },
@@ -839614,217 +842445,217 @@
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 1641,
+      "offset": 2030,
       "length": 10,
       "value": "\"alarm_id\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 1676,
+      "offset": 2065,
       "length": 11,
       "value": "\"delay_min\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 1767,
+      "offset": 2156,
       "length": 8,
       "value": "\"repeat\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 1803,
+      "offset": 2192,
       "length": 14,
       "value": "\"repeat_times\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 1844,
+      "offset": 2233,
       "length": 14,
       "value": "\"shock_on_off\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 1910,
+      "offset": 2299,
       "length": 18,
       "value": "\"tsnooze_duration\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5002,
+      "offset": 5417,
       "length": 4,
       "value": "0x00"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5024,
+      "offset": 5439,
       "length": 4,
       "value": "0x01"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5049,
+      "offset": 5464,
       "length": 4,
       "value": "0x02"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5076,
+      "offset": 5491,
       "length": 4,
       "value": "0x03"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5097,
+      "offset": 5512,
       "length": 4,
       "value": "0x04"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5123,
+      "offset": 5538,
       "length": 4,
       "value": "0x05"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5147,
+      "offset": 5562,
       "length": 4,
       "value": "0x06"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5169,
+      "offset": 5584,
       "length": 4,
       "value": "0x07"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5228,
+      "offset": 5643,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5231,
+      "offset": 5646,
       "length": 7,
       "value": "1"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5240,
+      "offset": 5655,
       "length": 9,
       "value": "2"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5251,
+      "offset": 5666,
       "length": 8,
       "value": "3"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5261,
+      "offset": 5676,
       "length": 6,
       "value": "4"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5269,
+      "offset": 5684,
       "length": 8,
       "value": "5"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5279,
+      "offset": 5694,
       "length": 6,
       "value": "6"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5348,
+      "offset": 5763,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5369,
+      "offset": 5784,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 5392,
+      "offset": 5807,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 5626,
+      "offset": 6041,
       "length": 6,
       "value": "\"item\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 6975,
+      "offset": 7783,
       "length": 10,
       "value": "\"alarm_id\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 7010,
+      "offset": 7818,
       "length": 11,
       "value": "\"delay_min\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 7101,
+      "offset": 7909,
       "length": 8,
       "value": "\"repeat\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 7137,
+      "offset": 7945,
       "length": 14,
       "value": "\"repeat_times\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 7178,
+      "offset": 7986,
       "length": 14,
       "value": "\"shock_on_off\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOAlarmModel.swift",
       "kind": "StringLiteral",
-      "offset": 7244,
+      "offset": 8052,
       "length": 18,
       "value": "\"tsnooze_duration\""
     },
@@ -844850,37 +847681,51 @@
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOHistoricalMenstruationParamModel.swift",
       "kind": "StringLiteral",
-      "offset": 2111,
+      "offset": 2193,
       "length": 15,
       "value": "\"menstrual_day\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOHistoricalMenstruationParamModel.swift",
       "kind": "StringLiteral",
-      "offset": 2151,
+      "offset": 2233,
       "length": 11,
       "value": "\"cycle_day\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOHistoricalMenstruationParamModel.swift",
       "kind": "StringLiteral",
-      "offset": 2199,
+      "offset": 2281,
       "length": 24,
       "value": "\"ovulation_interval_day\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOHistoricalMenstruationParamModel.swift",
       "kind": "StringLiteral",
-      "offset": 2258,
+      "offset": 2340,
       "length": 22,
       "value": "\"ovulation_before_day\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOHistoricalMenstruationParamModel.swift",
       "kind": "StringLiteral",
-      "offset": 2314,
+      "offset": 2396,
       "length": 21,
       "value": "\"ovulation_after_day\""
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOHistoricalMenstruationParamModel.swift",
+      "kind": "StringLiteral",
+      "offset": 2448,
+      "length": 18,
+      "value": "\"is_menstrual_end\""
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOHistoricalMenstruationParamModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2653,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/Model\/IDOHotStartParamModel.swift",
@@ -848547,34 +851392,34 @@
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/IDOSDK.swift",
       "kind": "StringLiteral",
       "offset": 1777,
-      "length": 7,
-      "value": "\"4.5.9\""
+      "length": 8,
+      "value": "\"4.5.10\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/IDOSDK.swift",
       "kind": "StringLiteral",
-      "offset": 1842,
+      "offset": 1843,
       "length": 21,
-      "value": "\"2026-10-08 14:30:38\""
+      "value": "\"2026-10-20 09:10:39\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/IDOSDK.swift",
       "kind": "StringLiteral",
-      "offset": 1940,
+      "offset": 1941,
       "length": 8,
       "value": "\"4.0.16\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/IDOSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2029,
+      "offset": 2030,
       "length": 7,
       "value": "\"2.0.9\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/IDOSDK.swift",
       "kind": "StringLiteral",
-      "offset": 2112,
+      "offset": 2113,
       "length": 8,
       "value": "\"3.7.12\""
     },

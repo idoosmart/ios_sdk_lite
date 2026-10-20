@@ -150,7 +150,7 @@
 		</data>
 		<key>ios-arm64/native_channel.framework/native_channel</key>
 		<data>
-		HcqpwzRhjBRBAoyf9IbWpGGR4xs=
+		fJCPLJrqZ+LYm6oWQrSyGEDWnDc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/Headers/ActVersion.h</key>
 		<data>
@@ -318,7 +318,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		N6X3/NkhsvIghqFlKqTCgtm65K0=
+		Tp6FsASM2Vh5NciF1cfbNl/tWVc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -326,7 +326,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		KRdwDxFbk0My9Jip0n4gF+TqQ+8=
+		BgMGq0OJyjWa8XjBKZ1eaGAsdLs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -338,7 +338,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/native_channel</key>
 		<data>
-		DqJmw1Gw8BwTiFZSt+OYfK56aqU=
+		PUyiUWPpuug/6Ks5fm1sbX9yQ18=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -743,11 +743,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			HcqpwzRhjBRBAoyf9IbWpGGR4xs=
+			fJCPLJrqZ+LYm6oWQrSyGEDWnDc=
 			</data>
 			<key>hash2</key>
 			<data>
-			RYqUs/jvAOcPtlNUJU5x3EoZZQ+ioO0N355bpdZM0WA=
+			4mlzNM1F8vmmz1u2BG5IpQGvRv8IHZM+3utx8yKBi+U=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/Headers/ActVersion.h</key>
@@ -1205,11 +1205,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			N6X3/NkhsvIghqFlKqTCgtm65K0=
+			Tp6FsASM2Vh5NciF1cfbNl/tWVc=
 			</data>
 			<key>hash2</key>
 			<data>
-			3ZuCvx6ZwpvOK7yrKiJKg9LjXhvz1nSDObVALEGEoQ4=
+			y1oHOUEqSbVWaCli2uXchPnIrdDesLA4wjuPNmWOO3Y=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/_CodeSignature/CodeRequirements</key>
@@ -1227,11 +1227,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			KRdwDxFbk0My9Jip0n4gF+TqQ+8=
+			BgMGq0OJyjWa8XjBKZ1eaGAsdLs=
 			</data>
 			<key>hash2</key>
 			<data>
-			qW/nEv+yhYHhfDjfa7qnanCr4djt6WdAwdxfMWtuR/o=
+			c4E6KYVP2mPpb68sV52rGC7jckAXLXxQBZ9FSHOGJq0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/native_channel.framework/_CodeSignature/CodeResources</key>
@@ -1260,11 +1260,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			DqJmw1Gw8BwTiFZSt+OYfK56aqU=
+			PUyiUWPpuug/6Ks5fm1sbX9yQ18=
 			</data>
 			<key>hash2</key>
 			<data>
-			J9SfPhDnRZSixEtmw08W8nZwl5nSraKoGyQXDYX27JE=
+			v7GziG36ItFq+k4a1uEfY9sbyRFIjmDYn1nu9Q3yA8g=
 			</data>
 		</dict>
 	</dict>
