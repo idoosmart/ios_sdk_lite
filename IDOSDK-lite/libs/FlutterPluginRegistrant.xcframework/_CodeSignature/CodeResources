@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/FlutterPluginRegistrant</key>
 		<data>
-		qDPOgGTxrxIY62LF+ZWfSsotTwE=
+		G5GIwfKDZiwgGDYg+Fg7rp2oXeU=
 		</data>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/Headers/FlutterPluginRegistrant-umbrella.h</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/FlutterPluginRegistrant</key>
 		<data>
-		nK9WMsmQlipUkjNSjfbX+ui9a9Q=
+		8RBI76J9WnizNicDKgkN2h9NM+8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/Headers/FlutterPluginRegistrant-umbrella.h</key>
 		<data>
@@ -71,11 +71,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qDPOgGTxrxIY62LF+ZWfSsotTwE=
+			G5GIwfKDZiwgGDYg+Fg7rp2oXeU=
 			</data>
 			<key>hash2</key>
 			<data>
-			2pYIGQQC1Yx+MW44/MRgsDBCqR/CIF4dsFubacMueUM=
+			cic3lFl584mi/zqbIHqeH/v6M00JQxv2WRtwmQJ4kz0=
 			</data>
 		</dict>
 		<key>ios-arm64/FlutterPluginRegistrant.framework/Headers/FlutterPluginRegistrant-umbrella.h</key>
@@ -126,11 +126,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			nK9WMsmQlipUkjNSjfbX+ui9a9Q=
+			8RBI76J9WnizNicDKgkN2h9NM+8=
 			</data>
 			<key>hash2</key>
 			<data>
-			NLONjWBv7Pj6LpDKnll5yfvm3dZ7FF5NhmHD1+SjjzE=
+			oG5rHU/7oSHpzNJgeQlJYUYBuAafvFkzO0oNOoKUjPs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FlutterPluginRegistrant.framework/Headers/FlutterPluginRegistrant-umbrella.h</key>
