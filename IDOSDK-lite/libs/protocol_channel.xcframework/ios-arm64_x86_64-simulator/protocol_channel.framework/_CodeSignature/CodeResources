@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/protocol_channel-Swift.h</key>
 		<data>
-		h10o0iowW1gNU4fSWJ7OYu/1hjY=
+		YYm27OWb463oRrE8f8yDh1XHyb4=
 		</data>
 		<key>Headers/protocol_channel-umbrella.h</key>
 		<data>
@@ -26,51 +26,51 @@
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		zMpPIWjHW5mUw0h/hKC9kS4QcCM=
+		Z8/22YcKDg+6m9QrNSNKE6YtRFI=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		oTs4kooMVHArCaeQ+Ch74uBnsTU=
+		HSbcVW6KRpMPpegTEajfBc/85vY=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		TvJ6ok9u2vU+gux2SSxIQ9TuAMI=
+		ogKQ72t5x9n75iL2afO8GB60cJc=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		i09WAQIu6KStjX/rpeDAwGBy4ic=
+		rQ/6doLtEOZLoKdCbnmu/WgzCjI=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		uFRibr2x+JoGbnODX1yOobfInpI=
+		8gzDXgH3pu0s+XhDd5NrXOi9yyM=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		i09WAQIu6KStjX/rpeDAwGBy4ic=
+		rQ/6doLtEOZLoKdCbnmu/WgzCjI=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		7uGxt7mv/5WmOXE46oEh5bhAT8o=
+		zZbzVdD8lO3KPIS+hdB6zpG8OAA=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		TvJ6ok9u2vU+gux2SSxIQ9TuAMI=
+		ogKQ72t5x9n75iL2afO8GB60cJc=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		AXOj8tg/MEDBjxhljwhSHdqC1fI=
+		iHslkSIvHHns82jKDZkYK/UGNPc=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		/iYLRHi2VDGJupkcNxcPgrN1Fkw=
+		/lsnvI/Aykg22WdcgGRDeKoZdK8=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		AXOj8tg/MEDBjxhljwhSHdqC1fI=
+		iHslkSIvHHns82jKDZkYK/UGNPc=
 		</data>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Yu6hcZaDGGHAdcGx8PnH8gc44mA=
+		rb7OlY15B4SAhrnEwLfteVbJvSU=
 		</data>
 		<key>icon_assets.bundle/com.360buy.jdmobile_100.png</key>
 		<data>
@@ -314,7 +314,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mTVCJFM4o/5vrvZljtr0m71IIQx0+lFgv8FKLijaQFI=
+			1b3ziEF4s9iAudclCUEex8d42Whow9h2C6SDeR+UpWQ=
 			</data>
 		</dict>
 		<key>Headers/protocol_channel-umbrella.h</key>
@@ -335,84 +335,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qjoJK7LwBVQwDybC9XRZZ5XusmZBaBT47HjK9g8JS7I=
+			X4QNYzwN394ZjYMERbfbR9hIeVcMG+3Sqcy3VsGrPC0=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NRZySvUdkX+WOMmru5tcfTyoqbBJ5IjnqG+3jbRAM3c=
+			PVt8SLf4MDu6GDo8zLvqZRwHwhSXVGBUFIyUuU3dJZo=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dIA6ZiYBEhELlNkmloA05+rDc5+ENatDfDQPZzBciUQ=
+			5IJnFm8IRQAs3ms1SRMjzSqAYoO/43bGiUR6UjapBjE=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aY2Md/dRhQ8HP3uhespjg2PuC1kfjQGJFWn8wFP1f/w=
+			foBQgJqacqTTSerYH7ikcYWaxzAl9DC03ZmI0vIc6Lc=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rObs9FJg40ODGacutPbJpuknKwkgpazGh4eT6QQQITE=
+			w2oQwsKmkbl2lreWfbROTLFnA5pYcCTcb1UfZUuyDy0=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aY2Md/dRhQ8HP3uhespjg2PuC1kfjQGJFWn8wFP1f/w=
+			foBQgJqacqTTSerYH7ikcYWaxzAl9DC03ZmI0vIc6Lc=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v7V/xd0bRFh6W06FoWox1D+7KweLQvsefiKNNxO3OF4=
+			HTkMw2V3Z5D0foL8Heft4SQDTSQpvNX6l1tpyibB+/o=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dIA6ZiYBEhELlNkmloA05+rDc5+ENatDfDQPZzBciUQ=
+			5IJnFm8IRQAs3ms1SRMjzSqAYoO/43bGiUR6UjapBjE=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vdSzGrhlZWp10Zbyvy5jfZnNyHlpvMz7QPsrqT5mTCo=
+			81AEbQDOJxmOUR50VIkN1Qn+ZO/mqtTz9utqPtlfpZY=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yHilenFZ476sVuHyn8PWMwMYL7B1L/XDBhNchFFqaBY=
+			uPnPC2+r9GZFimTnUptVJZ0cjkp2gMWXPNHdSuIC1Bw=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vdSzGrhlZWp10Zbyvy5jfZnNyHlpvMz7QPsrqT5mTCo=
+			81AEbQDOJxmOUR50VIkN1Qn+ZO/mqtTz9utqPtlfpZY=
 			</data>
 		</dict>
 		<key>Modules/protocol_channel.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8SehNeKqwfnYMklbrZTa4rFyXX79oX0SyJRb/jj2Ohg=
+			iAD5FT+GbxlAhg7qsnzGXZcWhdcXua/10Pc+JttwhTk=
 			</data>
 		</dict>
 		<key>icon_assets.bundle/com.360buy.jdmobile_100.png</key>

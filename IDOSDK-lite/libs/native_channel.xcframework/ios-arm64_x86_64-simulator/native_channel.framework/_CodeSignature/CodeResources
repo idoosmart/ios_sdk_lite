@@ -78,7 +78,7 @@
 		</data>
 		<key>Headers/Nordic.g.h</key>
 		<data>
-		aBW2alJFsvHpMZCn5sx7LHNpEBw=
+		w6vYYYcaht5kHkvSspdTRFdL/Lo=
 		</data>
 		<key>Headers/OTAStatus.h</key>
 		<data>
@@ -110,7 +110,7 @@
 		</data>
 		<key>Headers/native_channel-Swift.h</key>
 		<data>
-		ieV47VgopyTLb/wuMseMpncFpLk=
+		H9N1VXOWzYKKXDxX8YA+Ff6IGu0=
 		</data>
 		<key>Headers/native_channel-umbrella.h</key>
 		<data>
@@ -130,51 +130,51 @@
 		</data>
 		<key>Modules/native_channel.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		+ShBartWiU64/+rNNJo1036PrwM=
+		hfApeVTnsLkbt+61puCYrrg5Jds=
 		</data>
 		<key>Modules/native_channel.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		czypRKvan3ucFMhkhXXCytjyxLE=
+		dA3oGoeIVb7Aab5CjctLm3cmsE8=
 		</data>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		RSDjIhbShKtN9cs4XKAoWKcU0fc=
+		rSBDZOwopKxG1qw/MMmj4aVVgI0=
 		</data>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		LWjtwLkR/NsWgH1kFIoaEuxHgXY=
+		uuo36td0C+pLLB7xE2yyPe+BZlk=
 		</data>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		TjQoOCKAmFlnaQbqYPXsWXd0z28=
+		SQrKZI+Xy+PSb5CntRAg2Kh4a98=
 		</data>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		LWjtwLkR/NsWgH1kFIoaEuxHgXY=
+		uuo36td0C+pLLB7xE2yyPe+BZlk=
 		</data>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		KsBfPsISSjg2v42wX0UmcLAqTxU=
+		yde3c/xufb2dBS1pTctCWZeyhVQ=
 		</data>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		RSDjIhbShKtN9cs4XKAoWKcU0fc=
+		rSBDZOwopKxG1qw/MMmj4aVVgI0=
 		</data>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		xM0uBrHzZ+iy7JI8QvHGsyqwjN4=
+		I6heEiuxxfGH/LbJ3ApaNwbCHpg=
 		</data>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		08hGq6koAfB9Bg15Hvw0nC3pV7o=
+		qxVkvV+ng3WEF8Ub+9Rlu0nfeVI=
 		</data>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		xM0uBrHzZ+iy7JI8QvHGsyqwjN4=
+		I6heEiuxxfGH/LbJ3ApaNwbCHpg=
 		</data>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		TO8cPm5BYa+vON5UUi9E2PorYIs=
+		zfmUijHqp9//58yUrGt2kX+VFbU=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -381,11 +381,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			aBW2alJFsvHpMZCn5sx7LHNpEBw=
+			w6vYYYcaht5kHkvSspdTRFdL/Lo=
 			</data>
 			<key>hash2</key>
 			<data>
-			UUGmgBd9UDrK107AfA3R0bYaoIJTmg4ew93pEzxGUKs=
+			fcAcroQoF2DLgIsslNYtm+VWewbReyEVL4NXvJNlUWM=
 			</data>
 		</dict>
 		<key>Headers/OTAStatus.h</key>
@@ -469,11 +469,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ieV47VgopyTLb/wuMseMpncFpLk=
+			H9N1VXOWzYKKXDxX8YA+Ff6IGu0=
 			</data>
 			<key>hash2</key>
 			<data>
-			jvQ2+nZsVKmGPNuqVXkAlxH62s29pK+hhJzBcoYFxKU=
+			VpJsJchRNJFctYZcX7+tKmfa1foqdOylq3IUXqCZ6Nk=
 			</data>
 		</dict>
 		<key>Headers/native_channel-umbrella.h</key>
@@ -513,132 +513,132 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			+ShBartWiU64/+rNNJo1036PrwM=
+			hfApeVTnsLkbt+61puCYrrg5Jds=
 			</data>
 			<key>hash2</key>
 			<data>
-			zfj5KyAYIPGFr7huuJSsrkEyyVl3IWZp6wzO0whXaTI=
+			O6gBCMdkPaZ7AKz7sRjAHQa57OJAh4qtXHFhEVPg5l4=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			czypRKvan3ucFMhkhXXCytjyxLE=
+			dA3oGoeIVb7Aab5CjctLm3cmsE8=
 			</data>
 			<key>hash2</key>
 			<data>
-			pcvcyZCIPgUpiw4ntjjFP2MyYbl/W/QNDikNIuOoWmo=
+			cERjzjmaq90RNpliAGiGxf1LqYX/c5sVxlVxAez3opc=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			RSDjIhbShKtN9cs4XKAoWKcU0fc=
+			rSBDZOwopKxG1qw/MMmj4aVVgI0=
 			</data>
 			<key>hash2</key>
 			<data>
-			37H9qPT0PxscBVJQ6UWBtTPOU0/ta56h7cE9M5mNPk4=
+			tQeUFNr9igNMgqFcqJeAbWjgTaZibKDWJmTTNNafKh4=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			LWjtwLkR/NsWgH1kFIoaEuxHgXY=
+			uuo36td0C+pLLB7xE2yyPe+BZlk=
 			</data>
 			<key>hash2</key>
 			<data>
-			b+f1FNultSUK9VYKY79MzpJKU+FoeVDiA4QPni6WFp8=
+			jwftlneOQwF9K0Kom4gt5AiaKG2+rv2QqCcHovx2Lgk=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			TjQoOCKAmFlnaQbqYPXsWXd0z28=
+			SQrKZI+Xy+PSb5CntRAg2Kh4a98=
 			</data>
 			<key>hash2</key>
 			<data>
-			aaBoCVS0WTfo6zYwh55j/FcFRIry1pqVIlvEzMTPWkw=
+			y4CULwvS4TJSL0g9jIFH6I46fJ5fEsNBJMfDFdN96YU=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			LWjtwLkR/NsWgH1kFIoaEuxHgXY=
+			uuo36td0C+pLLB7xE2yyPe+BZlk=
 			</data>
 			<key>hash2</key>
 			<data>
-			b+f1FNultSUK9VYKY79MzpJKU+FoeVDiA4QPni6WFp8=
+			jwftlneOQwF9K0Kom4gt5AiaKG2+rv2QqCcHovx2Lgk=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			KsBfPsISSjg2v42wX0UmcLAqTxU=
+			yde3c/xufb2dBS1pTctCWZeyhVQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			g4+RbcyMcMlYCIeu1vlOaQKoHf5HeYbfALkzv4aBCAY=
+			6KH2ElUFXXVfkYr84LQw5o9Yy6ptNx3jaTyGrc0WHJQ=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			RSDjIhbShKtN9cs4XKAoWKcU0fc=
+			rSBDZOwopKxG1qw/MMmj4aVVgI0=
 			</data>
 			<key>hash2</key>
 			<data>
-			37H9qPT0PxscBVJQ6UWBtTPOU0/ta56h7cE9M5mNPk4=
+			tQeUFNr9igNMgqFcqJeAbWjgTaZibKDWJmTTNNafKh4=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			xM0uBrHzZ+iy7JI8QvHGsyqwjN4=
+			I6heEiuxxfGH/LbJ3ApaNwbCHpg=
 			</data>
 			<key>hash2</key>
 			<data>
-			wNogEWSO8S8KrHqHeWVGZqVYa2SibPmVJuPUXuGTi5Y=
+			IayvPpyIILTMBgRIqKsIu+6VqeqKHUzIlfU3G+O/K/g=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			08hGq6koAfB9Bg15Hvw0nC3pV7o=
+			qxVkvV+ng3WEF8Ub+9Rlu0nfeVI=
 			</data>
 			<key>hash2</key>
 			<data>
-			ObzEIzWeCpZX11eToSubt9dNDZOGk+V4eTqgETRukPg=
+			E1ClFAaI4ngZA+DY/dgN2kXL9W8zYVgvBO7raz67+BM=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			xM0uBrHzZ+iy7JI8QvHGsyqwjN4=
+			I6heEiuxxfGH/LbJ3ApaNwbCHpg=
 			</data>
 			<key>hash2</key>
 			<data>
-			wNogEWSO8S8KrHqHeWVGZqVYa2SibPmVJuPUXuGTi5Y=
+			IayvPpyIILTMBgRIqKsIu+6VqeqKHUzIlfU3G+O/K/g=
 			</data>
 		</dict>
 		<key>Modules/native_channel.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			TO8cPm5BYa+vON5UUi9E2PorYIs=
+			zfmUijHqp9//58yUrGt2kX+VFbU=
 			</data>
 			<key>hash2</key>
 			<data>
-			ifaPas2pZuctDrIkftqz6DuWT3SAPlyMwi58yHavVdc=
+			VxXIyeyaR6rETXRluUBbA0Vpwt6EaBViUlLSmlIUQDE=
 			</data>
 		</dict>
 	</dict>
