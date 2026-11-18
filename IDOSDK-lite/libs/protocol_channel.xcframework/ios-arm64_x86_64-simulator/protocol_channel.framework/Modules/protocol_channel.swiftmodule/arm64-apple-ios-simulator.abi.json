@@ -261052,6 +261052,88 @@
             "fixedbinaryorder": 24
           },
           {
+            "kind": "Var",
+            "name": "spo2Track",
+            "printedName": "spo2Track",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.ApiSyncDataType.Type) -> protocol_channel.ApiSyncDataType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ApiSyncDataType",
+                    "printedName": "protocol_channel.ApiSyncDataType",
+                    "usr": "s:16protocol_channel15ApiSyncDataTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "protocol_channel.ApiSyncDataType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ApiSyncDataType",
+                        "printedName": "protocol_channel.ApiSyncDataType",
+                        "usr": "s:16protocol_channel15ApiSyncDataTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16protocol_channel15ApiSyncDataTypeO9spo2TrackyA2CmF",
+            "mangledName": "$s16protocol_channel15ApiSyncDataTypeO9spo2TrackyA2CmF",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 25
+          },
+          {
+            "kind": "Var",
+            "name": "hrvTrack",
+            "printedName": "hrvTrack",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.ApiSyncDataType.Type) -> protocol_channel.ApiSyncDataType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ApiSyncDataType",
+                    "printedName": "protocol_channel.ApiSyncDataType",
+                    "usr": "s:16protocol_channel15ApiSyncDataTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "protocol_channel.ApiSyncDataType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ApiSyncDataType",
+                        "printedName": "protocol_channel.ApiSyncDataType",
+                        "usr": "s:16protocol_channel15ApiSyncDataTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16protocol_channel15ApiSyncDataTypeO8hrvTrackyA2CmF",
+            "mangledName": "$s16protocol_channel15ApiSyncDataTypeO8hrvTrackyA2CmF",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 26
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(rawValue:)",
@@ -325302,6 +325384,100 @@
           },
           {
             "kind": "Var",
+            "name": "syncV3Spo2Track",
+            "printedName": "syncV3Spo2Track",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel13FuncTableImplC15syncV3Spo2TrackSbvp",
+            "mangledName": "$s16protocol_channel13FuncTableImplC15syncV3Spo2TrackSbvp",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "objc_name": "syncV3Spo2Track",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel13FuncTableImplC15syncV3Spo2TrackSbvg",
+                "mangledName": "$s16protocol_channel13FuncTableImplC15syncV3Spo2TrackSbvg",
+                "moduleName": "protocol_channel",
+                "isOpen": true,
+                "objc_name": "syncV3Spo2Track",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "syncV3HrvTrack",
+            "printedName": "syncV3HrvTrack",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel13FuncTableImplC14syncV3HrvTrackSbvp",
+            "mangledName": "$s16protocol_channel13FuncTableImplC14syncV3HrvTrackSbvp",
+            "moduleName": "protocol_channel",
+            "isOpen": true,
+            "objc_name": "syncV3HrvTrack",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel13FuncTableImplC14syncV3HrvTrackSbvg",
+                "mangledName": "$s16protocol_channel13FuncTableImplC14syncV3HrvTrackSbvg",
+                "moduleName": "protocol_channel",
+                "isOpen": true,
+                "objc_name": "syncV3HrvTrack",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "syncV3SportUseVersion20",
             "printedName": "syncV3SportUseVersion20",
             "children": [
@@ -354329,6 +354505,102 @@
           },
           {
             "kind": "Var",
+            "name": "syncV3Spo2Track",
+            "printedName": "syncV3Spo2Track",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel18FunctionTableModelV15syncV3Spo2TrackSbvp",
+            "mangledName": "$s16protocol_channel18FunctionTableModelV15syncV3Spo2TrackSbvp",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 200,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel18FunctionTableModelV15syncV3Spo2TrackSbvg",
+                "mangledName": "$s16protocol_channel18FunctionTableModelV15syncV3Spo2TrackSbvg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "syncV3HrvTrack",
+            "printedName": "syncV3HrvTrack",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16protocol_channel18FunctionTableModelV14syncV3HrvTrackSbvp",
+            "mangledName": "$s16protocol_channel18FunctionTableModelV14syncV3HrvTrackSbvp",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 201,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16protocol_channel18FunctionTableModelV14syncV3HrvTrackSbvg",
+                "mangledName": "$s16protocol_channel18FunctionTableModelV14syncV3HrvTrackSbvg",
+                "moduleName": "protocol_channel",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "syncV3SportUseVersion20",
             "printedName": "syncV3SportUseVersion20",
             "children": [
@@ -354347,7 +354619,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 200,
+            "fixedbinaryorder": 202,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354395,7 +354667,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 201,
+            "fixedbinaryorder": 203,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354443,7 +354715,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 202,
+            "fixedbinaryorder": 204,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354491,7 +354763,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 203,
+            "fixedbinaryorder": 205,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354539,7 +354811,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 204,
+            "fixedbinaryorder": 206,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354587,7 +354859,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 205,
+            "fixedbinaryorder": 207,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354635,7 +354907,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 206,
+            "fixedbinaryorder": 208,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354683,7 +354955,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 207,
+            "fixedbinaryorder": 209,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354731,7 +355003,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 208,
+            "fixedbinaryorder": 210,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354779,7 +355051,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 209,
+            "fixedbinaryorder": 211,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354827,7 +355099,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 210,
+            "fixedbinaryorder": 212,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354875,7 +355147,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 211,
+            "fixedbinaryorder": 213,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354923,7 +355195,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 212,
+            "fixedbinaryorder": 214,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -354971,7 +355243,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 213,
+            "fixedbinaryorder": 215,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355019,7 +355291,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 214,
+            "fixedbinaryorder": 216,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355067,7 +355339,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 215,
+            "fixedbinaryorder": 217,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355115,7 +355387,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 216,
+            "fixedbinaryorder": 218,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355163,7 +355435,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 217,
+            "fixedbinaryorder": 219,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355211,7 +355483,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 218,
+            "fixedbinaryorder": 220,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355259,7 +355531,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 219,
+            "fixedbinaryorder": 221,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355307,7 +355579,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 220,
+            "fixedbinaryorder": 222,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355355,7 +355627,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 221,
+            "fixedbinaryorder": 223,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355403,7 +355675,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 222,
+            "fixedbinaryorder": 224,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355451,7 +355723,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 223,
+            "fixedbinaryorder": 225,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355499,7 +355771,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 224,
+            "fixedbinaryorder": 226,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355546,7 +355818,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 225,
+            "fixedbinaryorder": 227,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355593,7 +355865,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 226,
+            "fixedbinaryorder": 228,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355640,7 +355912,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 227,
+            "fixedbinaryorder": 229,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355687,7 +355959,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 228,
+            "fixedbinaryorder": 230,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355735,7 +356007,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 229,
+            "fixedbinaryorder": 231,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355783,7 +356055,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 230,
+            "fixedbinaryorder": 232,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355831,7 +356103,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 231,
+            "fixedbinaryorder": 233,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355879,7 +356151,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 232,
+            "fixedbinaryorder": 234,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355927,7 +356199,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 233,
+            "fixedbinaryorder": 235,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -355975,7 +356247,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 234,
+            "fixedbinaryorder": 236,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356023,7 +356295,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 235,
+            "fixedbinaryorder": 237,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356071,7 +356343,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 236,
+            "fixedbinaryorder": 238,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356119,7 +356391,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 237,
+            "fixedbinaryorder": 239,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356167,7 +356439,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 238,
+            "fixedbinaryorder": 240,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356215,7 +356487,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 239,
+            "fixedbinaryorder": 241,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356263,7 +356535,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 240,
+            "fixedbinaryorder": 242,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356311,7 +356583,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 241,
+            "fixedbinaryorder": 243,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356359,7 +356631,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 242,
+            "fixedbinaryorder": 244,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356407,7 +356679,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 243,
+            "fixedbinaryorder": 245,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356455,7 +356727,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 244,
+            "fixedbinaryorder": 246,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356503,7 +356775,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 245,
+            "fixedbinaryorder": 247,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356551,7 +356823,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 246,
+            "fixedbinaryorder": 248,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356599,7 +356871,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 247,
+            "fixedbinaryorder": 249,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356647,7 +356919,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 248,
+            "fixedbinaryorder": 250,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356695,7 +356967,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 249,
+            "fixedbinaryorder": 251,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356743,7 +357015,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 250,
+            "fixedbinaryorder": 252,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356791,7 +357063,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 251,
+            "fixedbinaryorder": 253,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356839,7 +357111,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 252,
+            "fixedbinaryorder": 254,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356887,7 +357159,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 253,
+            "fixedbinaryorder": 255,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356935,7 +357207,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 254,
+            "fixedbinaryorder": 0,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -356983,7 +357255,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 255,
+            "fixedbinaryorder": 1,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357031,7 +357303,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 0,
+            "fixedbinaryorder": 2,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357079,7 +357351,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 1,
+            "fixedbinaryorder": 3,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357127,7 +357399,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 2,
+            "fixedbinaryorder": 4,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357175,7 +357447,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 3,
+            "fixedbinaryorder": 5,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357223,7 +357495,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 4,
+            "fixedbinaryorder": 6,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357271,7 +357543,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 5,
+            "fixedbinaryorder": 7,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357319,7 +357591,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 6,
+            "fixedbinaryorder": 8,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357367,7 +357639,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 7,
+            "fixedbinaryorder": 9,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357415,7 +357687,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 8,
+            "fixedbinaryorder": 10,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357463,7 +357735,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 9,
+            "fixedbinaryorder": 11,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357511,7 +357783,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 10,
+            "fixedbinaryorder": 12,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357559,7 +357831,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 11,
+            "fixedbinaryorder": 13,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357607,7 +357879,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 12,
+            "fixedbinaryorder": 14,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357655,7 +357927,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 13,
+            "fixedbinaryorder": 15,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357703,7 +357975,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 14,
+            "fixedbinaryorder": 16,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357751,7 +358023,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 15,
+            "fixedbinaryorder": 17,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357799,7 +358071,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 16,
+            "fixedbinaryorder": 18,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357847,7 +358119,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 17,
+            "fixedbinaryorder": 19,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357895,7 +358167,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 18,
+            "fixedbinaryorder": 20,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357943,7 +358215,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 19,
+            "fixedbinaryorder": 21,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -357991,7 +358263,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 20,
+            "fixedbinaryorder": 22,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358039,7 +358311,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 21,
+            "fixedbinaryorder": 23,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358087,7 +358359,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 22,
+            "fixedbinaryorder": 24,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358135,7 +358407,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 23,
+            "fixedbinaryorder": 25,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358183,7 +358455,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 24,
+            "fixedbinaryorder": 26,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358231,7 +358503,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 25,
+            "fixedbinaryorder": 27,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358279,7 +358551,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 26,
+            "fixedbinaryorder": 28,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358327,7 +358599,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 27,
+            "fixedbinaryorder": 29,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358375,7 +358647,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 28,
+            "fixedbinaryorder": 30,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358423,7 +358695,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 29,
+            "fixedbinaryorder": 31,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358471,7 +358743,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 30,
+            "fixedbinaryorder": 32,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358519,7 +358791,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 31,
+            "fixedbinaryorder": 33,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358567,7 +358839,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 32,
+            "fixedbinaryorder": 34,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358615,7 +358887,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 33,
+            "fixedbinaryorder": 35,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358663,7 +358935,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 34,
+            "fixedbinaryorder": 36,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358711,7 +358983,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 35,
+            "fixedbinaryorder": 37,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358759,7 +359031,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 36,
+            "fixedbinaryorder": 38,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358807,7 +359079,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 37,
+            "fixedbinaryorder": 39,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358855,7 +359127,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 38,
+            "fixedbinaryorder": 40,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358903,7 +359175,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 39,
+            "fixedbinaryorder": 41,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358951,7 +359223,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 40,
+            "fixedbinaryorder": 42,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -358999,7 +359271,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 41,
+            "fixedbinaryorder": 43,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359047,7 +359319,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 42,
+            "fixedbinaryorder": 44,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359095,7 +359367,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 43,
+            "fixedbinaryorder": 45,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359143,7 +359415,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 44,
+            "fixedbinaryorder": 46,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359191,7 +359463,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 45,
+            "fixedbinaryorder": 47,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359239,7 +359511,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 46,
+            "fixedbinaryorder": 48,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359287,7 +359559,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 47,
+            "fixedbinaryorder": 49,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359335,7 +359607,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 48,
+            "fixedbinaryorder": 50,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359383,7 +359655,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 49,
+            "fixedbinaryorder": 51,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359431,7 +359703,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 50,
+            "fixedbinaryorder": 52,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359479,7 +359751,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 51,
+            "fixedbinaryorder": 53,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359527,7 +359799,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 52,
+            "fixedbinaryorder": 54,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359575,7 +359847,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 53,
+            "fixedbinaryorder": 55,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359623,7 +359895,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 54,
+            "fixedbinaryorder": 56,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359671,7 +359943,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 55,
+            "fixedbinaryorder": 57,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359719,7 +359991,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 56,
+            "fixedbinaryorder": 58,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359767,7 +360039,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 57,
+            "fixedbinaryorder": 59,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359815,7 +360087,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 58,
+            "fixedbinaryorder": 60,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359863,7 +360135,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 59,
+            "fixedbinaryorder": 61,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359911,7 +360183,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 60,
+            "fixedbinaryorder": 62,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -359959,7 +360231,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 61,
+            "fixedbinaryorder": 63,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360007,7 +360279,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 62,
+            "fixedbinaryorder": 64,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360055,7 +360327,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 63,
+            "fixedbinaryorder": 65,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360103,7 +360375,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 64,
+            "fixedbinaryorder": 66,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360151,7 +360423,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 65,
+            "fixedbinaryorder": 67,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360199,7 +360471,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 66,
+            "fixedbinaryorder": 68,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360247,7 +360519,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 67,
+            "fixedbinaryorder": 69,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360295,7 +360567,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 68,
+            "fixedbinaryorder": 70,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360343,7 +360615,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 69,
+            "fixedbinaryorder": 71,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360391,7 +360663,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 70,
+            "fixedbinaryorder": 72,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360439,7 +360711,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 71,
+            "fixedbinaryorder": 73,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360487,7 +360759,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 72,
+            "fixedbinaryorder": 74,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360535,7 +360807,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 73,
+            "fixedbinaryorder": 75,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360583,7 +360855,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 74,
+            "fixedbinaryorder": 76,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360631,7 +360903,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 75,
+            "fixedbinaryorder": 77,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360679,7 +360951,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 76,
+            "fixedbinaryorder": 78,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360727,7 +360999,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 77,
+            "fixedbinaryorder": 79,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360775,7 +361047,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 78,
+            "fixedbinaryorder": 80,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360823,7 +361095,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 79,
+            "fixedbinaryorder": 81,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360871,7 +361143,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 80,
+            "fixedbinaryorder": 82,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360919,7 +361191,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 81,
+            "fixedbinaryorder": 83,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -360967,7 +361239,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 82,
+            "fixedbinaryorder": 84,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361015,7 +361287,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 83,
+            "fixedbinaryorder": 85,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361063,7 +361335,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 84,
+            "fixedbinaryorder": 86,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361111,7 +361383,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 85,
+            "fixedbinaryorder": 87,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361158,7 +361430,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 86,
+            "fixedbinaryorder": 88,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361205,7 +361477,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 87,
+            "fixedbinaryorder": 89,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361252,7 +361524,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 88,
+            "fixedbinaryorder": 90,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361299,7 +361571,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 89,
+            "fixedbinaryorder": 91,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361346,7 +361618,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 90,
+            "fixedbinaryorder": 92,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361393,7 +361665,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 91,
+            "fixedbinaryorder": 93,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361440,7 +361712,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 92,
+            "fixedbinaryorder": 94,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361487,7 +361759,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 93,
+            "fixedbinaryorder": 95,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361534,7 +361806,7 @@
             "declAttributes": [
               "HasStorage"
             ],
-            "fixedbinaryorder": 94,
+            "fixedbinaryorder": 96,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -361565,7 +361837,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(reminderAncs:reminderSnapchat:reminderLine:reminderOutlook:reminderTelegram:reminderViber:reminderVkontakte:reminderChatwork:reminderSlack:reminderTumblr:reminderYahooMail:reminderYahooPinterest:reminderYoutube:reminderGmail:reminderKakaoTalk:reminderOnlyGoogleGmail:reminderOnlyOutlookEmail:reminderOnlyYahooEmail:reminderTiktok:reminderRedbus:reminderDailyhunt:reminderHotstar:reminderInshorts:reminderPaytm:reminderAmazon:reminderFlipkart:reminderNhnEmail:reminderInstantEmail:reminderZohoEmail:reminderExchangeEmail:reminder189Email:reminderVeryFit:reminderGeneral:reminderOther:reminderMattersRemind:reminderMicrosoft:reminderMissedCall:reminderGetAllContact:reminderWhatsappBusiness:reminderEmail:reminderFacebook:reminderMessage:reminderQq:reminderTwitter:reminderWeixin:reminderCalendarGoogle:reminderInstagram:reminderLinkedIn:reminderMessengre:reminderSkype:reminderCalendar:reminderWhatsapp:reminderAlarmClock:reminderSinaWeibo:reminderWeibo:reminderCalling:reminderCallContact:reminderCallNum:reminderPrime:reminderNetflix:reminderGpay:reminderPhonpe:reminderSwiggy:reminderZomato:reminderMakemytrip:reminderJioTv:reminderNiosefit:reminderYtmusic:reminderUber:reminderOla:reminderGoogleMeet:reminderMormaiiSmartwatch:reminderTechnosConnect:reminderEnjoei:reminderAliexpress:reminderShopee:reminderTeams:reminder99Taxi:reminderUberEats:reminderLfood:reminderRappi:reminderMercadoLivre:reminderMagalu:reminderAmericanas:reminderYahoo:reminderMessageIcon:reminderTaobao:reminderDingding:reminderAlipay:reminderToutiao:reminderDouyin:reminderTmall:reminderJd:reminderPinduoduo:reminderBaidu:reminderMeituan:reminderEleme:sportWalk:sportRun:sportByBike:sportOnFoot:sportSwim:sportMountainClimbing:sportBadminton:sportOther:sportFitness:sportSpinning:sportEllipsoid:sportTreadmill:sportSitUp:sportPushUp:sportDumbbell:sportWeightlifting:sportBodybuildingExercise:sportYoga:sportRopeSkipping:sportTableTennis:sportBasketball:sportFootballl:sportVolleyball:sportTennis:sportGolf:sportBaseball:sportSkiing:sportRollerSkating:sportDance:sportStrengthTraining:sportCoreTraining:sportTidyUpRelax:sportTraditionalStrengthTraining:sportOutdoorRun:sportIndoorRun:sportOutdoorCycle:sportIndoorCycle:sportOutdoorWalk:sportIndoorWalk:sportPoolSwim:sportOpenWaterSwim:sportElliptical:sportRower:sportHiit:sportCricket:sportPilates:sportOutdoorFun:sportOtherActivity:sportZumba:sportSurfing:sportFootvolley:sportStandWaterSkiing:sportBattlingRope:sportSkateboard:sportNoticeStepper:sportShowNum:sportAerobicsBodybuildingExercise:sportPullUp:sportHighBar:sportParallelBars:sportTrailRunning:sportPickleBall:sportSnowboard:sportCrossCountrySkiing:getRealtimeData:getLangLibraryV3:getFindPhone:getFindDevice:getUpHandGestureEx:getUpHandGesture:getWeather:getDownloadLanguage:getFactoryReset:getFlashLog:getMultiActivityNoUseApp:getMultiDial:getMenuList:getDoNotDisturbMain3:getVoiceTransmission:setDrinkWaterAddNotifyFlag:setSpo2LowValueRemindAddNotifyFlag:notSupportSmartHeartNotifyFlag:getDeviceLogState:getNewWatchList:getNotifyIconAdaptive:getPressureNotifyFlagMode:getScientificSleep:getSpo2NotifyFlag:getV3Log:getWatchID:getDeviceName:getBatteryLog:getBatteryInfo:getHeatLog:getWalkReminderV3:getSupportV3BleMusic:getSupportGetBleBeepV3:getVeryFitNotSupportPhotoWallpaperV3:getSupportUpdateGps:getUbloxModel:getSupportGetBleMusicInfoVerV3:getBtVersion:getSportsTypeV3:getActivitySwitch:getNoticeIconInformation:getSetMaxItemsNum:getNotifyMsgV3:getScreenBrightnessMain9:getNotice128byte:getNotice250byte:getDeletableMenuListV2:getSupportPairEachConnect:getSupportGetMainSportGoalV3:getBtAddrV2:getSupportBpSetOrMeasurementV2:getMenstrualAddNotifyFlagV3:getSupportSetGetTimeGoalTypeV2:getOxygenDataSupportGradeV3:getSupportSyncActivityDataAltitudeInfo:getBindCodeAuth:getSpo2OffChangeV3:getLevel5HrInterval:getFiveHRInterval:getBleAndBtVersion:getSupportSetGetEmergencyContactV3:getSupportSetRepeatWeekTypeOnScheduleReminderV3:getSupportSetRepeatTypeOnScheduleReminderV3:getSupportSetMenstrualReminderOnOff:getVersionInfo:getMtu:getDeviceUpdateState:getHeartRateModeV2:getStepDataTypeV2:getFastMsgDataV3:getSupportCallingQuickReply:getSupportDataTranGetNewErrorCodeV3:getAutoActivityEndSwitchNotDisplay:getAutoActivityPauseSwitchNotDisplay:getV3AutoActivitySwitch:getAutoActivitySwitchAddBicycle:getAutoActivitySwitchAddSmartRope:getAutoActivitySetGetUseNewStructExchange:getSupportSetGetNoReminderOnWalkReminderV2:getSupportGetSnInfo:getScheduleReminderNotDisplayTitle:getSupportV3LongCityName:getSupportAddNightLevelV2:getSupportDialFrameEncodeFormatArgb6666:getSupportAppSendPhoneSystemInfo:getDeviceControlFastModeAlone:getSupportOnekeyDoubleContact:getSupportSetVoiceAssistantStatus:getSupportFlashLogSize:supportDevReturnMeasuringValue:getSupportGetUnit:getSupportRyzeConnect:getSupportLoopsFit:getSupportTasSmart:getNotSupportSetOvulation:getSupportWalkGoalSteps:getNotSupportDeleteAddSportSort:getSupportSedentaryTensileHabitInfo:getSupportSendGpsLongitudeAndLatitude:getSupportGetV3DeviceBtConnectPhoneModel:getSupportBloodPressureModelFileUpdate:getSupportDisturbHaveRangRepeat:getSupportCalendarReminder:getWatchDailSetAddSize:getSupportSyncOverHighLowHeartData:getSupportPerMinuteOne:getSupportAchievedRemindOnOff:getSupportDrinkPlan:getSupportMakeWatchDialDecodeJpg:getSupportSleepPlan:getSupportDeviceOperateAlgFile:getSupportSportRecordShowConfig:setNoticeMessageStateUseVersion0x20:setScientificSleepSwitch:setTemperatureSwitchHealth:setHeartRateMonitor:setNoReminderOnDrinkReminder:setAgpsOffLine:setAgpsOnLine:setSetV3HeartInterval:setWeatherCity:setDoNotDisturb:setCalorieGoal:setMenstruation:setPressureData:setSpo2Data:setSportModeSort:setActivitySwitch:setNightAutoBrightness:setScreenBrightness5Level:setWalkReminder:setScreenBrightness3Level:setHandWashReminder:setLocalDial:setNotSupportHrHighAlarm:setNotSupportPhotoWallpaper:setPressureHighReminder:setWallpaperOnlyTimeColor:setWallpaperDial:setSupportBreathRate:setSupportCalorieUnit:setSupportSportPlan:setSupportSwimPoolUnit:setSupportV3Bp:setV3GetSportSortField:setWatchDialSort:setGetCalorieDistanceGoal:setMidHighTimeGoal:setNewRetainData:setScheduleReminder:setSet100SportSort:setSet20SportParamSort:setSetMainUiSort:setSetStressCalibration:setSmartHeartRate:setSpo2AllDayOnOff:setSupportAppSendVoiceToBle:setSupportCyclingUnit:setSupportWalkRunUnit:setWalkReminderTimeGoal:setWatchCapacitySizeDisplay:setWatchPhotoPositionMove:setMenuListMain7:setHistoryMenstrual:supportHistoricalMenstruationExchange:supportSetHistoricalMenstruationExchangeVersion21:supportHistoricalMenstruationExchangeVersion31:supportPhysiologicalRecord:setMenstrualAddPregnancy:setNotSurportCalling3SDelay:setSetFitnessGuidance:setSetNotificationStatus:setSetUnreadAppReminder:setSetV3Weather:setSetV3WeatherSunrise:setSetV3WorldTime:setSyncContact:setSyncV3ActivityAddParam:setTransferMusicFile:setWalkReminderAddNotify:setSupportFahrenheit:setGetAlarmSpecify:setAirohaGpsChip:setSupportSecondSportIcon:setSportMediumIcon:setWeatherSunTime:setWeatherAirGrade:setDrinkWaterReminder:supportBatteryReminderSwitch:supportGetFindPhoneSwitch:supportGetFindMyDeviceName:notSupportArmbandWearMode:supportTaskList:supportSyncHealthDataUseUtcTime:supportPetInfo:setRespirationRate:setMaxBloodOxygen:setBleControlMusic:setMainPressure:setNoDisturbAllDayOnOff:setOnlyNoDisturbAllDayOnOff:setOnlyNoDisturbSmartOnOff:setTimeZoneFloat:setTemperatureSwitchSupport:setMsgAllSwitch:setNotSupperCall3Delay:setNoticeMissedCallV2:setOverFindPhone:getHealthSwitchStateSupportV3:setSedentariness:setScreenBrightness:setSetPhoneVoice:setSupportSetCallQuickReplyOnOff:setSupportExchangeSetGpsCoordinates:setSupportV3WeatherAddAtmosphericPressure:setSupportSetV3WeatcherAddSnowDepth:setSupportSetV3WeatcherAddSnowfall:setSupportSetV3WeatcherSendStructVersion04:setSendCalibrationThreshold:getNotSupportAppSendRunPlan:getSupportDisplayNapSleep:getSupportGetSmartHeartRate:getSupportGetPressureSwitchInfo:getSupportECardOperate:getSupportVoiceMemoOperate:getSupportMorningEdition:getSupportGetSpo2SwitchInfo:getSupportSyncHealthHrUseVersionCompatible:getSupportSyncSpo2UseVersionCompatible:getSupportSyncPressureUseVersionCompatible:getSupportSetV3Add48HourWeatherData:getNotSupportIndoorRunGetVo2max:getSupportSetEcgReminder:getSupportSyncEcg:getSupportSetGameTimeReminder:getSupportConfigDefaultMegApplicationList:getSupportSetEciReminder:setSupportNoiseSetNotifyFlag:setSupportNoiseSetOverWarning:setSupportSetVersionInformation:setSupportControlMiniProgram:getSupportSetWeatherHistoryFutureAqi:setBrightScreenTime:setHeartSetRateModeCustom:supportProtocolV3MenuList:languageCh:languageCzech:languageEnglish:languageFrench:languageGerman:languageItalian:languageJapanese:languageSpanish:languageArabic:languageBurmese:languageFilipino:languageGreek:languageThai:languageTraditionalChinese:languageVietnamese:languageDutch:languageHungarian:languageLithuanian:languagePolish:languageRomanian:languageRussian:languageSlovenian:languageUkrainian:languageCroatian:languageDanish:languageHindi:languageIndonesian:languageKorean:languagePortuguese:languageSlovak:languageTurkish:languagePersia:languageSweden:languageNorwegian:languageFinland:languageBengali:languageKhmer:languageMalay:languageBrazilianPortuguese:languageHebrew:languageSerbian:languageBulgaria:syncV3Hr:syncV3Swim:syncV3Spo2:syncV3Pressure:syncV3Activity:syncV3Sleep:syncV3PetSleep:syncV3ActivityAmount:syncV3SportUseVersion20:syncV3Sports:syncV3Gps:syncV3SyncAlarm:syncV3BodyPower:getSupportHrvV3:getSupportPerBpV3:syncV3Noise:syncV3Temperature:syncGps:syncV3ActivityExchangeData:syncHeartRate:syncHeartRateMonitor:syncSleepMonitor:syncFastSync:syncActivityTimeSync:syncTimeLine:syncNeedV2:syncRealTimeV3:syncExchangeDataReplyAddRealTimeSpeedPaceV3:syncHealthSyncV3ActivityEndTimeUseUtcMode:syncSupportSetFastModeWhenSyncConfig:getSupportAppBaseInformation:alarmCount:alarmBrushTeeth:alarmBath:alarmCourse:alarmLearn:alarmPlayTime:alarmDating:alarmDinner:alarmMedicine:alarmMeeting:alarmParty:alarmRest:alarmSleep:alarmSport:alarmWakeUp:supportSetAntilost:supportSetWeatherDataV2:supportSetOnetouchCalling:supportOperateSetSportScreen:supportOperateListStyle:supportEmotionHealth:supportGetContinuedSportData:supportV3SyncContactVersion20:supportGetSosCallRecord:alexaReminderAddSecV3:alexaSetEasyOperateV3:alexaSetGetAlexaAlarmV3:alexaSetJumpSportUiV3:alexaSetJumpUiV3:alexaSetSetOnOffTypeV3:alexaSetWeatherV3:alexaTimeNewV3:setAlexaControll100brightness:alexaGetSupportGetAlexaDefaultLanguage:alexaGetUIControllSports:getLeftRightHandWearSettings:supportSettingsDuringExercise:supportHeightLengthUnit:supportSportingRemindSetting:supportSportGetAutoPauseEnd:supportSetStrideLengthUnit:supportSimpleHrZoneSetting:notSupportSmartLowHeartReatRemind:notSupportSmartHighHeartReatRemind:notSupportPhotoPreviewControl:supportGetUserInfo:supportMissedCallMsgTypeUseFixed:supportAppNotDisplayAlarmName:supportSetSleepRemind:supportBloodGlucose:supportBloodGlucoseV01:supportBikeLockManager:supportCgmPhoneCommand:supportAlgorithmRawDataCollect:supportOfflineMapInformation:supportHeartRateReserveZones:supportHeartRateZonesHrMaxSet:supportSyncMultiActivityNew:supportContactFileUseFirmwareReturnSize:supportDisplayCameraEntry:supportOperateFamilyCareReminder3376:supportProtocolV3MenstruationConfig3377:supportOperateHabitFormation:supportOperateHabitFormationV01:supportOperateFamilySteps:supportOperateSetGame:supportOperateGestureControl:supportTakeMedicineReminder:reminderZoomWorkplace:supportSetSportRecordName:supportAppNotDisplaySportTypeSetting:reminderBuzud:supportPhoneCalendarReminder:supportGetDeviceStatus:supportGetDeviceSportStatus:supportGetFirmwareDisplayVersion:supportBedtimeStory:supportThirdSportIcon:supportControlMeasureBp:supportControlMeasureHr:supportControlMeasureSpo2:supportControlMeasureBodyComposition:supportControlMeasureStress:supportControlMeasureOneClick:supportControlMeasureTemperature:supportAppSleepMode:supportSmartPillbox:syncV3HealthSleepStageAvgHrv:supportEmergencyInfoVersion1:supportCustomWatchFaceStyle:totalSleepDurationNeedsSubtractWakeDuration:supportAppMenstrualOnly:supportSyncActivityDataBodyAge:supportIdb05UseLocaltimeForStepGoalCmd:supportGetSportTypesRequiringWristSideSetting:supportGetSportAutoPauseEndTypes:supportTrainingPlan:supportExchangeActivityUseV21:supportDeviceVibrationRingtone:v3AlarmNotSupportDelayMin:supportThreeRingGoalBasedOnFirmware:supportSyncHealthDataWithTimeZone:supportGetFirmwareSupportedConfig:supportV3ActivityExchangeFullSnapshot:reminderGoogleMessages:reminderAppleCalendar:reminderAppleMail:reminderGoogleCalendar:reminderHealthU:supportPetDevice:reminderZalo:reminderDidiTaxi:supportUpHandGestureTimeRange:supportQueryCustomWallpaperDialState:supportAppMetronome:supportVibrationSetting:supportAlarmVolumeSetting:supportCallReminderVolumeSetting:v3AlarmNotSupportRepeat:mountaineering:squat:surfing:footvolley:parachuting:orienteering:pickleball:snowboard:lunge:)",
+            "printedName": "init(reminderAncs:reminderSnapchat:reminderLine:reminderOutlook:reminderTelegram:reminderViber:reminderVkontakte:reminderChatwork:reminderSlack:reminderTumblr:reminderYahooMail:reminderYahooPinterest:reminderYoutube:reminderGmail:reminderKakaoTalk:reminderOnlyGoogleGmail:reminderOnlyOutlookEmail:reminderOnlyYahooEmail:reminderTiktok:reminderRedbus:reminderDailyhunt:reminderHotstar:reminderInshorts:reminderPaytm:reminderAmazon:reminderFlipkart:reminderNhnEmail:reminderInstantEmail:reminderZohoEmail:reminderExchangeEmail:reminder189Email:reminderVeryFit:reminderGeneral:reminderOther:reminderMattersRemind:reminderMicrosoft:reminderMissedCall:reminderGetAllContact:reminderWhatsappBusiness:reminderEmail:reminderFacebook:reminderMessage:reminderQq:reminderTwitter:reminderWeixin:reminderCalendarGoogle:reminderInstagram:reminderLinkedIn:reminderMessengre:reminderSkype:reminderCalendar:reminderWhatsapp:reminderAlarmClock:reminderSinaWeibo:reminderWeibo:reminderCalling:reminderCallContact:reminderCallNum:reminderPrime:reminderNetflix:reminderGpay:reminderPhonpe:reminderSwiggy:reminderZomato:reminderMakemytrip:reminderJioTv:reminderNiosefit:reminderYtmusic:reminderUber:reminderOla:reminderGoogleMeet:reminderMormaiiSmartwatch:reminderTechnosConnect:reminderEnjoei:reminderAliexpress:reminderShopee:reminderTeams:reminder99Taxi:reminderUberEats:reminderLfood:reminderRappi:reminderMercadoLivre:reminderMagalu:reminderAmericanas:reminderYahoo:reminderMessageIcon:reminderTaobao:reminderDingding:reminderAlipay:reminderToutiao:reminderDouyin:reminderTmall:reminderJd:reminderPinduoduo:reminderBaidu:reminderMeituan:reminderEleme:sportWalk:sportRun:sportByBike:sportOnFoot:sportSwim:sportMountainClimbing:sportBadminton:sportOther:sportFitness:sportSpinning:sportEllipsoid:sportTreadmill:sportSitUp:sportPushUp:sportDumbbell:sportWeightlifting:sportBodybuildingExercise:sportYoga:sportRopeSkipping:sportTableTennis:sportBasketball:sportFootballl:sportVolleyball:sportTennis:sportGolf:sportBaseball:sportSkiing:sportRollerSkating:sportDance:sportStrengthTraining:sportCoreTraining:sportTidyUpRelax:sportTraditionalStrengthTraining:sportOutdoorRun:sportIndoorRun:sportOutdoorCycle:sportIndoorCycle:sportOutdoorWalk:sportIndoorWalk:sportPoolSwim:sportOpenWaterSwim:sportElliptical:sportRower:sportHiit:sportCricket:sportPilates:sportOutdoorFun:sportOtherActivity:sportZumba:sportSurfing:sportFootvolley:sportStandWaterSkiing:sportBattlingRope:sportSkateboard:sportNoticeStepper:sportShowNum:sportAerobicsBodybuildingExercise:sportPullUp:sportHighBar:sportParallelBars:sportTrailRunning:sportPickleBall:sportSnowboard:sportCrossCountrySkiing:getRealtimeData:getLangLibraryV3:getFindPhone:getFindDevice:getUpHandGestureEx:getUpHandGesture:getWeather:getDownloadLanguage:getFactoryReset:getFlashLog:getMultiActivityNoUseApp:getMultiDial:getMenuList:getDoNotDisturbMain3:getVoiceTransmission:setDrinkWaterAddNotifyFlag:setSpo2LowValueRemindAddNotifyFlag:notSupportSmartHeartNotifyFlag:getDeviceLogState:getNewWatchList:getNotifyIconAdaptive:getPressureNotifyFlagMode:getScientificSleep:getSpo2NotifyFlag:getV3Log:getWatchID:getDeviceName:getBatteryLog:getBatteryInfo:getHeatLog:getWalkReminderV3:getSupportV3BleMusic:getSupportGetBleBeepV3:getVeryFitNotSupportPhotoWallpaperV3:getSupportUpdateGps:getUbloxModel:getSupportGetBleMusicInfoVerV3:getBtVersion:getSportsTypeV3:getActivitySwitch:getNoticeIconInformation:getSetMaxItemsNum:getNotifyMsgV3:getScreenBrightnessMain9:getNotice128byte:getNotice250byte:getDeletableMenuListV2:getSupportPairEachConnect:getSupportGetMainSportGoalV3:getBtAddrV2:getSupportBpSetOrMeasurementV2:getMenstrualAddNotifyFlagV3:getSupportSetGetTimeGoalTypeV2:getOxygenDataSupportGradeV3:getSupportSyncActivityDataAltitudeInfo:getBindCodeAuth:getSpo2OffChangeV3:getLevel5HrInterval:getFiveHRInterval:getBleAndBtVersion:getSupportSetGetEmergencyContactV3:getSupportSetRepeatWeekTypeOnScheduleReminderV3:getSupportSetRepeatTypeOnScheduleReminderV3:getSupportSetMenstrualReminderOnOff:getVersionInfo:getMtu:getDeviceUpdateState:getHeartRateModeV2:getStepDataTypeV2:getFastMsgDataV3:getSupportCallingQuickReply:getSupportDataTranGetNewErrorCodeV3:getAutoActivityEndSwitchNotDisplay:getAutoActivityPauseSwitchNotDisplay:getV3AutoActivitySwitch:getAutoActivitySwitchAddBicycle:getAutoActivitySwitchAddSmartRope:getAutoActivitySetGetUseNewStructExchange:getSupportSetGetNoReminderOnWalkReminderV2:getSupportGetSnInfo:getScheduleReminderNotDisplayTitle:getSupportV3LongCityName:getSupportAddNightLevelV2:getSupportDialFrameEncodeFormatArgb6666:getSupportAppSendPhoneSystemInfo:getDeviceControlFastModeAlone:getSupportOnekeyDoubleContact:getSupportSetVoiceAssistantStatus:getSupportFlashLogSize:supportDevReturnMeasuringValue:getSupportGetUnit:getSupportRyzeConnect:getSupportLoopsFit:getSupportTasSmart:getNotSupportSetOvulation:getSupportWalkGoalSteps:getNotSupportDeleteAddSportSort:getSupportSedentaryTensileHabitInfo:getSupportSendGpsLongitudeAndLatitude:getSupportGetV3DeviceBtConnectPhoneModel:getSupportBloodPressureModelFileUpdate:getSupportDisturbHaveRangRepeat:getSupportCalendarReminder:getWatchDailSetAddSize:getSupportSyncOverHighLowHeartData:getSupportPerMinuteOne:getSupportAchievedRemindOnOff:getSupportDrinkPlan:getSupportMakeWatchDialDecodeJpg:getSupportSleepPlan:getSupportDeviceOperateAlgFile:getSupportSportRecordShowConfig:setNoticeMessageStateUseVersion0x20:setScientificSleepSwitch:setTemperatureSwitchHealth:setHeartRateMonitor:setNoReminderOnDrinkReminder:setAgpsOffLine:setAgpsOnLine:setSetV3HeartInterval:setWeatherCity:setDoNotDisturb:setCalorieGoal:setMenstruation:setPressureData:setSpo2Data:setSportModeSort:setActivitySwitch:setNightAutoBrightness:setScreenBrightness5Level:setWalkReminder:setScreenBrightness3Level:setHandWashReminder:setLocalDial:setNotSupportHrHighAlarm:setNotSupportPhotoWallpaper:setPressureHighReminder:setWallpaperOnlyTimeColor:setWallpaperDial:setSupportBreathRate:setSupportCalorieUnit:setSupportSportPlan:setSupportSwimPoolUnit:setSupportV3Bp:setV3GetSportSortField:setWatchDialSort:setGetCalorieDistanceGoal:setMidHighTimeGoal:setNewRetainData:setScheduleReminder:setSet100SportSort:setSet20SportParamSort:setSetMainUiSort:setSetStressCalibration:setSmartHeartRate:setSpo2AllDayOnOff:setSupportAppSendVoiceToBle:setSupportCyclingUnit:setSupportWalkRunUnit:setWalkReminderTimeGoal:setWatchCapacitySizeDisplay:setWatchPhotoPositionMove:setMenuListMain7:setHistoryMenstrual:supportHistoricalMenstruationExchange:supportSetHistoricalMenstruationExchangeVersion21:supportHistoricalMenstruationExchangeVersion31:supportPhysiologicalRecord:setMenstrualAddPregnancy:setNotSurportCalling3SDelay:setSetFitnessGuidance:setSetNotificationStatus:setSetUnreadAppReminder:setSetV3Weather:setSetV3WeatherSunrise:setSetV3WorldTime:setSyncContact:setSyncV3ActivityAddParam:setTransferMusicFile:setWalkReminderAddNotify:setSupportFahrenheit:setGetAlarmSpecify:setAirohaGpsChip:setSupportSecondSportIcon:setSportMediumIcon:setWeatherSunTime:setWeatherAirGrade:setDrinkWaterReminder:supportBatteryReminderSwitch:supportGetFindPhoneSwitch:supportGetFindMyDeviceName:notSupportArmbandWearMode:supportTaskList:supportSyncHealthDataUseUtcTime:supportPetInfo:setRespirationRate:setMaxBloodOxygen:setBleControlMusic:setMainPressure:setNoDisturbAllDayOnOff:setOnlyNoDisturbAllDayOnOff:setOnlyNoDisturbSmartOnOff:setTimeZoneFloat:setTemperatureSwitchSupport:setMsgAllSwitch:setNotSupperCall3Delay:setNoticeMissedCallV2:setOverFindPhone:getHealthSwitchStateSupportV3:setSedentariness:setScreenBrightness:setSetPhoneVoice:setSupportSetCallQuickReplyOnOff:setSupportExchangeSetGpsCoordinates:setSupportV3WeatherAddAtmosphericPressure:setSupportSetV3WeatcherAddSnowDepth:setSupportSetV3WeatcherAddSnowfall:setSupportSetV3WeatcherSendStructVersion04:setSendCalibrationThreshold:getNotSupportAppSendRunPlan:getSupportDisplayNapSleep:getSupportGetSmartHeartRate:getSupportGetPressureSwitchInfo:getSupportECardOperate:getSupportVoiceMemoOperate:getSupportMorningEdition:getSupportGetSpo2SwitchInfo:getSupportSyncHealthHrUseVersionCompatible:getSupportSyncSpo2UseVersionCompatible:getSupportSyncPressureUseVersionCompatible:getSupportSetV3Add48HourWeatherData:getNotSupportIndoorRunGetVo2max:getSupportSetEcgReminder:getSupportSyncEcg:getSupportSetGameTimeReminder:getSupportConfigDefaultMegApplicationList:getSupportSetEciReminder:setSupportNoiseSetNotifyFlag:setSupportNoiseSetOverWarning:setSupportSetVersionInformation:setSupportControlMiniProgram:getSupportSetWeatherHistoryFutureAqi:setBrightScreenTime:setHeartSetRateModeCustom:supportProtocolV3MenuList:languageCh:languageCzech:languageEnglish:languageFrench:languageGerman:languageItalian:languageJapanese:languageSpanish:languageArabic:languageBurmese:languageFilipino:languageGreek:languageThai:languageTraditionalChinese:languageVietnamese:languageDutch:languageHungarian:languageLithuanian:languagePolish:languageRomanian:languageRussian:languageSlovenian:languageUkrainian:languageCroatian:languageDanish:languageHindi:languageIndonesian:languageKorean:languagePortuguese:languageSlovak:languageTurkish:languagePersia:languageSweden:languageNorwegian:languageFinland:languageBengali:languageKhmer:languageMalay:languageBrazilianPortuguese:languageHebrew:languageSerbian:languageBulgaria:syncV3Hr:syncV3Swim:syncV3Spo2:syncV3Pressure:syncV3Activity:syncV3Sleep:syncV3PetSleep:syncV3ActivityAmount:syncV3Spo2Track:syncV3HrvTrack:syncV3SportUseVersion20:syncV3Sports:syncV3Gps:syncV3SyncAlarm:syncV3BodyPower:getSupportHrvV3:getSupportPerBpV3:syncV3Noise:syncV3Temperature:syncGps:syncV3ActivityExchangeData:syncHeartRate:syncHeartRateMonitor:syncSleepMonitor:syncFastSync:syncActivityTimeSync:syncTimeLine:syncNeedV2:syncRealTimeV3:syncExchangeDataReplyAddRealTimeSpeedPaceV3:syncHealthSyncV3ActivityEndTimeUseUtcMode:syncSupportSetFastModeWhenSyncConfig:getSupportAppBaseInformation:alarmCount:alarmBrushTeeth:alarmBath:alarmCourse:alarmLearn:alarmPlayTime:alarmDating:alarmDinner:alarmMedicine:alarmMeeting:alarmParty:alarmRest:alarmSleep:alarmSport:alarmWakeUp:supportSetAntilost:supportSetWeatherDataV2:supportSetOnetouchCalling:supportOperateSetSportScreen:supportOperateListStyle:supportEmotionHealth:supportGetContinuedSportData:supportV3SyncContactVersion20:supportGetSosCallRecord:alexaReminderAddSecV3:alexaSetEasyOperateV3:alexaSetGetAlexaAlarmV3:alexaSetJumpSportUiV3:alexaSetJumpUiV3:alexaSetSetOnOffTypeV3:alexaSetWeatherV3:alexaTimeNewV3:setAlexaControll100brightness:alexaGetSupportGetAlexaDefaultLanguage:alexaGetUIControllSports:getLeftRightHandWearSettings:supportSettingsDuringExercise:supportHeightLengthUnit:supportSportingRemindSetting:supportSportGetAutoPauseEnd:supportSetStrideLengthUnit:supportSimpleHrZoneSetting:notSupportSmartLowHeartReatRemind:notSupportSmartHighHeartReatRemind:notSupportPhotoPreviewControl:supportGetUserInfo:supportMissedCallMsgTypeUseFixed:supportAppNotDisplayAlarmName:supportSetSleepRemind:supportBloodGlucose:supportBloodGlucoseV01:supportBikeLockManager:supportCgmPhoneCommand:supportAlgorithmRawDataCollect:supportOfflineMapInformation:supportHeartRateReserveZones:supportHeartRateZonesHrMaxSet:supportSyncMultiActivityNew:supportContactFileUseFirmwareReturnSize:supportDisplayCameraEntry:supportOperateFamilyCareReminder3376:supportProtocolV3MenstruationConfig3377:supportOperateHabitFormation:supportOperateHabitFormationV01:supportOperateFamilySteps:supportOperateSetGame:supportOperateGestureControl:supportTakeMedicineReminder:reminderZoomWorkplace:supportSetSportRecordName:supportAppNotDisplaySportTypeSetting:reminderBuzud:supportPhoneCalendarReminder:supportGetDeviceStatus:supportGetDeviceSportStatus:supportGetFirmwareDisplayVersion:supportBedtimeStory:supportThirdSportIcon:supportControlMeasureBp:supportControlMeasureHr:supportControlMeasureSpo2:supportControlMeasureBodyComposition:supportControlMeasureStress:supportControlMeasureOneClick:supportControlMeasureTemperature:supportAppSleepMode:supportSmartPillbox:syncV3HealthSleepStageAvgHrv:supportEmergencyInfoVersion1:supportCustomWatchFaceStyle:totalSleepDurationNeedsSubtractWakeDuration:supportAppMenstrualOnly:supportSyncActivityDataBodyAge:supportIdb05UseLocaltimeForStepGoalCmd:supportGetSportTypesRequiringWristSideSetting:supportGetSportAutoPauseEndTypes:supportTrainingPlan:supportExchangeActivityUseV21:supportDeviceVibrationRingtone:v3AlarmNotSupportDelayMin:supportThreeRingGoalBasedOnFirmware:supportSyncHealthDataWithTimeZone:supportGetFirmwareSupportedConfig:supportV3ActivityExchangeFullSnapshot:reminderGoogleMessages:reminderAppleCalendar:reminderAppleMail:reminderGoogleCalendar:reminderHealthU:supportPetDevice:reminderZalo:reminderDidiTaxi:supportUpHandGestureTimeRange:supportQueryCustomWallpaperDialState:supportAppMetronome:supportVibrationSetting:supportAlarmVolumeSetting:supportCallReminderVolumeSetting:v3AlarmNotSupportRepeat:mountaineering:squat:surfing:footvolley:parachuting:orienteering:pickleball:snowboard:lunge:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -364449,6 +364721,18 @@
               },
               {
                 "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
                 "name": "Int",
                 "printedName": "Swift.Int",
                 "usr": "s:Si"
@@ -365217,8 +365501,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:16protocol_channel18FunctionTableModelV12reminderAncs0F8Snapchat0F4Line0F7Outlook0F8Telegram0F5Viber0F9Vkontakte0F8Chatwork0F5Slack0F6Tumblr0F9YahooMail0fQ9Pinterest0F7Youtube0F5Gmail0F9KakaoTalk0f10OnlyGoogleU00fxJ5Email0fxqZ00F6Tiktok0F6Redbus0F9Dailyhunt0F7Hotstar0F8Inshorts0F5Paytm0F6Amazon0F8Flipkart0f3NhnZ00f7InstantZ00f4ZohoZ00f8ExchangeZ0011reminder189Z00F7VeryFit0F7General0F5Other0F13MattersRemind0F9Microsoft0F10MissedCall0F13GetAllContact0F16WhatsappBusiness0fZ00F8Facebook0F7Message0F2Qq0F7Twitter0F6Weixin0f8CalendarY00F9Instagram0F8LinkedIn0F9Messengre0F5Skype0F8Calendar0F8Whatsapp0F10AlarmClock0F9SinaWeibo0F5Weibo0F7Calling0F11CallContact0F7CallNum0F5Prime0F7Netflix0F4Gpay0F6Phonpe0F6Swiggy0F6Zomato0F10Makemytrip0F5JioTv0F8Niosefit0F7Ytmusic0F4Uber0F3Ola0fY4Meet0F17MormaiiSmartwatch0F14TechnosConnect0F6Enjoei0F10Aliexpress0F6Shopee0F5Teams14reminder99Taxi0F8UberEats0F5Lfood0F5Rappi0F12MercadoLivre0F6Magalu0F10Americanas0fQ00F11MessageIcon0F6Taobao0F8Dingding0F6Alipay0F7Toutiao0F6Douyin0F5Tmall0F2Jd0F9Pinduoduo0F5Baidu0F7Meituan0F5Eleme9sportWalk8sportRun11sportByBike11sportOnFoot9sportSwim21sportMountainClimbing14sportBadminton10sportOther12sportFitness13sportSpinning14sportEllipsoid14sportTreadmill10sportSitUp11sportPushUp13sportDumbbell18sportWeightlifting25sportBodybuildingExercise9sportYoga17sportRopeSkipping05sportD6Tennis15sportBasketball14sportFootballl15sportVolleyball11sportTennis9sportGolf13sportBaseball11sportSkiing18sportRollerSkating10sportDance21sportStrengthTraining17sportCoreTraining16sportTidyUpRelax32sportTraditionalStrengthTraining15sportOutdoorRun14sportIndoorRun17sportOutdoorCycle16sportIndoorCycle16sportOutdoorWalk15sportIndoorWalk13sportPoolSwim18sportOpenWaterSwim15sportElliptical10sportRower9sportHiit12sportCricket12sportPilates15sportOutdoorFun18sportOtherActivity10sportZumba12sportSurfing15sportFootvolley21sportStandWaterSkiing17sportBattlingRope15sportSkateboard18sportNoticeStepper12sportShowNum33sportAerobicsBodybuildingExercise11sportPullUp12sportHighBar17sportParallelBars17sportTrailRunning15sportPickleBall14sportSnowboard23sportCrossCountrySkiing15getRealtimeData16getLangLibraryV312getFindPhone13getFindDevice18getUpHandGestureEx16getUpHandGesture10getWeather19getDownloadLanguage15getFactoryReset11getFlashLog24getMultiActivityNoUseApp12getMultiDial11getMenuList20getDoNotDisturbMain320getVoiceTransmission26setDrinkWaterAddNotifyFlag34setSpo2LowValueRemindAddNotifyFlag30notSupportSmartHeartNotifyFlag17getDeviceLogState15getNewWatchList21getNotifyIconAdaptive25getPressureNotifyFlagMode18getScientificSleep17getSpo2NotifyFlag8getV3Log10getWatchID13getDeviceName13getBatteryLog14getBatteryInfo10getHeatLog17getWalkReminderV320getSupportV3BleMusic22getSupportGetBleBeepV336getVeryFitNotSupportPhotoWallpaperV319getSupportUpdateGps08getUbloxE030getSupportGetBleMusicInfoVerV312getBtVersion15getSportsTypeV317getActivitySwitch24getNoticeIconInformation17getSetMaxItemsNum14getNotifyMsgV324getScreenBrightnessMain916getNotice128byte16getNotice250byte22getDeletableMenuListV225getSupportPairEachConnect28getSupportGetMainSportGoalV311getBtAddrV230getSupportBpSetOrMeasurementV227getMenstrualAddNotifyFlagV330getSupportSetGetTimeGoalTypeV227getOxygenDataSupportGradeV338getSupportSyncActivityDataAltitudeInfo15getBindCodeAuth18getSpo2OffChangeV319getLevel5HrInterval17getFiveHRInterval18getBleAndBtVersion34getSupportSetGetEmergencyContactV347getSupportSetRepeatWeekTypeOnScheduleReminderV343getSupportSetRepeatTypeOnScheduleReminderV335getSupportSetMenstrualReminderOnOff14getVersionInfo6getMtu20getDeviceUpdateState18getHeartRateModeV217getStepDataTypeV216getFastMsgDataV327getSupportCallingQuickReply35getSupportDataTranGetNewErrorCodeV334getAutoActivityEndSwitchNotDisplay36getAutoActivityPauseSwitchNotDisplay23getV3AutoActivitySwitch31getAutoActivitySwitchAddBicycle33getAutoActivitySwitchAddSmartRope41getAutoActivitySetGetUseNewStructExchange42getSupportSetGetNoReminderOnWalkReminderV219getSupportGetSnInfo34getScheduleReminderNotDisplayTitle24getSupportV3LongCityName25getSupportAddNightLevelV239getSupportDialFrameEncodeFormatArgb666632getSupportAppSendPhoneSystemInfo29getDeviceControlFastModeAlone29getSupportOnekeyDoubleContact33getSupportSetVoiceAssistantStatus22getSupportFlashLogSize30supportDevReturnMeasuringValue17getSupportGetUnit21getSupportRyzeConnect18getSupportLoopsFit18getSupportTasSmart25getNotSupportSetOvulation23getSupportWalkGoalSteps31getNotSupportDeleteAddSportSort35getSupportSedentaryTensileHabitInfo37getSupportSendGpsLongitudeAndLatitude035getSupportGetV3DeviceBtConnectPhoneE0023getSupportBloodPressureE10FileUpdate31getSupportDisturbHaveRangRepeat26getSupportCalendarReminder22getWatchDailSetAddSize34getSupportSyncOverHighLowHeartData22getSupportPerMinuteOne29getSupportAchievedRemindOnOff19getSupportDrinkPlan32getSupportMakeWatchDialDecodeJpg19getSupportSleepPlan30getSupportDeviceOperateAlgFile31getSupportSportRecordShowConfig35setNoticeMessageStateUseVersion0x2024setScientificSleepSwitch26setTemperatureSwitchHealth19setHeartRateMonitor28setNoReminderOnDrinkReminder010setAgpsOffI009setAgpsOnI021setSetV3HeartInterval14setWeatherCity15setDoNotDisturb14setCalorieGoal15setMenstruation15setPressureData11setSpo2Data16setSportModeSort17setActivitySwitch22setNightAutoBrightness25setScreenBrightness5Level15setWalkReminder25setScreenBrightness3Level19setHandWashReminder12setLocalDial24setNotSupportHrHighAlarm27setNotSupportPhotoWallpaper23setPressureHighReminder012setWallpaperX9TimeColor16setWallpaperDial20setSupportBreathRate21setSupportCalorieUnit19setSupportSportPlan22setSupportSwimPoolUnit14setSupportV3Bp22setV3GetSportSortField16setWatchDialSort25setGetCalorieDistanceGoal18setMidHighTimeGoal16setNewRetainData19setScheduleReminder18setSet100SportSort22setSet20SportParamSort16setSetMainUiSort23setSetStressCalibration17setSmartHeartRate18setSpo2AllDayOnOff27setSupportAppSendVoiceToBle21setSupportCyclingUnit21setSupportWalkRunUnit23setWalkReminderTimeGoal27setWatchCapacitySizeDisplay25setWatchPhotoPositionMove16setMenuListMain719setHistoryMenstrual37supportHistoricalMenstruationExchange49supportSetHistoricalMenstruationExchangeVersion2146supportHistoricalMenstruationExchangeVersion3126supportPhysiologicalRecord24setMenstrualAddPregnancy27setNotSurportCalling3SDelay21setSetFitnessGuidance24setSetNotificationStatus23setSetUnreadAppReminder15setSetV3Weather22setSetV3WeatherSunrise17setSetV3WorldTime14setSyncContact25setSyncV3ActivityAddParam20setTransferMusicFile24setWalkReminderAddNotify20setSupportFahrenheit18setGetAlarmSpecify16setAirohaGpsChip25setSupportSecondSportIcon18setSportMediumIcon17setWeatherSunTime18setWeatherAirGrade21setDrinkWaterReminder28supportBatteryReminderSwitch25supportGetFindPhoneSwitch26supportGetFindMyDeviceName25notSupportArmbandWearMode15supportTaskList31supportSyncHealthDataUseUtcTime14supportPetInfo18setRespirationRate17setMaxBloodOxygen18setBleControlMusic15setMainPressure23setNoDisturbAllDayOnOff03setX20NoDisturbAllDayOnOff03setX19NoDisturbSmartOnOff16setTimeZoneFloat27setTemperatureSwitchSupport15setMsgAllSwitch22setNotSupperCall3Delay21setNoticeMissedCallV216setOverFindPhone29getHealthSwitchStateSupportV316setSedentariness19setScreenBrightness16setSetPhoneVoice32setSupportSetCallQuickReplyOnOff35setSupportExchangeSetGpsCoordinates41setSupportV3WeatherAddAtmosphericPressure35setSupportSetV3WeatcherAddSnowDepth34setSupportSetV3WeatcherAddSnowfall42setSupportSetV3WeatcherSendStructVersion0427setSendCalibrationThreshold27getNotSupportAppSendRunPlan25getSupportDisplayNapSleep27getSupportGetSmartHeartRate31getSupportGetPressureSwitchInfo22getSupportECardOperate26getSupportVoiceMemoOperate24getSupportMorningEdition27getSupportGetSpo2SwitchInfo42getSupportSyncHealthHrUseVersionCompatible38getSupportSyncSpo2UseVersionCompatible42getSupportSyncPressureUseVersionCompatible35getSupportSetV3Add48HourWeatherData31getNotSupportIndoorRunGetVo2max24getSupportSetEcgReminder17getSupportSyncEcg29getSupportSetGameTimeReminder41getSupportConfigDefaultMegApplicationList24getSupportSetEciReminder28setSupportNoiseSetNotifyFlag29setSupportNoiseSetOverWarning31setSupportSetVersionInformation28setSupportControlMiniProgram36getSupportSetWeatherHistoryFutureAqi19setBrightScreenTime25setHeartSetRateModeCustom25supportProtocolV3MenuList10languageCh13languageCzech15languageEnglish14languageFrench14languageGerman15languageItalian16languageJapanese15languageSpanish14languageArabic15languageBurmese16languageFilipino13languageGreek12languageThai26languageTraditionalChinese18languageVietnamese13languageDutch17languageHungarian18languageLithuanian14languagePolish16languageRomanian15languageRussian17languageSlovenian17languageUkrainian16languageCroatian14languageDanish13languageHindi18languageIndonesian14languageKorean18languagePortuguese14languageSlovak15languageTurkish14languagePersia14languageSweden17languageNorwegian15languageFinland15languageBengali13languageKhmer13languageMalay27languageBrazilianPortuguese14languageHebrew15languageSerbian16languageBulgaria8syncV3Hr10syncV3Swim10syncV3Spo214syncV3Pressure14syncV3Activity11syncV3Sleep14syncV3PetSleep20syncV3ActivityAmount23syncV3SportUseVersion2012syncV3Sports9syncV3Gps15syncV3SyncAlarm15syncV3BodyPower15getSupportHrvV317getSupportPerBpV311syncV3Noise17syncV3Temperature7syncGps26syncV3ActivityExchangeData13syncHeartRate20syncHeartRateMonitor16syncSleepMonitor12syncFastSync20syncActivityTimeSync08syncTimeI010syncNeedV214syncRealTimeV343syncExchangeDataReplyAddRealTimeSpeedPaceV341syncHealthSyncV3ActivityEndTimeUseUtcMode36syncSupportSetFastModeWhenSyncConfig28getSupportAppBaseInformation10alarmCount15alarmBrushTeeth9alarmBath11alarmCourse10alarmLearn13alarmPlayTime11alarmDating11alarmDinner13alarmMedicine12alarmMeeting10alarmParty9alarmRest10alarmSleep10alarmSport11alarmWakeUp18supportSetAntilost23supportSetWeatherDataV225supportSetOnetouchCalling28supportOperateSetSportScreen23supportOperateListStyle20supportEmotionHealth28supportGetContinuedSportData29supportV3SyncContactVersion2023supportGetSosCallRecord21alexaReminderAddSecV321alexaSetEasyOperateV323alexaSetGetAlexaAlarmV321alexaSetJumpSportUiV316alexaSetJumpUiV322alexaSetSetOnOffTypeV317alexaSetWeatherV314alexaTimeNewV329setAlexaControll100brightness38alexaGetSupportGetAlexaDefaultLanguage24alexaGetUIControllSports28getLeftRightHandWearSettings29supportSettingsDuringExercise23supportHeightLengthUnit28supportSportingRemindSetting27supportSportGetAutoPauseEnd26supportSetStrideLengthUnit26supportSimpleHrZoneSetting33notSupportSmartLowHeartReatRemind34notSupportSmartHighHeartReatRemind29notSupportPhotoPreviewControl18supportGetUserInfo32supportMissedCallMsgTypeUseFixed29supportAppNotDisplayAlarmName21supportSetSleepRemind19supportBloodGlucose22supportBloodGlucoseV0122supportBikeLockManager22supportCgmPhoneCommand30supportAlgorithmRawDataCollect28supportOfflineMapInformation28supportHeartRateReserveZones29supportHeartRateZonesHrMaxSet27supportSyncMultiActivityNew39supportContactFileUseFirmwareReturnSize25supportDisplayCameraEntry36supportOperateFamilyCareReminder337639supportProtocolV3MenstruationConfig337728supportOperateHabitFormation31supportOperateHabitFormationV0125supportOperateFamilySteps21supportOperateSetGame28supportOperateGestureControl27supportTakeMedicineReminder0F13ZoomWorkplace25supportSetSportRecordName36supportAppNotDisplaySportTypeSetting0F5Buzud28supportPhoneCalendarReminder22supportGetDeviceStatus27supportGetDeviceSportStatus32supportGetFirmwareDisplayVersion19supportBedtimeStory21supportThirdSportIcon23supportControlMeasureBp23supportControlMeasureHr25supportControlMeasureSpo236supportControlMeasureBodyComposition27supportControlMeasureStress29supportControlMeasureOneClick32supportControlMeasureTemperature19supportAppSleepMode19supportSmartPillbox28syncV3HealthSleepStageAvgHrv28supportEmergencyInfoVersion127supportCustomWatchFaceStyle43totalSleepDurationNeedsSubtractWakeDuration019supportAppMenstrualX030supportSyncActivityDataBodyAge38supportIdb05UseLocaltimeForStepGoalCmd45supportGetSportTypesRequiringWristSideSetting32supportGetSportAutoPauseEndTypes19supportTrainingPlan29supportExchangeActivityUseV2130supportDeviceVibrationRingtone25v3AlarmNotSupportDelayMin35supportThreeRingGoalBasedOnFirmware33supportSyncHealthDataWithTimeZone33supportGetFirmwareSupportedConfig37supportV3ActivityExchangeFullSnapshot0fY8Messages0F13AppleCalendar0f5AppleR00fY8Calendar0F7HealthU16supportPetDevice0F4Zalo0F8DidiTaxi29supportUpHandGestureTimeRange36supportQueryCustomWallpaperDialState19supportAppMetronome23supportVibrationSetting25supportAlarmVolumeSetting32supportCallReminderVolumeSetting23v3AlarmNotSupportRepeat14mountaineering5squat7surfing10footvolley11parachuting12orienteering10pickleball9snowboard5lungeACSb_S151bSiS326bSiS127btcfc",
-            "mangledName": "$s16protocol_channel18FunctionTableModelV12reminderAncs0F8Snapchat0F4Line0F7Outlook0F8Telegram0F5Viber0F9Vkontakte0F8Chatwork0F5Slack0F6Tumblr0F9YahooMail0fQ9Pinterest0F7Youtube0F5Gmail0F9KakaoTalk0f10OnlyGoogleU00fxJ5Email0fxqZ00F6Tiktok0F6Redbus0F9Dailyhunt0F7Hotstar0F8Inshorts0F5Paytm0F6Amazon0F8Flipkart0f3NhnZ00f7InstantZ00f4ZohoZ00f8ExchangeZ0011reminder189Z00F7VeryFit0F7General0F5Other0F13MattersRemind0F9Microsoft0F10MissedCall0F13GetAllContact0F16WhatsappBusiness0fZ00F8Facebook0F7Message0F2Qq0F7Twitter0F6Weixin0f8CalendarY00F9Instagram0F8LinkedIn0F9Messengre0F5Skype0F8Calendar0F8Whatsapp0F10AlarmClock0F9SinaWeibo0F5Weibo0F7Calling0F11CallContact0F7CallNum0F5Prime0F7Netflix0F4Gpay0F6Phonpe0F6Swiggy0F6Zomato0F10Makemytrip0F5JioTv0F8Niosefit0F7Ytmusic0F4Uber0F3Ola0fY4Meet0F17MormaiiSmartwatch0F14TechnosConnect0F6Enjoei0F10Aliexpress0F6Shopee0F5Teams14reminder99Taxi0F8UberEats0F5Lfood0F5Rappi0F12MercadoLivre0F6Magalu0F10Americanas0fQ00F11MessageIcon0F6Taobao0F8Dingding0F6Alipay0F7Toutiao0F6Douyin0F5Tmall0F2Jd0F9Pinduoduo0F5Baidu0F7Meituan0F5Eleme9sportWalk8sportRun11sportByBike11sportOnFoot9sportSwim21sportMountainClimbing14sportBadminton10sportOther12sportFitness13sportSpinning14sportEllipsoid14sportTreadmill10sportSitUp11sportPushUp13sportDumbbell18sportWeightlifting25sportBodybuildingExercise9sportYoga17sportRopeSkipping05sportD6Tennis15sportBasketball14sportFootballl15sportVolleyball11sportTennis9sportGolf13sportBaseball11sportSkiing18sportRollerSkating10sportDance21sportStrengthTraining17sportCoreTraining16sportTidyUpRelax32sportTraditionalStrengthTraining15sportOutdoorRun14sportIndoorRun17sportOutdoorCycle16sportIndoorCycle16sportOutdoorWalk15sportIndoorWalk13sportPoolSwim18sportOpenWaterSwim15sportElliptical10sportRower9sportHiit12sportCricket12sportPilates15sportOutdoorFun18sportOtherActivity10sportZumba12sportSurfing15sportFootvolley21sportStandWaterSkiing17sportBattlingRope15sportSkateboard18sportNoticeStepper12sportShowNum33sportAerobicsBodybuildingExercise11sportPullUp12sportHighBar17sportParallelBars17sportTrailRunning15sportPickleBall14sportSnowboard23sportCrossCountrySkiing15getRealtimeData16getLangLibraryV312getFindPhone13getFindDevice18getUpHandGestureEx16getUpHandGesture10getWeather19getDownloadLanguage15getFactoryReset11getFlashLog24getMultiActivityNoUseApp12getMultiDial11getMenuList20getDoNotDisturbMain320getVoiceTransmission26setDrinkWaterAddNotifyFlag34setSpo2LowValueRemindAddNotifyFlag30notSupportSmartHeartNotifyFlag17getDeviceLogState15getNewWatchList21getNotifyIconAdaptive25getPressureNotifyFlagMode18getScientificSleep17getSpo2NotifyFlag8getV3Log10getWatchID13getDeviceName13getBatteryLog14getBatteryInfo10getHeatLog17getWalkReminderV320getSupportV3BleMusic22getSupportGetBleBeepV336getVeryFitNotSupportPhotoWallpaperV319getSupportUpdateGps08getUbloxE030getSupportGetBleMusicInfoVerV312getBtVersion15getSportsTypeV317getActivitySwitch24getNoticeIconInformation17getSetMaxItemsNum14getNotifyMsgV324getScreenBrightnessMain916getNotice128byte16getNotice250byte22getDeletableMenuListV225getSupportPairEachConnect28getSupportGetMainSportGoalV311getBtAddrV230getSupportBpSetOrMeasurementV227getMenstrualAddNotifyFlagV330getSupportSetGetTimeGoalTypeV227getOxygenDataSupportGradeV338getSupportSyncActivityDataAltitudeInfo15getBindCodeAuth18getSpo2OffChangeV319getLevel5HrInterval17getFiveHRInterval18getBleAndBtVersion34getSupportSetGetEmergencyContactV347getSupportSetRepeatWeekTypeOnScheduleReminderV343getSupportSetRepeatTypeOnScheduleReminderV335getSupportSetMenstrualReminderOnOff14getVersionInfo6getMtu20getDeviceUpdateState18getHeartRateModeV217getStepDataTypeV216getFastMsgDataV327getSupportCallingQuickReply35getSupportDataTranGetNewErrorCodeV334getAutoActivityEndSwitchNotDisplay36getAutoActivityPauseSwitchNotDisplay23getV3AutoActivitySwitch31getAutoActivitySwitchAddBicycle33getAutoActivitySwitchAddSmartRope41getAutoActivitySetGetUseNewStructExchange42getSupportSetGetNoReminderOnWalkReminderV219getSupportGetSnInfo34getScheduleReminderNotDisplayTitle24getSupportV3LongCityName25getSupportAddNightLevelV239getSupportDialFrameEncodeFormatArgb666632getSupportAppSendPhoneSystemInfo29getDeviceControlFastModeAlone29getSupportOnekeyDoubleContact33getSupportSetVoiceAssistantStatus22getSupportFlashLogSize30supportDevReturnMeasuringValue17getSupportGetUnit21getSupportRyzeConnect18getSupportLoopsFit18getSupportTasSmart25getNotSupportSetOvulation23getSupportWalkGoalSteps31getNotSupportDeleteAddSportSort35getSupportSedentaryTensileHabitInfo37getSupportSendGpsLongitudeAndLatitude035getSupportGetV3DeviceBtConnectPhoneE0023getSupportBloodPressureE10FileUpdate31getSupportDisturbHaveRangRepeat26getSupportCalendarReminder22getWatchDailSetAddSize34getSupportSyncOverHighLowHeartData22getSupportPerMinuteOne29getSupportAchievedRemindOnOff19getSupportDrinkPlan32getSupportMakeWatchDialDecodeJpg19getSupportSleepPlan30getSupportDeviceOperateAlgFile31getSupportSportRecordShowConfig35setNoticeMessageStateUseVersion0x2024setScientificSleepSwitch26setTemperatureSwitchHealth19setHeartRateMonitor28setNoReminderOnDrinkReminder010setAgpsOffI009setAgpsOnI021setSetV3HeartInterval14setWeatherCity15setDoNotDisturb14setCalorieGoal15setMenstruation15setPressureData11setSpo2Data16setSportModeSort17setActivitySwitch22setNightAutoBrightness25setScreenBrightness5Level15setWalkReminder25setScreenBrightness3Level19setHandWashReminder12setLocalDial24setNotSupportHrHighAlarm27setNotSupportPhotoWallpaper23setPressureHighReminder012setWallpaperX9TimeColor16setWallpaperDial20setSupportBreathRate21setSupportCalorieUnit19setSupportSportPlan22setSupportSwimPoolUnit14setSupportV3Bp22setV3GetSportSortField16setWatchDialSort25setGetCalorieDistanceGoal18setMidHighTimeGoal16setNewRetainData19setScheduleReminder18setSet100SportSort22setSet20SportParamSort16setSetMainUiSort23setSetStressCalibration17setSmartHeartRate18setSpo2AllDayOnOff27setSupportAppSendVoiceToBle21setSupportCyclingUnit21setSupportWalkRunUnit23setWalkReminderTimeGoal27setWatchCapacitySizeDisplay25setWatchPhotoPositionMove16setMenuListMain719setHistoryMenstrual37supportHistoricalMenstruationExchange49supportSetHistoricalMenstruationExchangeVersion2146supportHistoricalMenstruationExchangeVersion3126supportPhysiologicalRecord24setMenstrualAddPregnancy27setNotSurportCalling3SDelay21setSetFitnessGuidance24setSetNotificationStatus23setSetUnreadAppReminder15setSetV3Weather22setSetV3WeatherSunrise17setSetV3WorldTime14setSyncContact25setSyncV3ActivityAddParam20setTransferMusicFile24setWalkReminderAddNotify20setSupportFahrenheit18setGetAlarmSpecify16setAirohaGpsChip25setSupportSecondSportIcon18setSportMediumIcon17setWeatherSunTime18setWeatherAirGrade21setDrinkWaterReminder28supportBatteryReminderSwitch25supportGetFindPhoneSwitch26supportGetFindMyDeviceName25notSupportArmbandWearMode15supportTaskList31supportSyncHealthDataUseUtcTime14supportPetInfo18setRespirationRate17setMaxBloodOxygen18setBleControlMusic15setMainPressure23setNoDisturbAllDayOnOff03setX20NoDisturbAllDayOnOff03setX19NoDisturbSmartOnOff16setTimeZoneFloat27setTemperatureSwitchSupport15setMsgAllSwitch22setNotSupperCall3Delay21setNoticeMissedCallV216setOverFindPhone29getHealthSwitchStateSupportV316setSedentariness19setScreenBrightness16setSetPhoneVoice32setSupportSetCallQuickReplyOnOff35setSupportExchangeSetGpsCoordinates41setSupportV3WeatherAddAtmosphericPressure35setSupportSetV3WeatcherAddSnowDepth34setSupportSetV3WeatcherAddSnowfall42setSupportSetV3WeatcherSendStructVersion0427setSendCalibrationThreshold27getNotSupportAppSendRunPlan25getSupportDisplayNapSleep27getSupportGetSmartHeartRate31getSupportGetPressureSwitchInfo22getSupportECardOperate26getSupportVoiceMemoOperate24getSupportMorningEdition27getSupportGetSpo2SwitchInfo42getSupportSyncHealthHrUseVersionCompatible38getSupportSyncSpo2UseVersionCompatible42getSupportSyncPressureUseVersionCompatible35getSupportSetV3Add48HourWeatherData31getNotSupportIndoorRunGetVo2max24getSupportSetEcgReminder17getSupportSyncEcg29getSupportSetGameTimeReminder41getSupportConfigDefaultMegApplicationList24getSupportSetEciReminder28setSupportNoiseSetNotifyFlag29setSupportNoiseSetOverWarning31setSupportSetVersionInformation28setSupportControlMiniProgram36getSupportSetWeatherHistoryFutureAqi19setBrightScreenTime25setHeartSetRateModeCustom25supportProtocolV3MenuList10languageCh13languageCzech15languageEnglish14languageFrench14languageGerman15languageItalian16languageJapanese15languageSpanish14languageArabic15languageBurmese16languageFilipino13languageGreek12languageThai26languageTraditionalChinese18languageVietnamese13languageDutch17languageHungarian18languageLithuanian14languagePolish16languageRomanian15languageRussian17languageSlovenian17languageUkrainian16languageCroatian14languageDanish13languageHindi18languageIndonesian14languageKorean18languagePortuguese14languageSlovak15languageTurkish14languagePersia14languageSweden17languageNorwegian15languageFinland15languageBengali13languageKhmer13languageMalay27languageBrazilianPortuguese14languageHebrew15languageSerbian16languageBulgaria8syncV3Hr10syncV3Swim10syncV3Spo214syncV3Pressure14syncV3Activity11syncV3Sleep14syncV3PetSleep20syncV3ActivityAmount23syncV3SportUseVersion2012syncV3Sports9syncV3Gps15syncV3SyncAlarm15syncV3BodyPower15getSupportHrvV317getSupportPerBpV311syncV3Noise17syncV3Temperature7syncGps26syncV3ActivityExchangeData13syncHeartRate20syncHeartRateMonitor16syncSleepMonitor12syncFastSync20syncActivityTimeSync08syncTimeI010syncNeedV214syncRealTimeV343syncExchangeDataReplyAddRealTimeSpeedPaceV341syncHealthSyncV3ActivityEndTimeUseUtcMode36syncSupportSetFastModeWhenSyncConfig28getSupportAppBaseInformation10alarmCount15alarmBrushTeeth9alarmBath11alarmCourse10alarmLearn13alarmPlayTime11alarmDating11alarmDinner13alarmMedicine12alarmMeeting10alarmParty9alarmRest10alarmSleep10alarmSport11alarmWakeUp18supportSetAntilost23supportSetWeatherDataV225supportSetOnetouchCalling28supportOperateSetSportScreen23supportOperateListStyle20supportEmotionHealth28supportGetContinuedSportData29supportV3SyncContactVersion2023supportGetSosCallRecord21alexaReminderAddSecV321alexaSetEasyOperateV323alexaSetGetAlexaAlarmV321alexaSetJumpSportUiV316alexaSetJumpUiV322alexaSetSetOnOffTypeV317alexaSetWeatherV314alexaTimeNewV329setAlexaControll100brightness38alexaGetSupportGetAlexaDefaultLanguage24alexaGetUIControllSports28getLeftRightHandWearSettings29supportSettingsDuringExercise23supportHeightLengthUnit28supportSportingRemindSetting27supportSportGetAutoPauseEnd26supportSetStrideLengthUnit26supportSimpleHrZoneSetting33notSupportSmartLowHeartReatRemind34notSupportSmartHighHeartReatRemind29notSupportPhotoPreviewControl18supportGetUserInfo32supportMissedCallMsgTypeUseFixed29supportAppNotDisplayAlarmName21supportSetSleepRemind19supportBloodGlucose22supportBloodGlucoseV0122supportBikeLockManager22supportCgmPhoneCommand30supportAlgorithmRawDataCollect28supportOfflineMapInformation28supportHeartRateReserveZones29supportHeartRateZonesHrMaxSet27supportSyncMultiActivityNew39supportContactFileUseFirmwareReturnSize25supportDisplayCameraEntry36supportOperateFamilyCareReminder337639supportProtocolV3MenstruationConfig337728supportOperateHabitFormation31supportOperateHabitFormationV0125supportOperateFamilySteps21supportOperateSetGame28supportOperateGestureControl27supportTakeMedicineReminder0F13ZoomWorkplace25supportSetSportRecordName36supportAppNotDisplaySportTypeSetting0F5Buzud28supportPhoneCalendarReminder22supportGetDeviceStatus27supportGetDeviceSportStatus32supportGetFirmwareDisplayVersion19supportBedtimeStory21supportThirdSportIcon23supportControlMeasureBp23supportControlMeasureHr25supportControlMeasureSpo236supportControlMeasureBodyComposition27supportControlMeasureStress29supportControlMeasureOneClick32supportControlMeasureTemperature19supportAppSleepMode19supportSmartPillbox28syncV3HealthSleepStageAvgHrv28supportEmergencyInfoVersion127supportCustomWatchFaceStyle43totalSleepDurationNeedsSubtractWakeDuration019supportAppMenstrualX030supportSyncActivityDataBodyAge38supportIdb05UseLocaltimeForStepGoalCmd45supportGetSportTypesRequiringWristSideSetting32supportGetSportAutoPauseEndTypes19supportTrainingPlan29supportExchangeActivityUseV2130supportDeviceVibrationRingtone25v3AlarmNotSupportDelayMin35supportThreeRingGoalBasedOnFirmware33supportSyncHealthDataWithTimeZone33supportGetFirmwareSupportedConfig37supportV3ActivityExchangeFullSnapshot0fY8Messages0F13AppleCalendar0f5AppleR00fY8Calendar0F7HealthU16supportPetDevice0F4Zalo0F8DidiTaxi29supportUpHandGestureTimeRange36supportQueryCustomWallpaperDialState19supportAppMetronome23supportVibrationSetting25supportAlarmVolumeSetting32supportCallReminderVolumeSetting23v3AlarmNotSupportRepeat14mountaineering5squat7surfing10footvolley11parachuting12orienteering10pickleball9snowboard5lungeACSb_S151bSiS326bSiS127btcfc",
+            "usr": "s:16protocol_channel18FunctionTableModelV12reminderAncs0F8Snapchat0F4Line0F7Outlook0F8Telegram0F5Viber0F9Vkontakte0F8Chatwork0F5Slack0F6Tumblr0F9YahooMail0fQ9Pinterest0F7Youtube0F5Gmail0F9KakaoTalk0f10OnlyGoogleU00fxJ5Email0fxqZ00F6Tiktok0F6Redbus0F9Dailyhunt0F7Hotstar0F8Inshorts0F5Paytm0F6Amazon0F8Flipkart0f3NhnZ00f7InstantZ00f4ZohoZ00f8ExchangeZ0011reminder189Z00F7VeryFit0F7General0F5Other0F13MattersRemind0F9Microsoft0F10MissedCall0F13GetAllContact0F16WhatsappBusiness0fZ00F8Facebook0F7Message0F2Qq0F7Twitter0F6Weixin0f8CalendarY00F9Instagram0F8LinkedIn0F9Messengre0F5Skype0F8Calendar0F8Whatsapp0F10AlarmClock0F9SinaWeibo0F5Weibo0F7Calling0F11CallContact0F7CallNum0F5Prime0F7Netflix0F4Gpay0F6Phonpe0F6Swiggy0F6Zomato0F10Makemytrip0F5JioTv0F8Niosefit0F7Ytmusic0F4Uber0F3Ola0fY4Meet0F17MormaiiSmartwatch0F14TechnosConnect0F6Enjoei0F10Aliexpress0F6Shopee0F5Teams14reminder99Taxi0F8UberEats0F5Lfood0F5Rappi0F12MercadoLivre0F6Magalu0F10Americanas0fQ00F11MessageIcon0F6Taobao0F8Dingding0F6Alipay0F7Toutiao0F6Douyin0F5Tmall0F2Jd0F9Pinduoduo0F5Baidu0F7Meituan0F5Eleme9sportWalk8sportRun11sportByBike11sportOnFoot9sportSwim21sportMountainClimbing14sportBadminton10sportOther12sportFitness13sportSpinning14sportEllipsoid14sportTreadmill10sportSitUp11sportPushUp13sportDumbbell18sportWeightlifting25sportBodybuildingExercise9sportYoga17sportRopeSkipping05sportD6Tennis15sportBasketball14sportFootballl15sportVolleyball11sportTennis9sportGolf13sportBaseball11sportSkiing18sportRollerSkating10sportDance21sportStrengthTraining17sportCoreTraining16sportTidyUpRelax32sportTraditionalStrengthTraining15sportOutdoorRun14sportIndoorRun17sportOutdoorCycle16sportIndoorCycle16sportOutdoorWalk15sportIndoorWalk13sportPoolSwim18sportOpenWaterSwim15sportElliptical10sportRower9sportHiit12sportCricket12sportPilates15sportOutdoorFun18sportOtherActivity10sportZumba12sportSurfing15sportFootvolley21sportStandWaterSkiing17sportBattlingRope15sportSkateboard18sportNoticeStepper12sportShowNum33sportAerobicsBodybuildingExercise11sportPullUp12sportHighBar17sportParallelBars17sportTrailRunning15sportPickleBall14sportSnowboard23sportCrossCountrySkiing15getRealtimeData16getLangLibraryV312getFindPhone13getFindDevice18getUpHandGestureEx16getUpHandGesture10getWeather19getDownloadLanguage15getFactoryReset11getFlashLog24getMultiActivityNoUseApp12getMultiDial11getMenuList20getDoNotDisturbMain320getVoiceTransmission26setDrinkWaterAddNotifyFlag34setSpo2LowValueRemindAddNotifyFlag30notSupportSmartHeartNotifyFlag17getDeviceLogState15getNewWatchList21getNotifyIconAdaptive25getPressureNotifyFlagMode18getScientificSleep17getSpo2NotifyFlag8getV3Log10getWatchID13getDeviceName13getBatteryLog14getBatteryInfo10getHeatLog17getWalkReminderV320getSupportV3BleMusic22getSupportGetBleBeepV336getVeryFitNotSupportPhotoWallpaperV319getSupportUpdateGps08getUbloxE030getSupportGetBleMusicInfoVerV312getBtVersion15getSportsTypeV317getActivitySwitch24getNoticeIconInformation17getSetMaxItemsNum14getNotifyMsgV324getScreenBrightnessMain916getNotice128byte16getNotice250byte22getDeletableMenuListV225getSupportPairEachConnect28getSupportGetMainSportGoalV311getBtAddrV230getSupportBpSetOrMeasurementV227getMenstrualAddNotifyFlagV330getSupportSetGetTimeGoalTypeV227getOxygenDataSupportGradeV338getSupportSyncActivityDataAltitudeInfo15getBindCodeAuth18getSpo2OffChangeV319getLevel5HrInterval17getFiveHRInterval18getBleAndBtVersion34getSupportSetGetEmergencyContactV347getSupportSetRepeatWeekTypeOnScheduleReminderV343getSupportSetRepeatTypeOnScheduleReminderV335getSupportSetMenstrualReminderOnOff14getVersionInfo6getMtu20getDeviceUpdateState18getHeartRateModeV217getStepDataTypeV216getFastMsgDataV327getSupportCallingQuickReply35getSupportDataTranGetNewErrorCodeV334getAutoActivityEndSwitchNotDisplay36getAutoActivityPauseSwitchNotDisplay23getV3AutoActivitySwitch31getAutoActivitySwitchAddBicycle33getAutoActivitySwitchAddSmartRope41getAutoActivitySetGetUseNewStructExchange42getSupportSetGetNoReminderOnWalkReminderV219getSupportGetSnInfo34getScheduleReminderNotDisplayTitle24getSupportV3LongCityName25getSupportAddNightLevelV239getSupportDialFrameEncodeFormatArgb666632getSupportAppSendPhoneSystemInfo29getDeviceControlFastModeAlone29getSupportOnekeyDoubleContact33getSupportSetVoiceAssistantStatus22getSupportFlashLogSize30supportDevReturnMeasuringValue17getSupportGetUnit21getSupportRyzeConnect18getSupportLoopsFit18getSupportTasSmart25getNotSupportSetOvulation23getSupportWalkGoalSteps31getNotSupportDeleteAddSportSort35getSupportSedentaryTensileHabitInfo37getSupportSendGpsLongitudeAndLatitude035getSupportGetV3DeviceBtConnectPhoneE0023getSupportBloodPressureE10FileUpdate31getSupportDisturbHaveRangRepeat26getSupportCalendarReminder22getWatchDailSetAddSize34getSupportSyncOverHighLowHeartData22getSupportPerMinuteOne29getSupportAchievedRemindOnOff19getSupportDrinkPlan32getSupportMakeWatchDialDecodeJpg19getSupportSleepPlan30getSupportDeviceOperateAlgFile31getSupportSportRecordShowConfig35setNoticeMessageStateUseVersion0x2024setScientificSleepSwitch26setTemperatureSwitchHealth19setHeartRateMonitor28setNoReminderOnDrinkReminder010setAgpsOffI009setAgpsOnI021setSetV3HeartInterval14setWeatherCity15setDoNotDisturb14setCalorieGoal15setMenstruation15setPressureData11setSpo2Data16setSportModeSort17setActivitySwitch22setNightAutoBrightness25setScreenBrightness5Level15setWalkReminder25setScreenBrightness3Level19setHandWashReminder12setLocalDial24setNotSupportHrHighAlarm27setNotSupportPhotoWallpaper23setPressureHighReminder012setWallpaperX9TimeColor16setWallpaperDial20setSupportBreathRate21setSupportCalorieUnit19setSupportSportPlan22setSupportSwimPoolUnit14setSupportV3Bp22setV3GetSportSortField16setWatchDialSort25setGetCalorieDistanceGoal18setMidHighTimeGoal16setNewRetainData19setScheduleReminder18setSet100SportSort22setSet20SportParamSort16setSetMainUiSort23setSetStressCalibration17setSmartHeartRate18setSpo2AllDayOnOff27setSupportAppSendVoiceToBle21setSupportCyclingUnit21setSupportWalkRunUnit23setWalkReminderTimeGoal27setWatchCapacitySizeDisplay25setWatchPhotoPositionMove16setMenuListMain719setHistoryMenstrual37supportHistoricalMenstruationExchange49supportSetHistoricalMenstruationExchangeVersion2146supportHistoricalMenstruationExchangeVersion3126supportPhysiologicalRecord24setMenstrualAddPregnancy27setNotSurportCalling3SDelay21setSetFitnessGuidance24setSetNotificationStatus23setSetUnreadAppReminder15setSetV3Weather22setSetV3WeatherSunrise17setSetV3WorldTime14setSyncContact25setSyncV3ActivityAddParam20setTransferMusicFile24setWalkReminderAddNotify20setSupportFahrenheit18setGetAlarmSpecify16setAirohaGpsChip25setSupportSecondSportIcon18setSportMediumIcon17setWeatherSunTime18setWeatherAirGrade21setDrinkWaterReminder28supportBatteryReminderSwitch25supportGetFindPhoneSwitch26supportGetFindMyDeviceName25notSupportArmbandWearMode15supportTaskList31supportSyncHealthDataUseUtcTime14supportPetInfo18setRespirationRate17setMaxBloodOxygen18setBleControlMusic15setMainPressure23setNoDisturbAllDayOnOff03setX20NoDisturbAllDayOnOff03setX19NoDisturbSmartOnOff16setTimeZoneFloat27setTemperatureSwitchSupport15setMsgAllSwitch22setNotSupperCall3Delay21setNoticeMissedCallV216setOverFindPhone29getHealthSwitchStateSupportV316setSedentariness19setScreenBrightness16setSetPhoneVoice32setSupportSetCallQuickReplyOnOff35setSupportExchangeSetGpsCoordinates41setSupportV3WeatherAddAtmosphericPressure35setSupportSetV3WeatcherAddSnowDepth34setSupportSetV3WeatcherAddSnowfall42setSupportSetV3WeatcherSendStructVersion0427setSendCalibrationThreshold27getNotSupportAppSendRunPlan25getSupportDisplayNapSleep27getSupportGetSmartHeartRate31getSupportGetPressureSwitchInfo22getSupportECardOperate26getSupportVoiceMemoOperate24getSupportMorningEdition27getSupportGetSpo2SwitchInfo42getSupportSyncHealthHrUseVersionCompatible38getSupportSyncSpo2UseVersionCompatible42getSupportSyncPressureUseVersionCompatible35getSupportSetV3Add48HourWeatherData31getNotSupportIndoorRunGetVo2max24getSupportSetEcgReminder17getSupportSyncEcg29getSupportSetGameTimeReminder41getSupportConfigDefaultMegApplicationList24getSupportSetEciReminder28setSupportNoiseSetNotifyFlag29setSupportNoiseSetOverWarning31setSupportSetVersionInformation28setSupportControlMiniProgram36getSupportSetWeatherHistoryFutureAqi19setBrightScreenTime25setHeartSetRateModeCustom25supportProtocolV3MenuList10languageCh13languageCzech15languageEnglish14languageFrench14languageGerman15languageItalian16languageJapanese15languageSpanish14languageArabic15languageBurmese16languageFilipino13languageGreek12languageThai26languageTraditionalChinese18languageVietnamese13languageDutch17languageHungarian18languageLithuanian14languagePolish16languageRomanian15languageRussian17languageSlovenian17languageUkrainian16languageCroatian14languageDanish13languageHindi18languageIndonesian14languageKorean18languagePortuguese14languageSlovak15languageTurkish14languagePersia14languageSweden17languageNorwegian15languageFinland15languageBengali13languageKhmer13languageMalay27languageBrazilianPortuguese14languageHebrew15languageSerbian16languageBulgaria8syncV3Hr10syncV3Swim10syncV3Spo214syncV3Pressure14syncV3Activity11syncV3Sleep14syncV3PetSleep20syncV3ActivityAmount15syncV3Spo2Track14syncV3HrvTrack23syncV3SportUseVersion2012syncV3Sports9syncV3Gps15syncV3SyncAlarm15syncV3BodyPower15getSupportHrvV317getSupportPerBpV311syncV3Noise17syncV3Temperature7syncGps26syncV3ActivityExchangeData13syncHeartRate20syncHeartRateMonitor16syncSleepMonitor12syncFastSync20syncActivityTimeSync08syncTimeI010syncNeedV214syncRealTimeV343syncExchangeDataReplyAddRealTimeSpeedPaceV341syncHealthSyncV3ActivityEndTimeUseUtcMode36syncSupportSetFastModeWhenSyncConfig28getSupportAppBaseInformation10alarmCount15alarmBrushTeeth9alarmBath11alarmCourse10alarmLearn13alarmPlayTime11alarmDating11alarmDinner13alarmMedicine12alarmMeeting10alarmParty9alarmRest10alarmSleep10alarmSport11alarmWakeUp18supportSetAntilost23supportSetWeatherDataV225supportSetOnetouchCalling28supportOperateSetSportScreen23supportOperateListStyle20supportEmotionHealth28supportGetContinuedSportData29supportV3SyncContactVersion2023supportGetSosCallRecord21alexaReminderAddSecV321alexaSetEasyOperateV323alexaSetGetAlexaAlarmV321alexaSetJumpSportUiV316alexaSetJumpUiV322alexaSetSetOnOffTypeV317alexaSetWeatherV314alexaTimeNewV329setAlexaControll100brightness38alexaGetSupportGetAlexaDefaultLanguage24alexaGetUIControllSports28getLeftRightHandWearSettings29supportSettingsDuringExercise23supportHeightLengthUnit28supportSportingRemindSetting27supportSportGetAutoPauseEnd26supportSetStrideLengthUnit26supportSimpleHrZoneSetting33notSupportSmartLowHeartReatRemind34notSupportSmartHighHeartReatRemind29notSupportPhotoPreviewControl18supportGetUserInfo32supportMissedCallMsgTypeUseFixed29supportAppNotDisplayAlarmName21supportSetSleepRemind19supportBloodGlucose22supportBloodGlucoseV0122supportBikeLockManager22supportCgmPhoneCommand30supportAlgorithmRawDataCollect28supportOfflineMapInformation28supportHeartRateReserveZones29supportHeartRateZonesHrMaxSet27supportSyncMultiActivityNew39supportContactFileUseFirmwareReturnSize25supportDisplayCameraEntry36supportOperateFamilyCareReminder337639supportProtocolV3MenstruationConfig337728supportOperateHabitFormation31supportOperateHabitFormationV0125supportOperateFamilySteps21supportOperateSetGame28supportOperateGestureControl27supportTakeMedicineReminder0F13ZoomWorkplace25supportSetSportRecordName36supportAppNotDisplaySportTypeSetting0F5Buzud28supportPhoneCalendarReminder22supportGetDeviceStatus27supportGetDeviceSportStatus32supportGetFirmwareDisplayVersion19supportBedtimeStory21supportThirdSportIcon23supportControlMeasureBp23supportControlMeasureHr25supportControlMeasureSpo236supportControlMeasureBodyComposition27supportControlMeasureStress29supportControlMeasureOneClick32supportControlMeasureTemperature19supportAppSleepMode19supportSmartPillbox28syncV3HealthSleepStageAvgHrv28supportEmergencyInfoVersion127supportCustomWatchFaceStyle43totalSleepDurationNeedsSubtractWakeDuration019supportAppMenstrualX030supportSyncActivityDataBodyAge38supportIdb05UseLocaltimeForStepGoalCmd45supportGetSportTypesRequiringWristSideSetting32supportGetSportAutoPauseEndTypes19supportTrainingPlan29supportExchangeActivityUseV2130supportDeviceVibrationRingtone25v3AlarmNotSupportDelayMin35supportThreeRingGoalBasedOnFirmware33supportSyncHealthDataWithTimeZone33supportGetFirmwareSupportedConfig37supportV3ActivityExchangeFullSnapshot0fY8Messages0F13AppleCalendar0f5AppleR00fY8Calendar0F7HealthU16supportPetDevice0F4Zalo0F8DidiTaxi29supportUpHandGestureTimeRange36supportQueryCustomWallpaperDialState19supportAppMetronome23supportVibrationSetting25supportAlarmVolumeSetting32supportCallReminderVolumeSetting23v3AlarmNotSupportRepeat14mountaineering5squat7surfing10footvolley11parachuting12orienteering10pickleball9snowboard5lungeACSb_S151bSiS328bSiS127btcfc",
+            "mangledName": "$s16protocol_channel18FunctionTableModelV12reminderAncs0F8Snapchat0F4Line0F7Outlook0F8Telegram0F5Viber0F9Vkontakte0F8Chatwork0F5Slack0F6Tumblr0F9YahooMail0fQ9Pinterest0F7Youtube0F5Gmail0F9KakaoTalk0f10OnlyGoogleU00fxJ5Email0fxqZ00F6Tiktok0F6Redbus0F9Dailyhunt0F7Hotstar0F8Inshorts0F5Paytm0F6Amazon0F8Flipkart0f3NhnZ00f7InstantZ00f4ZohoZ00f8ExchangeZ0011reminder189Z00F7VeryFit0F7General0F5Other0F13MattersRemind0F9Microsoft0F10MissedCall0F13GetAllContact0F16WhatsappBusiness0fZ00F8Facebook0F7Message0F2Qq0F7Twitter0F6Weixin0f8CalendarY00F9Instagram0F8LinkedIn0F9Messengre0F5Skype0F8Calendar0F8Whatsapp0F10AlarmClock0F9SinaWeibo0F5Weibo0F7Calling0F11CallContact0F7CallNum0F5Prime0F7Netflix0F4Gpay0F6Phonpe0F6Swiggy0F6Zomato0F10Makemytrip0F5JioTv0F8Niosefit0F7Ytmusic0F4Uber0F3Ola0fY4Meet0F17MormaiiSmartwatch0F14TechnosConnect0F6Enjoei0F10Aliexpress0F6Shopee0F5Teams14reminder99Taxi0F8UberEats0F5Lfood0F5Rappi0F12MercadoLivre0F6Magalu0F10Americanas0fQ00F11MessageIcon0F6Taobao0F8Dingding0F6Alipay0F7Toutiao0F6Douyin0F5Tmall0F2Jd0F9Pinduoduo0F5Baidu0F7Meituan0F5Eleme9sportWalk8sportRun11sportByBike11sportOnFoot9sportSwim21sportMountainClimbing14sportBadminton10sportOther12sportFitness13sportSpinning14sportEllipsoid14sportTreadmill10sportSitUp11sportPushUp13sportDumbbell18sportWeightlifting25sportBodybuildingExercise9sportYoga17sportRopeSkipping05sportD6Tennis15sportBasketball14sportFootballl15sportVolleyball11sportTennis9sportGolf13sportBaseball11sportSkiing18sportRollerSkating10sportDance21sportStrengthTraining17sportCoreTraining16sportTidyUpRelax32sportTraditionalStrengthTraining15sportOutdoorRun14sportIndoorRun17sportOutdoorCycle16sportIndoorCycle16sportOutdoorWalk15sportIndoorWalk13sportPoolSwim18sportOpenWaterSwim15sportElliptical10sportRower9sportHiit12sportCricket12sportPilates15sportOutdoorFun18sportOtherActivity10sportZumba12sportSurfing15sportFootvolley21sportStandWaterSkiing17sportBattlingRope15sportSkateboard18sportNoticeStepper12sportShowNum33sportAerobicsBodybuildingExercise11sportPullUp12sportHighBar17sportParallelBars17sportTrailRunning15sportPickleBall14sportSnowboard23sportCrossCountrySkiing15getRealtimeData16getLangLibraryV312getFindPhone13getFindDevice18getUpHandGestureEx16getUpHandGesture10getWeather19getDownloadLanguage15getFactoryReset11getFlashLog24getMultiActivityNoUseApp12getMultiDial11getMenuList20getDoNotDisturbMain320getVoiceTransmission26setDrinkWaterAddNotifyFlag34setSpo2LowValueRemindAddNotifyFlag30notSupportSmartHeartNotifyFlag17getDeviceLogState15getNewWatchList21getNotifyIconAdaptive25getPressureNotifyFlagMode18getScientificSleep17getSpo2NotifyFlag8getV3Log10getWatchID13getDeviceName13getBatteryLog14getBatteryInfo10getHeatLog17getWalkReminderV320getSupportV3BleMusic22getSupportGetBleBeepV336getVeryFitNotSupportPhotoWallpaperV319getSupportUpdateGps08getUbloxE030getSupportGetBleMusicInfoVerV312getBtVersion15getSportsTypeV317getActivitySwitch24getNoticeIconInformation17getSetMaxItemsNum14getNotifyMsgV324getScreenBrightnessMain916getNotice128byte16getNotice250byte22getDeletableMenuListV225getSupportPairEachConnect28getSupportGetMainSportGoalV311getBtAddrV230getSupportBpSetOrMeasurementV227getMenstrualAddNotifyFlagV330getSupportSetGetTimeGoalTypeV227getOxygenDataSupportGradeV338getSupportSyncActivityDataAltitudeInfo15getBindCodeAuth18getSpo2OffChangeV319getLevel5HrInterval17getFiveHRInterval18getBleAndBtVersion34getSupportSetGetEmergencyContactV347getSupportSetRepeatWeekTypeOnScheduleReminderV343getSupportSetRepeatTypeOnScheduleReminderV335getSupportSetMenstrualReminderOnOff14getVersionInfo6getMtu20getDeviceUpdateState18getHeartRateModeV217getStepDataTypeV216getFastMsgDataV327getSupportCallingQuickReply35getSupportDataTranGetNewErrorCodeV334getAutoActivityEndSwitchNotDisplay36getAutoActivityPauseSwitchNotDisplay23getV3AutoActivitySwitch31getAutoActivitySwitchAddBicycle33getAutoActivitySwitchAddSmartRope41getAutoActivitySetGetUseNewStructExchange42getSupportSetGetNoReminderOnWalkReminderV219getSupportGetSnInfo34getScheduleReminderNotDisplayTitle24getSupportV3LongCityName25getSupportAddNightLevelV239getSupportDialFrameEncodeFormatArgb666632getSupportAppSendPhoneSystemInfo29getDeviceControlFastModeAlone29getSupportOnekeyDoubleContact33getSupportSetVoiceAssistantStatus22getSupportFlashLogSize30supportDevReturnMeasuringValue17getSupportGetUnit21getSupportRyzeConnect18getSupportLoopsFit18getSupportTasSmart25getNotSupportSetOvulation23getSupportWalkGoalSteps31getNotSupportDeleteAddSportSort35getSupportSedentaryTensileHabitInfo37getSupportSendGpsLongitudeAndLatitude035getSupportGetV3DeviceBtConnectPhoneE0023getSupportBloodPressureE10FileUpdate31getSupportDisturbHaveRangRepeat26getSupportCalendarReminder22getWatchDailSetAddSize34getSupportSyncOverHighLowHeartData22getSupportPerMinuteOne29getSupportAchievedRemindOnOff19getSupportDrinkPlan32getSupportMakeWatchDialDecodeJpg19getSupportSleepPlan30getSupportDeviceOperateAlgFile31getSupportSportRecordShowConfig35setNoticeMessageStateUseVersion0x2024setScientificSleepSwitch26setTemperatureSwitchHealth19setHeartRateMonitor28setNoReminderOnDrinkReminder010setAgpsOffI009setAgpsOnI021setSetV3HeartInterval14setWeatherCity15setDoNotDisturb14setCalorieGoal15setMenstruation15setPressureData11setSpo2Data16setSportModeSort17setActivitySwitch22setNightAutoBrightness25setScreenBrightness5Level15setWalkReminder25setScreenBrightness3Level19setHandWashReminder12setLocalDial24setNotSupportHrHighAlarm27setNotSupportPhotoWallpaper23setPressureHighReminder012setWallpaperX9TimeColor16setWallpaperDial20setSupportBreathRate21setSupportCalorieUnit19setSupportSportPlan22setSupportSwimPoolUnit14setSupportV3Bp22setV3GetSportSortField16setWatchDialSort25setGetCalorieDistanceGoal18setMidHighTimeGoal16setNewRetainData19setScheduleReminder18setSet100SportSort22setSet20SportParamSort16setSetMainUiSort23setSetStressCalibration17setSmartHeartRate18setSpo2AllDayOnOff27setSupportAppSendVoiceToBle21setSupportCyclingUnit21setSupportWalkRunUnit23setWalkReminderTimeGoal27setWatchCapacitySizeDisplay25setWatchPhotoPositionMove16setMenuListMain719setHistoryMenstrual37supportHistoricalMenstruationExchange49supportSetHistoricalMenstruationExchangeVersion2146supportHistoricalMenstruationExchangeVersion3126supportPhysiologicalRecord24setMenstrualAddPregnancy27setNotSurportCalling3SDelay21setSetFitnessGuidance24setSetNotificationStatus23setSetUnreadAppReminder15setSetV3Weather22setSetV3WeatherSunrise17setSetV3WorldTime14setSyncContact25setSyncV3ActivityAddParam20setTransferMusicFile24setWalkReminderAddNotify20setSupportFahrenheit18setGetAlarmSpecify16setAirohaGpsChip25setSupportSecondSportIcon18setSportMediumIcon17setWeatherSunTime18setWeatherAirGrade21setDrinkWaterReminder28supportBatteryReminderSwitch25supportGetFindPhoneSwitch26supportGetFindMyDeviceName25notSupportArmbandWearMode15supportTaskList31supportSyncHealthDataUseUtcTime14supportPetInfo18setRespirationRate17setMaxBloodOxygen18setBleControlMusic15setMainPressure23setNoDisturbAllDayOnOff03setX20NoDisturbAllDayOnOff03setX19NoDisturbSmartOnOff16setTimeZoneFloat27setTemperatureSwitchSupport15setMsgAllSwitch22setNotSupperCall3Delay21setNoticeMissedCallV216setOverFindPhone29getHealthSwitchStateSupportV316setSedentariness19setScreenBrightness16setSetPhoneVoice32setSupportSetCallQuickReplyOnOff35setSupportExchangeSetGpsCoordinates41setSupportV3WeatherAddAtmosphericPressure35setSupportSetV3WeatcherAddSnowDepth34setSupportSetV3WeatcherAddSnowfall42setSupportSetV3WeatcherSendStructVersion0427setSendCalibrationThreshold27getNotSupportAppSendRunPlan25getSupportDisplayNapSleep27getSupportGetSmartHeartRate31getSupportGetPressureSwitchInfo22getSupportECardOperate26getSupportVoiceMemoOperate24getSupportMorningEdition27getSupportGetSpo2SwitchInfo42getSupportSyncHealthHrUseVersionCompatible38getSupportSyncSpo2UseVersionCompatible42getSupportSyncPressureUseVersionCompatible35getSupportSetV3Add48HourWeatherData31getNotSupportIndoorRunGetVo2max24getSupportSetEcgReminder17getSupportSyncEcg29getSupportSetGameTimeReminder41getSupportConfigDefaultMegApplicationList24getSupportSetEciReminder28setSupportNoiseSetNotifyFlag29setSupportNoiseSetOverWarning31setSupportSetVersionInformation28setSupportControlMiniProgram36getSupportSetWeatherHistoryFutureAqi19setBrightScreenTime25setHeartSetRateModeCustom25supportProtocolV3MenuList10languageCh13languageCzech15languageEnglish14languageFrench14languageGerman15languageItalian16languageJapanese15languageSpanish14languageArabic15languageBurmese16languageFilipino13languageGreek12languageThai26languageTraditionalChinese18languageVietnamese13languageDutch17languageHungarian18languageLithuanian14languagePolish16languageRomanian15languageRussian17languageSlovenian17languageUkrainian16languageCroatian14languageDanish13languageHindi18languageIndonesian14languageKorean18languagePortuguese14languageSlovak15languageTurkish14languagePersia14languageSweden17languageNorwegian15languageFinland15languageBengali13languageKhmer13languageMalay27languageBrazilianPortuguese14languageHebrew15languageSerbian16languageBulgaria8syncV3Hr10syncV3Swim10syncV3Spo214syncV3Pressure14syncV3Activity11syncV3Sleep14syncV3PetSleep20syncV3ActivityAmount15syncV3Spo2Track14syncV3HrvTrack23syncV3SportUseVersion2012syncV3Sports9syncV3Gps15syncV3SyncAlarm15syncV3BodyPower15getSupportHrvV317getSupportPerBpV311syncV3Noise17syncV3Temperature7syncGps26syncV3ActivityExchangeData13syncHeartRate20syncHeartRateMonitor16syncSleepMonitor12syncFastSync20syncActivityTimeSync08syncTimeI010syncNeedV214syncRealTimeV343syncExchangeDataReplyAddRealTimeSpeedPaceV341syncHealthSyncV3ActivityEndTimeUseUtcMode36syncSupportSetFastModeWhenSyncConfig28getSupportAppBaseInformation10alarmCount15alarmBrushTeeth9alarmBath11alarmCourse10alarmLearn13alarmPlayTime11alarmDating11alarmDinner13alarmMedicine12alarmMeeting10alarmParty9alarmRest10alarmSleep10alarmSport11alarmWakeUp18supportSetAntilost23supportSetWeatherDataV225supportSetOnetouchCalling28supportOperateSetSportScreen23supportOperateListStyle20supportEmotionHealth28supportGetContinuedSportData29supportV3SyncContactVersion2023supportGetSosCallRecord21alexaReminderAddSecV321alexaSetEasyOperateV323alexaSetGetAlexaAlarmV321alexaSetJumpSportUiV316alexaSetJumpUiV322alexaSetSetOnOffTypeV317alexaSetWeatherV314alexaTimeNewV329setAlexaControll100brightness38alexaGetSupportGetAlexaDefaultLanguage24alexaGetUIControllSports28getLeftRightHandWearSettings29supportSettingsDuringExercise23supportHeightLengthUnit28supportSportingRemindSetting27supportSportGetAutoPauseEnd26supportSetStrideLengthUnit26supportSimpleHrZoneSetting33notSupportSmartLowHeartReatRemind34notSupportSmartHighHeartReatRemind29notSupportPhotoPreviewControl18supportGetUserInfo32supportMissedCallMsgTypeUseFixed29supportAppNotDisplayAlarmName21supportSetSleepRemind19supportBloodGlucose22supportBloodGlucoseV0122supportBikeLockManager22supportCgmPhoneCommand30supportAlgorithmRawDataCollect28supportOfflineMapInformation28supportHeartRateReserveZones29supportHeartRateZonesHrMaxSet27supportSyncMultiActivityNew39supportContactFileUseFirmwareReturnSize25supportDisplayCameraEntry36supportOperateFamilyCareReminder337639supportProtocolV3MenstruationConfig337728supportOperateHabitFormation31supportOperateHabitFormationV0125supportOperateFamilySteps21supportOperateSetGame28supportOperateGestureControl27supportTakeMedicineReminder0F13ZoomWorkplace25supportSetSportRecordName36supportAppNotDisplaySportTypeSetting0F5Buzud28supportPhoneCalendarReminder22supportGetDeviceStatus27supportGetDeviceSportStatus32supportGetFirmwareDisplayVersion19supportBedtimeStory21supportThirdSportIcon23supportControlMeasureBp23supportControlMeasureHr25supportControlMeasureSpo236supportControlMeasureBodyComposition27supportControlMeasureStress29supportControlMeasureOneClick32supportControlMeasureTemperature19supportAppSleepMode19supportSmartPillbox28syncV3HealthSleepStageAvgHrv28supportEmergencyInfoVersion127supportCustomWatchFaceStyle43totalSleepDurationNeedsSubtractWakeDuration019supportAppMenstrualX030supportSyncActivityDataBodyAge38supportIdb05UseLocaltimeForStepGoalCmd45supportGetSportTypesRequiringWristSideSetting32supportGetSportAutoPauseEndTypes19supportTrainingPlan29supportExchangeActivityUseV2130supportDeviceVibrationRingtone25v3AlarmNotSupportDelayMin35supportThreeRingGoalBasedOnFirmware33supportSyncHealthDataWithTimeZone33supportGetFirmwareSupportedConfig37supportV3ActivityExchangeFullSnapshot0fY8Messages0F13AppleCalendar0f5AppleR00fY8Calendar0F7HealthU16supportPetDevice0F4Zalo0F8DidiTaxi29supportUpHandGestureTimeRange36supportQueryCustomWallpaperDialState19supportAppMetronome23supportVibrationSetting25supportAlarmVolumeSetting32supportCallReminderVolumeSetting23v3AlarmNotSupportRepeat14mountaineering5squat7surfing10footvolley11parachuting12orienteering10pickleball9snowboard5lungeACSb_S151bSiS328bSiS127btcfc",
             "moduleName": "protocol_channel",
             "declAttributes": [
               "AccessControl"
@@ -527415,6 +527699,104 @@
                 "declKind": "Accessor",
                 "usr": "c:@M@protocol_channel@objc(pl)IDOFuncTableInterface(im)syncV3ActivityAmount",
                 "mangledName": "$s16protocol_channel21IDOFuncTableInterfaceP20syncV3ActivityAmountSbvg",
+                "moduleName": "protocol_channel",
+                "genericSig": "<τ_0_0 where τ_0_0 : protocol_channel.IDOFuncTableInterface>",
+                "sugared_genericSig": "<Self where Self : protocol_channel.IDOFuncTableInterface>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "syncV3Spo2Track",
+            "printedName": "syncV3Spo2Track",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@protocol_channel@objc(pl)IDOFuncTableInterface(py)syncV3Spo2Track",
+            "mangledName": "$s16protocol_channel21IDOFuncTableInterfaceP15syncV3Spo2TrackSbvp",
+            "moduleName": "protocol_channel",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(pl)IDOFuncTableInterface(im)syncV3Spo2Track",
+                "mangledName": "$s16protocol_channel21IDOFuncTableInterfaceP15syncV3Spo2TrackSbvg",
+                "moduleName": "protocol_channel",
+                "genericSig": "<τ_0_0 where τ_0_0 : protocol_channel.IDOFuncTableInterface>",
+                "sugared_genericSig": "<Self where Self : protocol_channel.IDOFuncTableInterface>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "syncV3HrvTrack",
+            "printedName": "syncV3HrvTrack",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@protocol_channel@objc(pl)IDOFuncTableInterface(py)syncV3HrvTrack",
+            "mangledName": "$s16protocol_channel21IDOFuncTableInterfaceP14syncV3HrvTrackSbvp",
+            "moduleName": "protocol_channel",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@protocol_channel@objc(pl)IDOFuncTableInterface(im)syncV3HrvTrack",
+                "mangledName": "$s16protocol_channel21IDOFuncTableInterfaceP14syncV3HrvTrackSbvg",
                 "moduleName": "protocol_channel",
                 "genericSig": "<τ_0_0 where τ_0_0 : protocol_channel.IDOFuncTableInterface>",
                 "sugared_genericSig": "<Self where Self : protocol_channel.IDOFuncTableInterface>",
@@ -824838,6 +825220,90 @@
           },
           {
             "kind": "Var",
+            "name": "spo2Track",
+            "printedName": "spo2Track",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.IDOSyncDataType.Type) -> protocol_channel.IDOSyncDataType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IDOSyncDataType",
+                    "printedName": "protocol_channel.IDOSyncDataType",
+                    "usr": "c:@M@protocol_channel@E@IDOSyncDataType"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "protocol_channel.IDOSyncDataType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOSyncDataType",
+                        "printedName": "protocol_channel.IDOSyncDataType",
+                        "usr": "c:@M@protocol_channel@E@IDOSyncDataType"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@protocol_channel@E@IDOSyncDataType@IDOSyncDataTypeSpo2Track",
+            "mangledName": "$s16protocol_channel15IDOSyncDataTypeO9spo2TrackyA2CmF",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 19
+          },
+          {
+            "kind": "Var",
+            "name": "hrvTrack",
+            "printedName": "hrvTrack",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(protocol_channel.IDOSyncDataType.Type) -> protocol_channel.IDOSyncDataType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IDOSyncDataType",
+                    "printedName": "protocol_channel.IDOSyncDataType",
+                    "usr": "c:@M@protocol_channel@E@IDOSyncDataType"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "protocol_channel.IDOSyncDataType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IDOSyncDataType",
+                        "printedName": "protocol_channel.IDOSyncDataType",
+                        "usr": "c:@M@protocol_channel@E@IDOSyncDataType"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@protocol_channel@E@IDOSyncDataType@IDOSyncDataTypeHrvTrack",
+            "mangledName": "$s16protocol_channel15IDOSyncDataTypeO8hrvTrackyA2CmF",
+            "moduleName": "protocol_channel",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 20
+          },
+          {
+            "kind": "Var",
             "name": "description",
             "printedName": "description",
             "children": [
@@ -834245,49 +834711,63 @@
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 1845,
+      "offset": 1828,
+      "length": 2,
+      "value": "25"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1871,
+      "length": 2,
+      "value": "26"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1935,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 1879,
+      "offset": 1969,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 1915,
+      "offset": 2005,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 1954,
+      "offset": 2044,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 1992,
+      "offset": 2082,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 2030,
+      "offset": 2120,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/pigeon_generate\/DataSync.g.swift",
       "kind": "IntegerLiteral",
-      "offset": 2066,
+      "offset": 2156,
       "length": 1,
       "value": "6"
     },
@@ -840538,266 +841018,266 @@
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 42905,
+      "offset": 42889,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 42982,
+      "offset": 42970,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43053,
+      "offset": 43069,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43136,
+      "offset": 43146,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43219,
+      "offset": 43217,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43302,
+      "offset": 43300,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43389,
+      "offset": 43383,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43464,
+      "offset": 43466,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43551,
+      "offset": 43553,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43618,
+      "offset": 43628,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43723,
+      "offset": 43715,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43802,
+      "offset": 43782,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43895,
+      "offset": 43887,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 43980,
+      "offset": 43966,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44057,
+      "offset": 44059,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44150,
+      "offset": 44144,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44227,
+      "offset": 44221,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44300,
+      "offset": 44314,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44381,
+      "offset": 44391,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44520,
+      "offset": 44464,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44655,
+      "offset": 44545,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44780,
+      "offset": 44684,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 44889,
+      "offset": 44819,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
+      "kind": "BooleanLiteral",
+      "offset": 44944,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
+      "kind": "BooleanLiteral",
+      "offset": 45053,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 44961,
+      "offset": 45125,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45040,
+      "offset": 45204,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45111,
+      "offset": 45275,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45186,
+      "offset": 45350,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45259,
+      "offset": 45423,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45338,
+      "offset": 45502,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45413,
+      "offset": 45577,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45488,
+      "offset": 45652,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45567,
+      "offset": 45731,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45644,
+      "offset": 45808,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45717,
+      "offset": 45881,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45788,
+      "offset": 45952,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 45861,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
-      "kind": "BooleanLiteral",
-      "offset": 45934,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
-      "kind": "BooleanLiteral",
-      "offset": 46009,
+      "offset": 46025,
       "length": 5,
       "value": "false"
     },
@@ -840811,784 +841291,798 @@
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 46197,
+      "offset": 46173,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 46300,
+      "offset": 46262,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 46409,
+      "offset": 46361,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 46508,
+      "offset": 46464,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 46601,
+      "offset": 46573,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 46710,
+      "offset": 46672,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 46821,
+      "offset": 46765,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 46920,
+      "offset": 46874,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47015,
+      "offset": 46985,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47110,
+      "offset": 47084,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47209,
+      "offset": 47179,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47304,
+      "offset": 47274,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47389,
+      "offset": 47373,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47486,
+      "offset": 47468,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47573,
+      "offset": 47553,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47654,
+      "offset": 47650,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47765,
+      "offset": 47737,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47894,
+      "offset": 47818,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 47995,
+      "offset": 47929,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48104,
+      "offset": 48058,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48215,
+      "offset": 48159,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48314,
+      "offset": 48268,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48423,
+      "offset": 48379,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48530,
+      "offset": 48478,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48635,
+      "offset": 48587,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48740,
+      "offset": 48694,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48859,
+      "offset": 48799,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 48980,
+      "offset": 48904,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49091,
+      "offset": 49023,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49180,
+      "offset": 49144,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49297,
+      "offset": 49255,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49408,
+      "offset": 49344,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49503,
+      "offset": 49461,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49594,
+      "offset": 49572,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49691,
+      "offset": 49667,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49788,
+      "offset": 49758,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49885,
+      "offset": 49855,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 49998,
+      "offset": 49952,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 50107,
+      "offset": 50049,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 50216,
+      "offset": 50162,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 50327,
+      "offset": 50271,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 50434,
+      "offset": 50380,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 50565,
+      "offset": 50491,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 50668,
+      "offset": 50598,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 50793,
+      "offset": 50729,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 50924,
+      "offset": 50832,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51033,
+      "offset": 50957,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51148,
+      "offset": 51088,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51251,
+      "offset": 51197,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51346,
+      "offset": 51312,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51455,
+      "offset": 51415,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51562,
+      "offset": 51510,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51657,
+      "offset": 51619,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51760,
+      "offset": 51726,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51885,
+      "offset": 51821,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 51964,
+      "offset": 51924,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52073,
+      "offset": 52049,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52170,
+      "offset": 52128,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52277,
+      "offset": 52237,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52394,
+      "offset": 52334,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52485,
+      "offset": 52441,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52580,
+      "offset": 52558,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52679,
+      "offset": 52649,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52778,
+      "offset": 52744,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 52881,
+      "offset": 52843,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53006,
+      "offset": 52942,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53113,
+      "offset": 53045,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53224,
+      "offset": 53170,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53341,
+      "offset": 53277,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53431,
+      "offset": 53388,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53522,
+      "offset": 53505,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53631,
+      "offset": 53595,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53740,
+      "offset": 53686,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53847,
+      "offset": 53795,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 53986,
+      "offset": 53904,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 54085,
+      "offset": 54011,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 54198,
+      "offset": 54150,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 54327,
+      "offset": 54249,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 54470,
+      "offset": 54362,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 54587,
+      "offset": 54491,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 54678,
+      "offset": 54634,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 54789,
+      "offset": 54751,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 54902,
+      "offset": 54842,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55005,
+      "offset": 54953,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55128,
+      "offset": 55066,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55247,
+      "offset": 55169,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55366,
+      "offset": 55292,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55493,
+      "offset": 55411,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55590,
+      "offset": 55530,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55685,
+      "offset": 55657,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55772,
+      "offset": 55754,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55869,
+      "offset": 55849,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 55952,
+      "offset": 55936,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56037,
+      "offset": 56033,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56114,
+      "offset": 56116,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56199,
+      "offset": 56201,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56310,
+      "offset": 56278,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56435,
+      "offset": 56363,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56526,
+      "offset": 56474,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56625,
+      "offset": 56599,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56728,
+      "offset": 56690,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56845,
+      "offset": 56789,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 56944,
+      "offset": 56892,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57025,
+      "offset": 57009,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57088,
+      "offset": 57108,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57155,
+      "offset": 57189,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57228,
+      "offset": 57252,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57303,
+      "offset": 57319,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57380,
+      "offset": 57392,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57453,
+      "offset": 57467,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57524,
+      "offset": 57544,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 57587,
+      "offset": 57617,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
+      "kind": "BooleanLiteral",
+      "offset": 57688,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/FuncTableImpl.swift",
+      "kind": "BooleanLiteral",
+      "offset": 57751,
       "length": 5,
       "value": "false"
     },
@@ -850697,14 +851191,14 @@
       "kind": "StringLiteral",
       "offset": 1777,
       "length": 8,
-      "value": "\"4.5.12\""
+      "value": "\"4.5.13\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/IDOSDK.swift",
       "kind": "StringLiteral",
       "offset": 1843,
       "length": 21,
-      "value": "\"2026-11-04 10:26:35\""
+      "value": "\"2026-11-17 15:27:48\""
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/IDOSDK.swift",
@@ -857429,49 +857923,63 @@
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8303,
+      "offset": 6835,
+      "length": 2,
+      "value": "25"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6882,
+      "length": 2,
+      "value": "26"
+    },
+    {
+      "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8511,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8342,
+      "offset": 8550,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8382,
+      "offset": 8590,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8425,
+      "offset": 8633,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8467,
+      "offset": 8675,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8509,
+      "offset": 8717,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/hc\/Documents\/work3.0\/develop\/AIWorkspace\/protocol_c_source\/standard_proj_workspace\/protocol_sdk\/protocol_channel\/ios\/Classes\/protocol_sdk\/impl\/SyncDataImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 8549,
+      "offset": 8757,
       "length": 1,
       "value": "6"
     }
