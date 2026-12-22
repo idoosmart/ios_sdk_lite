@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.0.3 effective-5.10 (swiftlang-6.0.3.1.10 clang-1600.0.30.1)
-// swift-module-flags: -target arm64-apple-ios12.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name native_channel
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface
+// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
+// swift-module-flags: -target arm64-apple-ios12.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name native_channel
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
 import CommonCrypto
 import CoreBluetooth
 import Dispatch
@@ -25,7 +25,9 @@ import os
   case unauthorized = 3
   case poweredOff = 4
   case poweredOn = 5
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -33,8 +35,12 @@ import os
 }
 @objc @_inheritsConvenienceInitializers public class IdoActionsPlugin : ObjectiveC.NSObject, Flutter.FlutterPlugin, native_channel.ApiActionsHost, native_channel.IDOActionsOTAManagerDelegate {
   @objc public static func register(with registrar: any Flutter.FlutterPluginRegistrar)
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func startOTADeviceIdentifier(_ deviceIdentifier: Swift.String, filePath: Swift.String, error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func stopOTAWithError(_ error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>)
+  #endif
   @objc public func actionsOTADidComplete()
   @objc public func actionsOTADidFailWithError(_ error: any Swift.Error)
   @objc public func actionsOTAProgressDidChange(_ progress: Swift.Float)
@@ -60,9 +66,15 @@ import os
 }
 @objc @_inheritsConvenienceInitializers public class IdoNordicPlugin : ObjectiveC.NSObject, Flutter.FlutterPlugin, native_channel.ApiNordicHost, native_channel.IDONordicDFUManagerDelegate {
   @objc public static func register(with registrar: any Flutter.FlutterPluginRegistrar)
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func setDebugEnable(_ enable: Foundation.NSNumber, error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func startDFUDeviceIdentifier(_ deviceIdentifier: Swift.String, filePath: Swift.String, mtu: Foundation.NSNumber, error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func stopDFUWithError(_ error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>)
+  #endif
   @objc public func upgradeDidStart()
   @objc public func upgradeDidComplete()
   @objc public func upgradeDidFail(error: any Swift.Error)
@@ -73,17 +85,33 @@ import os
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers public class IdoSifliPlugin : ObjectiveC.NSObject, Flutter.FlutterPlugin, native_channel.ApiSifliHost, native_channel.IDOUpdateSFManagerDelegate {
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func checkOtaDoing(completion: @escaping (Foundation.NSNumber?, Flutter.FlutterError?) -> Swift.Void)
+  #endif
   @objc public static func register(with registrar: any Flutter.FlutterPluginRegistrar)
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func startOTAFiles(_ files: [Any], deviceUUID: Swift.String, error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func sifliEBin(fromPngPngDatas pngDatas: Flutter.FlutterStandardTypedData, eColor: Swift.String, type: Foundation.NSNumber, binType: Foundation.NSNumber, boardType: native_channel.IDOSFBoardType, error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>) -> Flutter.FlutterStandardTypedData?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func sifliEBin(fromPngsPngDatas pngDatas: [Flutter.FlutterStandardTypedData], eColor: Swift.String, type: Foundation.NSNumber, binType: Foundation.NSNumber, boardType: native_channel.IDOSFBoardType, error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>) -> Flutter.FlutterStandardTypedData?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func asyncSifliEBin(fromPngsPngDatas pngDatas: [Flutter.FlutterStandardTypedData], eColor: Swift.String, type: Foundation.NSNumber, binType: Foundation.NSNumber, boardType: native_channel.IDOSFBoardType, isGif: Foundation.NSNumber, completion: @escaping (Flutter.FlutterStandardTypedData?, Flutter.FlutterError?) -> Swift.Void)
+  #endif
   @objc public func updateManage(_ state: native_channel.OTAUpdateState, updateDesc desc: Swift.String)
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func updateManagerProgress(_ progress: Swift.Float, message: Swift.String?)
+  #endif
   @objc public func logMessage(_ logMsg: Swift.String)
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func startOTANorFiles(_ files: [Any], deviceUUID: Swift.String, platform: Foundation.NSNumber, isIndfu: Foundation.NSNumber, error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func stopWithError(_ error: Swift.AutoreleasingUnsafeMutablePointer<Flutter.FlutterError?>)
+  #endif
   @objc override dynamic public init()
   @objc deinit
 }
@@ -99,7 +127,9 @@ import os
   case FONT = 8
   case RING = 9
   case LANG = 10
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.UInt16)
+  #endif
   public typealias RawValue = Swift.UInt16
   public var rawValue: Swift.UInt16 {
     get
@@ -121,7 +151,9 @@ import os
   case TINY_FONT = 7
   case BOOT_LOADER = 11
   case NONE = 0xff
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.UInt8)
+  #endif
   public typealias RawValue = Swift.UInt8
   public var rawValue: Swift.UInt8 {
     get
@@ -160,7 +192,9 @@ extension Foundation.NSData {
   case InvalidParams
   case SendNoRspPacketOutSliceRange
   case FileTooLarge
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -179,14 +213,18 @@ extension Foundation.NSData {
   case warn = 1
   case debug = 2
   case error = 3
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: ObjectiveC.NSInteger)
+  #endif
   public typealias RawValue = ObjectiveC.NSInteger
   public var rawValue: ObjectiveC.NSInteger {
     get
   }
 }
 @objc public protocol SFOTALogManagerDelegate : ObjectiveC.NSObjectProtocol {
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc func otaLogManager(manager: native_channel.SFOTALogManager, onLog log: native_channel.SFOTALogModel!, logLevel level: native_channel.OTALogLevel)
+  #endif
 }
 @objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class SFOTALogManager : ObjectiveC.NSObject {
   @objc public static let share: native_channel.SFOTALogManager
@@ -208,7 +246,9 @@ extension Foundation.NSData {
   case nand
   case norV2
   case norV1
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -218,7 +258,9 @@ extension Foundation.NSData {
   case normal = 0
   case force
   case resume
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -245,7 +287,9 @@ extension Foundation.NSData {
 @objc public protocol SFOTAManagerDelegate : ObjectiveC.NSObjectProtocol {
   @objc func otaManager(manager: native_channel.SFOTAManager, updateBleState state: native_channel.BleCoreManagerState)
   @objc func otaManager(manager: native_channel.SFOTAManager, stage: native_channel.SFOTAProgressStage, totalBytes: Swift.Int, completedBytes: Swift.Int)
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc func otaManager(manager: native_channel.SFOTAManager, complete error: native_channel.SFOTAError?)
+  #endif
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class SFOTAManager : ObjectiveC.NSObject {
   @objc public static var SDKVersion: Swift.String {
@@ -264,7 +308,9 @@ extension Foundation.NSData {
   @objc public var otaType: native_channel.SFOTAType {
     @objc get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func startOTANand(targetDeviceIdentifier: Swift.String, resourcePath: Foundation.URL?, controlImageFilePath: Foundation.URL?, imageFileInfos: [native_channel.SFNandImageFileInfo], tryResume: Swift.Bool, imageResponseFrequnecy: Swift.UInt8 = 4)
+  #endif
   @objc public func startOTANorV2(targetDeviceIdentifier: Swift.String, controlImageFilePath: Foundation.URL, imageFileInfos: [native_channel.SFNorImageFileInfo], tryResume: Swift.Bool, responseFrequency: Swift.UInt8 = 20)
   @objc public func startOTANorV1(targetDeviceIdentifier: Swift.String, ctrlFilePath: Foundation.URL, imageFileInfos: [native_channel.SFNorImageFileInfo], triggerMode: native_channel.NorV1TriggerMode, responseFrequency: Swift.UInt8 = 20)
   @objc public func startOTANorOffline(targetDeviceIdentifier: Swift.String, offlineFilePath: Foundation.URL)
@@ -276,7 +322,9 @@ extension Foundation.NSData {
   case nand_res
   case nand_image
   case nor
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -286,7 +334,9 @@ extension Foundation.NSData {
   case normal = 0
   case force
   case resume
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get

@@ -688,6 +688,15 @@ extern char *appGpsAlgProcessRealtime(char *data,int len);
  */
 extern char *smoothData(char *data,int len);
 
+/**
+ * @brief 实时运动速度/配速，每秒调用一次
+ * @param dealt_distance_cm 每秒产生的距离，单位厘米
+ * @param activity_type 算法枚举 0 无效 / 1 走路 / 2 跑步 / 3 骑行 / 4 徒步。原有运动类型字仍兼容：0x01/0x34/0x35 走路，0x02/0x30/0x31 跑步，0x03/0x32/0x33 骑行，0x04 徒步
+ * @param gnss_type 0 无信号，非 0 有信号。算法枚举 HUGE 为 1
+ * @return json：speed_km_per_h、speed_m_per_sec、pace_sec_per_km（配速单位秒/公里）
+ */
+extern char *appRealtimeSportDataProcess(int dealt_distance_cm, int activity_type, int gnss_type);
+
 // ------------------------------ 制作文件 ------------------------------
 /**
  * @brief 图片压缩

@@ -152,6 +152,7 @@ typedef enum
     VBUS_EVT_APP_SET_SWITCH_MODE                     = 211,    //定位开关模式设置 03 59 struct protocol_set_switch_mode / protocol_set_switch_mode_reply
     VBUS_EVT_APP_SET_APP_SLEEP_MODE                  = 212,    //睡眠模式设置 03 4C struct protocol_set_app_sleep_mode / protocol_set_app_sleep_mode_reply
     VBUS_EVT_APP_BLE_CONTROL_PILLBOX                 = 213,    //药盒控制 06 0A struct protocol_pillbox_control / protocol_pillbox_control_reply（解锁/亮灯/灭灯）
+    VBUS_EVT_APP_SET_PILLBOX_MEDICINE_REMIND_SWITCH  = 214,    //药盒到点提醒开关 03 4E struct protocol_set_pillbox_medicine_remind_switch / protocol_set_pillbox_medicine_remind_switch_reply
     
 	VBUS_EVT_APP_APP_GET_MAC                         = 300,	   //获得mac struct protocol_device_mac
 	VBUS_EVT_APP_GET_DEVICE_INFO                     = 301,	   //获得设备信息 struct protocol_device_info
@@ -231,6 +232,7 @@ typedef enum
     VBUS_EVT_APP_GET_PILLBOX_STATE                   = 369,    //获取药盒状态 02 4D struct protocol_head / protocol_get_pillbox_state_reply
     VBUS_EVT_APP_GET_FIND_MY_DEVICE_NAME             = 370,    //V3 33 9B：获取 Find My 设备名称（15.113）
     VBUS_EVT_APP_GET_SPORT_AUTO_PAUSE_END_TYPES      = 371,    //V3 33 99：查询运动自动暂停/结束支持的运动类型（15.111）
+    VBUS_EVT_APP_GET_DEVICE_EXT_INFO                 = 372,    //V3 33 9F：获取扩展设备信息（15.117）
 
     VBUS_EVT_APP_OTA_START                           = 400,	   //进入升级模式	struct protocol_ota_reply 里面包含电量标志
 	VBUS_EVT_APP_OTA_DIRECT_START                    = 401,	   //直接进入升级模式(忽略电量)
@@ -465,6 +467,7 @@ typedef enum
     VBUS_EVT_FUNC_V3_PHONE_CALENDAR_REMINDER               = 5113,  //手机日历提醒（15.110 cmd=0x33 cmd_id=0x98）
     VBUS_EVT_FUNC_V3_ACTIVITY_EXCHANGE_FULL_SNAPSHOT       = 5114,  //15.103 V3 多运动运动中全量快照（cmd=0x33,cmd_id=0x1E，按字节分包）
     VBUS_EVT_FUNC_V3_TASK_LIST                             = 5115,  //任务清单（15.114 cmd=0x33 cmd_id=0x9C）
+    VBUS_EVT_FUNC_V3_PILLBOX_MEDICINE                      = 5116,  //智能药盒药物计划与服药状态（15.115 cmd=0x33 cmd_id=0x9D）
 
 
 
